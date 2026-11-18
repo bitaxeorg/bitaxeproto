@@ -3667,7 +3667,7 @@
 		)
 		(uuid "21d1d7ab-c3ee-44b8-9171-8ac94f2acc20")
 	)
-	(text "Input surge clamp (TVS)\n13 V standoff, 14.4 V breakdown.\nHolds hot-plug ringing below\nU2 PVIN max: 16 V DC,\n19 V for <2 ms.\nTop side, between J1 and U2."
+	(text "Input surge clamp (TVS)\n13 V standoff, 14.4 V breakdown.\nHolds hot-plug ringing below\nU2 PVIN max: 16 V DC,\n19 V for <2 ms.\nBottom side, beside C3."
 		(exclude_from_sim no)
 		(at 30.48 67.31 0)
 		(effects

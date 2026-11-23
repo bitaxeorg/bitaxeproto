@@ -1,171 +1,17 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "61fe8d2c-9301-4ad9-8caf-c47acfa835b0")
 	(paper "A4")
 	(title_block
 		(title "bitaxeProto")
-		(date "2026-05-12")
-		(rev "1103xx")
+		(date "2026-11-19")
+		(rev "1104x")
 		(company "bitaxeorg")
 		(comment 1 "OHL v2")
 	)
 	(lib_symbols
-		(symbol "bitaxe:SMDJ13A"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMDJ13A"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMC"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C310100.html"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3kW unidirectional TVS, 13V standoff, 14.4-15.9V breakdown, 21.5V clamp at 139.5A, DO-214AB (SMC)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS voltage suppressor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMC*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMDJ13A_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMDJ13A_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -260,6 +106,7 @@
 					)
 				)
 			)
+			(symbol "Fiducial_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Mechanical:MountingHole"
@@ -359,6 +206,7 @@
 					)
 				)
 			)
+			(symbol "MountingHole_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "bitaxe:Heatsink"
@@ -594,7 +442,161 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:XT30PW-M"
+		(symbol "bitaxe:SMDJ13A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMDJ13A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMC"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C310100.html"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3kW unidirectional TVS, 13V standoff, 14.4-15.9V breakdown, 21.5V clamp at 139.5A, DO-214AB (SMC)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMDJ13A_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SMDJ13A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "bitaxe:XT30UPB-M"
 			(pin_names
 				(offset 1.016)
 			)
@@ -623,7 +625,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:XT30PW-M"
+			(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 				(at 0.254 -15.748 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -656,7 +658,7 @@
 					)
 				)
 			)
-			(property "PARTNO" "XT30PW-M30.G.Y"
+			(property "PARTNO" "XT30UPB-M"
 				(at 0.254 -13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -700,7 +702,7 @@
 					)
 				)
 			)
-			(symbol "XT30PW-M_1_1"
+			(symbol "XT30UPB-M_1_1"
 				(rectangle
 					(start -3.81 3.175)
 					(end 3.81 -4.445)
@@ -713,9 +715,9 @@
 					)
 				)
 				(pin power_out line
-					(at -7.62 1.27 0)
+					(at -7.62 -2.54 0)
 					(length 3.81)
-					(name "+V"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -731,9 +733,9 @@
 					)
 				)
 				(pin power_out line
-					(at -7.62 -2.54 0)
+					(at -7.62 1.27 0)
 					(length 3.81)
-					(name "GND"
+					(name "+V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -741,44 +743,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -7.62 7.62 0)
-					(length 3.81)
-					(hide yes)
-					(name "MNT1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -7.62 -7.62 0)
-					(length 3.81)
-					(hide yes)
-					(name "MNT2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -800,6 +764,17 @@
 		)
 		(uuid "14b73da2-610c-4666-a1c7-faf3a208a914")
 	)
+	(text "Input surge clamp (TVS)\n13 V standoff, 14.4 V breakdown.\nHolds hot-plug ringing below\nU2 PVIN max: 16 V DC,\n19 V for <2 ms.\nBottom side, beside C3."
+		(exclude_from_sim no)
+		(at 30.48 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6b812425-f0f7-4634-8116-f803a9ca5a23")
+	)
 	(text "PCB Mounts"
 		(exclude_from_sim no)
 		(at 86.36 159.004 0)
@@ -811,16 +786,16 @@
 		(uuid "eb2e7c7e-f309-4f06-bd76-76e623f5e1c6")
 	)
 	(junction
-		(at 143.51 41.91)
+		(at 59.69 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7ea7c353-2939-4089-b6f3-7e35911049a5")
+		(uuid "360eb3b3-ce98-45de-bab4-980b1bb9b8bd")
 	)
 	(junction
-		(at 78.74 41.91)
+		(at 71.12 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7fb33680-132d-4b29-8a47-01b7ad852d38")
+		(uuid "5f3310f2-590f-46e4-945f-94665ad0de2a")
 	)
 	(no_connect
 		(at 29.21 171.45)
@@ -864,36 +839,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 41.91) (xy 198.12 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "137b98dc-6304-41ce-91b8-74dec5f52d28")
-	)
-	(wire
-		(pts
-			(xy 176.53 74.93) (xy 198.12 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1790c5d8-ae9c-43af-b870-84019aacdf65")
-	)
-	(wire
-		(pts
-			(xy 143.51 107.95) (xy 143.51 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bc3bb6d-94c2-4a74-b54e-4e9f79b4f25e")
-	)
-	(wire
-		(pts
 			(xy 153.67 119.38) (xy 128.27 119.38)
 		)
 		(stroke
@@ -911,6 +856,16 @@
 			(type default)
 		)
 		(uuid "20c5487e-9c30-485f-bcea-04bf53608bcb")
+	)
+	(wire
+		(pts
+			(xy 59.69 58.42) (xy 59.69 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d1d7ab-c3ee-44b8-9171-8ac94f2acc20")
 	)
 	(wire
 		(pts
@@ -934,23 +889,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 41.91) (xy 78.74 41.91)
+			(xy 58.42 41.91) (xy 102.87 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "279ad849-c1c7-4ef6-aa9d-1accfb26ad9d")
-	)
-	(wire
-		(pts
-			(xy 128.27 107.95) (xy 143.51 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "280253db-cac6-408e-bfe1-8dedb70837b4")
 	)
 	(wire
 		(pts
@@ -961,6 +906,16 @@
 			(type default)
 		)
 		(uuid "29946c72-eed9-4bf5-bb96-44e94c51e8ff")
+	)
+	(wire
+		(pts
+			(xy 198.12 46.99) (xy 193.04 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29dbc005-3609-4aac-ba7a-57883cecc1d1")
 	)
 	(wire
 		(pts
@@ -991,6 +946,16 @@
 			(type default)
 		)
 		(uuid "31967e1f-840e-4cb3-8384-6bcaf56a64a8")
+	)
+	(wire
+		(pts
+			(xy 71.12 54.61) (xy 71.12 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7f6278-31c0-41de-a0bf-1effcbdbff40")
 	)
 	(wire
 		(pts
@@ -1054,6 +1019,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 58.42) (xy 59.69 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e6ec81-537c-4c34-9732-f0b7d40109d7")
+	)
+	(wire
+		(pts
 			(xy 82.55 120.65) (xy 102.87 120.65)
 		)
 		(stroke
@@ -1071,16 +1046,6 @@
 			(type default)
 		)
 		(uuid "7087c82c-71ed-481c-8fc2-422b46699215")
-	)
-	(wire
-		(pts
-			(xy 128.27 128.27) (xy 176.53 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a3ba11e-1878-4a03-9b3a-3c845f6dda9c")
 	)
 	(wire
 		(pts
@@ -1144,16 +1109,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 128.27) (xy 176.53 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95ee0bf1-3396-4bc3-8270-571e6a77c82c")
-	)
-	(wire
-		(pts
 			(xy 148.59 54.61) (xy 148.59 114.3)
 		)
 		(stroke
@@ -1164,7 +1119,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 41.91) (xy 143.51 41.91)
+			(xy 128.27 41.91) (xy 198.12 41.91)
 		)
 		(stroke
 			(width 0)
@@ -1191,6 +1146,16 @@
 			(type default)
 		)
 		(uuid "b2a1d68c-32f6-491f-bb78-b9b8b4df440c")
+	)
+	(wire
+		(pts
+			(xy 71.12 41.91) (xy 71.12 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc376d7c-26a2-442a-ba92-a70efde60fcd")
 	)
 	(wire
 		(pts
@@ -1221,16 +1186,6 @@
 			(type default)
 		)
 		(uuid "c4d9099d-9bd9-4060-bdca-c8060ee82e1e")
-	)
-	(wire
-		(pts
-			(xy 102.87 124.46) (xy 78.74 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce2494cb-10b3-4654-949e-242bb37f4561")
 	)
 	(wire
 		(pts
@@ -1284,16 +1239,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 41.91) (xy 102.87 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0d77ed6-664f-4008-9fbb-884757d2ef30")
-	)
-	(wire
-		(pts
 			(xy 86.36 116.84) (xy 102.87 116.84)
 		)
 		(stroke
@@ -1342,16 +1287,6 @@
 		)
 		(uuid "f4ff8b7e-09ab-4948-bd9f-255739599fe2")
 	)
-	(wire
-		(pts
-			(xy 78.74 41.91) (xy 78.74 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f59c8153-b57f-4ed9-bc64-1c382ac34253")
-	)
 	(label "3V3"
 		(at 90.17 49.53 0)
 		(effects
@@ -1361,6 +1296,16 @@
 			(justify left bottom)
 		)
 		(uuid "0131a1f9-2b62-42cb-97a3-b7d046d38614")
+	)
+	(label "12V"
+		(at 193.04 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "33c2b82c-042a-45a8-9f5b-17472d1253dd")
 	)
 	(label "3V3"
 		(at 186.69 121.92 0)
@@ -1804,7 +1749,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -1913,7 +1858,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2125,7 +2070,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:XT30PW-M")
+		(lib_id "bitaxe:XT30UPB-M")
 		(at 50.8 43.18 0)
 		(mirror y)
 		(unit 1)
@@ -2156,7 +2101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:XT30PW-M"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 			(at 50.546 58.928 0)
 			(hide yes)
 			(show_name no)
@@ -2189,7 +2134,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "XT30PW-M30.G.Y"
+		(property "PARTNO" "XT30UPB-M"
 			(at 50.546 56.642 0)
 			(hide yes)
 			(show_name no)
@@ -2211,7 +2156,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C431092"
+		(property "LCSC" "C428721"
 			(at 50.8 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2277,14 +2222,8 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "85569538-4001-4f95-a5d8-99ed0c96dddb")
-		)
 		(pin "2"
 			(uuid "0c2dffd3-0f0a-41d3-b9f4-3c84fd93d298")
-		)
-		(pin "4"
-			(uuid "fac1f1f7-a2ee-4da1-883c-072c65dd6d1d")
 		)
 		(pin "1"
 			(uuid "73df1f6a-fca6-4ee7-826e-034f5cd131e1")
@@ -2305,7 +2244,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2523,7 +2462,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2838,6 +2777,142 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "bitaxe:SMDJ13A")
+		(at 71.12 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6b2a1bc-f2b1-4a38-ad48-d3460a3a72d3")
+		(property "Reference" "D1"
+			(at 73.025 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMDJ13A"
+			(at 69.215 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C310100.html"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3kW unidirectional TVS, 13V standoff, 14.4-15.9V breakdown, 21.5V clamp at 139.5A, DO-214AB (SMC)"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "SMDJ13A/TR13"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMDJ13A/TR13"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C310100"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Brightking"
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" ""
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ec91e16-5357-4c56-916f-2b0658753ef5")
+		)
+		(pin "2"
+			(uuid "f88602d4-b892-48bb-964d-40e440283aa0")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3199,16 +3274,6 @@
 				(justify right)
 			)
 		)
-		(pin "12V" input
-			(at 102.87 124.46 180)
-			(uuid "6bb3ae79-0e22-4a66-a3d1-340276baf2d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "ASIC_RST" input
 			(at 128.27 114.3 0)
 			(uuid "b5ddce7a-c513-4bd8-bd3b-dbf6615231e5")
@@ -3232,26 +3297,6 @@
 		(pin "ASIC_TX" output
 			(at 128.27 116.84 0)
 			(uuid "be599879-90a3-4720-aefd-c4ec153867ef")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DOMAIN_V" input
-			(at 128.27 128.27 0)
-			(uuid "460c7f95-1c7d-48cd-8798-3cb72c89875c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VDD" input
-			(at 128.27 107.95 0)
-			(uuid "5a6d6453-5ccc-45f9-8d67-dc1f16b472c0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3305,7 +3350,7 @@
 				(justify left top)
 			)
 		)
-		(pin "VDD" output
+		(pin "VDD" passive
 			(at 128.27 41.91 0)
 			(uuid "de1eb332-e7d7-474f-bd28-dd3314bf2094")
 			(effects
@@ -3441,6 +3486,16 @@
 				(justify left top)
 			)
 		)
+		(pin "12V" input
+			(at 198.12 46.99 180)
+			(uuid "3130b78a-29f7-41c6-aa10-37f73de24b7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "VDD" input
 			(at 198.12 41.91 180)
 			(uuid "e4c6da4d-b4da-459e-b31b-1f3e57cf5a0a")
@@ -3494,16 +3549,6 @@
 		(pin "TX_3V3" output
 			(at 198.12 59.69 180)
 			(uuid "c2040d80-17c7-4645-aeae-08f8ce45f96b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DOMAIN_V" output
-			(at 198.12 74.93 180)
-			(uuid "dac18ebf-314b-4a66-958a-6527616305ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3611,205 +3656,6 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "5")
-				)
-			)
-		)
-	)
-	(junction
-		(at 71.12 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f3310f2-590f-46e4-945f-94665ad0de2a")
-	)
-	(junction
-		(at 59.69 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "360eb3b3-ce98-45de-bab4-980b1bb9b8bd")
-	)
-	(wire
-		(pts
-			(xy 71.12 41.91) (xy 71.12 46.989999999999995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc376d7c-26a2-442a-ba92-a70efde60fcd")
-	)
-	(wire
-		(pts
-			(xy 71.12 54.61) (xy 71.12 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d7f6278-31c0-41de-a0bf-1effcbdbff40")
-	)
-	(wire
-		(pts
-			(xy 71.12 58.42) (xy 59.69 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65e6ec81-537c-4c34-9732-f0b7d40109d7")
-	)
-	(wire
-		(pts
-			(xy 59.69 58.42) (xy 59.69 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21d1d7ab-c3ee-44b8-9171-8ac94f2acc20")
-	)
-	(text "Input surge clamp (TVS)\n13 V standoff, 14.4 V breakdown.\nHolds hot-plug ringing below\nU2 PVIN max: 16 V DC,\n19 V for <2 ms.\nBottom side, beside C3."
-		(exclude_from_sim no)
-		(at 30.48 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "6b812425-f0f7-4634-8116-f803a9ca5a23")
-	)
-	(symbol
-		(lib_id "bitaxe:SMDJ13A")
-		(at 71.12 50.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6b2a1bc-f2b1-4a38-ad48-d3460a3a72d3")
-		(property "Reference" "D1"
-			(at 73.025 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMDJ13A"
-			(at 69.215 52.07 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C310100.html"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3kW unidirectional TVS, 13V standoff, 14.4-15.9V breakdown, 21.5V clamp at 139.5A, DO-214AB (SMC)"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "SMDJ13A/TR13"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMDJ13A/TR13"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C310100"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Brightking"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" ""
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ec91e16-5357-4c56-916f-2b0658753ef5")
-		)
-		(pin "2"
-			(uuid "f88602d4-b892-48bb-964d-40e440283aa0")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
-					(reference "D1")
-					(unit 1)
 				)
 			)
 		)

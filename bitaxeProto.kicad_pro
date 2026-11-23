@@ -76,20 +76,17 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|132628109|89142904|b191049a-baba-4712-8d2f-9dcc6eaa4321|c77e4623-d693-4ad2-9f37-c25b8fb315ca",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
       "rule_severities": {
         "annular_width": "error",
+        "assertion_failure": "error",
         "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
+        "copper_outside_board": "warning",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
         "creepage": "error",
@@ -100,9 +97,11 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_scaled_with_pads": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
+        "hole_aspect_ratio": "error",
         "hole_clearance": "error",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
@@ -115,11 +114,18 @@
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
+        "malformed_microvia_stack_span": "error",
+        "microvia_crosses_core": "warning",
         "microvia_drill_out_of_range": "error",
+        "microvia_stack_depth": "error",
+        "microvia_stack_not_filled": "warning",
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
+        "net_chain_return_path": "error",
+        "net_chain_stub_length": "error",
+        "net_chain_tuning_profiles": "error",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -148,6 +154,8 @@
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
+        "via_diameter": "error",
+        "via_stitch_overlap": "error",
         "zones_intersect": "error"
       },
       "rules": {
@@ -288,7 +296,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1103xx"
+      "sch_revision": "1104x"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -310,7 +318,7 @@
   "erc": {
     "erc_exclusions": [
       [
-        "multiple_net_names|2959100|1320800|03bb90a0-6fef-4495-8091-85a9f46a4648|ec02a1b9-f680-4f1f-9b77-196b409af997|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719",
+        "same_local_global_label|838200|1828800|169e0b1e-7f25-45c2-8e07-05c895ff55c0|1779db82-c23d-4a21-b25e-87f9e5e1f2a8|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0",
         ""
       ],
       [
@@ -318,11 +326,11 @@
         ""
       ],
       [
-        "multiple_net_names|2959100|2908300|07bf9ed3-2088-42fb-9bea-9ab3e30ec211|ae7c04a6-b173-4266-9a63-948fba708de4|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719",
+        "multiple_net_names|2959100|1320800|03bb90a0-6fef-4495-8091-85a9f46a4648|ec02a1b9-f680-4f1f-9b77-196b409af997|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719",
         ""
       ],
       [
-        "same_local_global_label|838200|1828800|169e0b1e-7f25-45c2-8e07-05c895ff55c0|1779db82-c23d-4a21-b25e-87f9e5e1f2a8|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0",
+        "multiple_net_names|2959100|2908300|07bf9ed3-2088-42fb-9bea-9ab3e30ec211|ae7c04a6-b173-4266-9a63-948fba708de4|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719|/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719",
         ""
       ]
     ],
@@ -509,6 +517,9 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
+      "duplicate_sheet_suffix": "error",
+      "empty_label_name": "error",
+      "empty_power_value": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
@@ -531,11 +542,17 @@
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
+      "pin_map_bad_pad": "error",
+      "pin_map_duplicate_pad": "error",
+      "pin_map_stale_pin": "warning",
+      "pin_map_unmapped_pin": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
+      "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -547,10 +564,14 @@
       "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
-      "wire_dangling": "error"
+      "variant_symbol_incompatible": "warning",
+      "variant_symbol_invalid": "error",
+      "wire_dangling": "error",
+      "wired_implicit_power": "warning"
     }
   },
   "libraries": {
+    "pinned_design_block_libs": [],
     "pinned_footprint_libs": [
       "bitaxeProto-1102x",
       "bitaxeProto"
@@ -588,11 +609,14 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
+    "find_by_properties": {
+      "recent_queries": []
+    },
     "last_paths": {
       "gencad": "",
       "idf": "",
@@ -609,7 +633,9 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
+      "increment_pasted_suffix": true,
       "method": 0,
+      "reused_sheet_suffixes": false,
       "sort_order": 0
     },
     "bom_export_filename": "Manufacturing Files/BitaxeNaja BOM.csv",
@@ -738,6 +764,20 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {},
+    "compare_symbols": {
+      "dnp_flags": false,
+      "exclude_from_board_flags": true,
+      "exclude_from_bom_flags": false,
+      "exclude_from_position_file_flags": true,
+      "extra_fields": false,
+      "field_positions": false,
+      "field_styles": false,
+      "field_texts": true,
+      "field_visibilities": false,
+      "missing_fields": true,
+      "pin_alt_function_definitions": true,
+      "pin_name_number_visibilities": false
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -759,6 +799,7 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
+      "show_dnp_markers": true,
       "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
@@ -767,7 +808,7 @@
       "version": 1
     },
     "net_format_name": "",
-    "page_layout_descr_file": "kicad-embed://bitaxe.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -786,7 +827,7 @@
         "uuid": "61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
       }
     ],
-    "used_designators": "J2,USBC1,H5-8,C4,C12,C20,C22,C26-28,C31,C39-40,FB1-2,#PWR5-6,U3,U16,R28-30",
+    "used_designators": "#PWR5-6,C4,C12,C20,C22,C26-28,C31,C39-40,FB1-2,H5-8,J2,R28-30,U3,U16,USBC1",
     "variants": []
   },
   "sheets": [
@@ -812,7 +853,15 @@
     ],
     [
       "63642d1f-2be8-4086-b0fd-62c788dcf98f",
-      "Level Shifter"
+      "Level Shifter 1"
+    ],
+    [
+      "c3c7c558-f0f8-4866-9d3c-e860b6a7cbff",
+      "Level Shifter 2"
+    ],
+    [
+      "f8953b32-4dc7-49fd-a8ad-65cf5bed00d7",
+      "Level Shifter 3"
     ]
   ],
   "text_variables": {},

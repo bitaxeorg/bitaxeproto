@@ -1,17 +1,329 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "551b6106-d015-4505-85b2-5a55573752f4")
 	(paper "A3")
 	(title_block
 		(title "bitaxeProto")
-		(date "2026-05-12")
-		(rev "1103xx")
+		(date "2026-11-19")
+		(rev "1104x")
 		(company "bitaxeorg")
 		(comment 1 "OHL v2")
 	)
 	(lib_symbols
+		(symbol "C_Small_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_1_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_Small_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_2_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_2_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1506,133 +1818,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:STHW4-DU-HN050206"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
-				(at 11.43 1.2701 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "STHW4-DU-HN050206"
-				(at 11.43 -1.2699 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "bitaxeProto:PAD-SMD_L5.0-W2.0_STHW4-DU-HN050206"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C18548300"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PARTNO" "STHW4-DU-HN050206"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "STHW4-DU-HN050206_0_1"
-				(rectangle
-					(start -2.54 2.54)
-					(end 10.16 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -1.27 1.27)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "bitaxe:TPS546D24"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2744,17 +2929,6 @@
 		)
 		(uuid "42b5ba51-a73d-4fed-9c61-3b111d950f63")
 	)
-	(text "VR Thermal Busbar"
-		(exclude_from_sim no)
-		(at 228.854 162.052 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "560c10ba-213e-4ce2-8e5c-0ff0916aa8c4")
-	)
 	(text "5V Regulator"
 		(exclude_from_sim no)
 		(at 104.648 211.074 0)
@@ -2870,6 +3044,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11b5138a-48df-42e0-ac75-bd6d945410e9")
+	)
+	(junction
+		(at 292.1 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1239c4d4-a0e7-4875-8daf-5f6edc4c6eac")
 	)
 	(junction
 		(at 123.19 196.85)
@@ -3004,6 +3184,18 @@
 		(uuid "69943e46-d8f9-406b-825f-1c6dfd5f95bc")
 	)
 	(junction
+		(at 292.1 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b4741d8-652b-443f-b4cc-a5bd6809cdc2")
+	)
+	(junction
+		(at 248.92 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c1420f7-afa6-4842-b966-faf0992182b0")
+	)
+	(junction
 		(at 163.83 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3074,6 +3266,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94697921-13a9-47f3-bd5d-dced1d3400d8")
+	)
+	(junction
+		(at 259.08 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f92cd7a-fc14-4db6-8980-cd349e02730c")
 	)
 	(junction
 		(at 177.8 80.01)
@@ -4117,6 +4315,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 73.66) (xy 248.92 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "587ae664-b2f8-4326-96eb-9026e89f6dbb")
+	)
+	(wire
+		(pts
 			(xy 166.37 140.97) (xy 181.61 140.97)
 		)
 		(stroke
@@ -5067,16 +5275,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 179.07) (xy 201.93 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce954f30-5882-41ec-ac85-1da0820e56ce")
-	)
-	(wire
-		(pts
 			(xy 123.19 238.76) (xy 107.95 238.76)
 		)
 		(stroke
@@ -5267,6 +5465,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 96.52) (xy 259.08 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1629af1-3a18-4dc5-9b16-498e813977a4")
+	)
+	(wire
+		(pts
 			(xy 209.55 76.2) (xy 212.09 76.2)
 		)
 		(stroke
@@ -5304,16 +5512,6 @@
 			(type default)
 		)
 		(uuid "e376920a-7bf0-42d4-8182-ccc6be91b41f")
-	)
-	(wire
-		(pts
-			(xy 205.74 172.72) (xy 201.93 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3b9f619-5435-42ce-997c-41b7f033f133")
 	)
 	(wire
 		(pts
@@ -5397,6 +5595,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 87.63) (xy 292.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e947df41-e290-4152-868d-3397ff867528")
+	)
+	(wire
+		(pts
 			(xy 123.19 182.88) (xy 123.19 181.61)
 		)
 		(stroke
@@ -5407,16 +5615,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 166.37) (xy 201.93 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eae91094-418e-409d-988f-c045774d3d20")
-	)
-	(wire
-		(pts
 			(xy 123.19 223.52) (xy 120.65 223.52)
 		)
 		(stroke
@@ -5424,6 +5622,16 @@
 			(type default)
 		)
 		(uuid "edb9230e-3c75-4eca-9db2-26d027b181dc")
+	)
+	(wire
+		(pts
+			(xy 248.92 87.63) (xy 248.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2811d83-f4fd-48c4-84da-5a8dea4e726b")
 	)
 	(wire
 		(pts
@@ -5524,6 +5732,16 @@
 			(type default)
 		)
 		(uuid "fadb9856-e1f8-44ce-9f36-3f300187d382")
+	)
+	(wire
+		(pts
+			(xy 292.1 73.66) (xy 292.1 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb5fd423-94b4-4365-9401-dd5c9b314d3c")
 	)
 	(wire
 		(pts
@@ -5655,16 +5873,6 @@
 		)
 		(uuid "39e4bac1-1bb3-4b06-b724-bcfcfa7e02f8")
 	)
-	(label "GND"
-		(at 201.93 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3d96893b-360d-4f50-bdd6-da942dbbf4d1")
-	)
 	(label "PGOOD"
 		(at 154.94 110.49 0)
 		(effects
@@ -5786,16 +5994,6 @@
 		(uuid "baf81770-c3bb-4331-9b05-bd412f348bc9")
 	)
 	(label "GND"
-		(at 201.93 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7aa9a1b-c1d5-42b8-bbc7-70c59655482b")
-	)
-	(label "GND"
 		(at 118.11 74.93 0)
 		(effects
 			(font
@@ -5864,16 +6062,6 @@
 			(justify right bottom)
 		)
 		(uuid "f2532bcf-153a-407f-a48d-e934a53a7ef3")
-	)
-	(label "GND"
-		(at 201.93 166.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f48e6840-a4fa-4fa4-bbad-d681719e4765")
 	)
 	(global_label "GND"
 		(shape input)
@@ -5990,7 +6178,7 @@
 		(uuid "a2c4200e-f63e-47f4-be9d-a1b26a1d3745")
 	)
 	(hierarchical_label "VDD"
-		(shape output)
+		(shape passive)
 		(at 313.69 73.66 0)
 		(effects
 			(font
@@ -6348,7 +6536,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "47uF"
 			(at 142.494 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6392,7 +6580,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 139.7 63.246 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6402,7 +6590,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "CL32B106KBJNNNE"
+		(property "PARTNO" "GRM32ER61C476KE15L"
 			(at 140.97 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6424,7 +6612,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata Electronics"
 			(at 140.97 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -6457,11 +6645,22 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C77101"
 			(at 140.97 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 140.97 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7188,7 +7387,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -7441,6 +7640,143 @@
 		)
 	)
 	(symbol
+		(lib_name "C_Small_2")
+		(lib_id "Device:C_Small")
+		(at 248.92 85.09 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21883087-4f08-4c19-90e3-1600a1ac4a7e")
+		(property "Reference" "C24"
+			(at 250.952 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47uF"
+			(at 250.952 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "GRM32ER61C476KE15L"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77101"
+			(at 248.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "972e36e4-60d7-4a39-abe2-1e1e0ded00c6")
+		)
+		(pin "2"
+			(uuid "c772ea15-f72e-4558-818c-cfd55e370d72")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 170.18 87.63 270)
 		(unit 1)
@@ -7595,7 +7931,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c84def7-24ae-40c0-b58f-f358163bc53f")
@@ -7935,107 +8271,6 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "bitaxe:STHW4-DU-HN050206")
-		(at 210.82 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e9c81ad-37d3-42fc-a94f-8020440c5d3c")
-		(property "Reference" "U1"
-			(at 222.25 165.0999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "STHW4-DU-HN050206"
-			(at 222.25 167.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bitaxe:PAD-SMD_L5.0-W2.0_STHW4-DU-HN050206"
-			(at 210.82 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 210.82 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C18548300"
-			(at 210.82 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "STHW4-DU-HN050206"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "415bee25-37b5-4c45-8977-93e05617b3cc")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8906,7 +9141,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "47uF"
 			(at 134.874 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8950,7 +9185,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 132.08 63.246 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8960,7 +9195,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "CL32B106KBJNNNE"
+		(property "PARTNO" "GRM32ER61C476KE15L"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8982,7 +9217,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata Electronics"
 			(at 133.35 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -9015,11 +9250,22 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C77101"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9127,7 +9373,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "627e7f29-1a22-4f01-8e1a-6fb312e86218")
@@ -10088,7 +10334,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bafd29b-2c2d-4951-ba72-c5dcdbdd9d73")
@@ -10371,7 +10617,7 @@
 				)
 			)
 		)
-		(property "Value" "360nH"
+		(property "Value" "1uH"
 			(at 237.0564 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10414,7 +10660,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "MS1350-R36M"
+		(property "PARTNO" "MS1350-1R0M"
 			(at 237.49 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -10447,7 +10693,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C380062"
+		(property "LCSC" "C380067"
 			(at 237.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10767,8 +11013,9 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:STHW4-DU-HN050206")
-		(at 210.82 172.72 0)
+		(lib_name "C_Small_1")
+		(lib_id "Device:C_Small")
+		(at 292.1 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10776,35 +11023,34 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f8bd60a-541d-4e62-ba59-6bc61d84c00b")
-		(property "Reference" "U3"
-			(at 222.25 171.4499 0)
+		(uuid "92362eba-5a79-4d73-9288-65f55f2269dd")
+		(property "Reference" "C23"
+			(at 294.132 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "STHW4-DU-HN050206"
-			(at 222.25 173.9899 0)
+		(property "Value" "47uF"
+			(at 294.132 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "bitaxe:PAD-SMD_L5.0-W2.0_STHW4-DU-HN050206"
-			(at 210.82 180.34 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10812,7 +11058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 172.72 0)
+			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10822,8 +11068,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 210.82 172.72 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10833,22 +11079,55 @@
 				)
 			)
 		)
-		(property "LCSC" "C18548300"
-			(at 210.82 172.72 0)
+		(property "PARTNO" "GRM32ER61C476KE15L"
+			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PARTNO" "STHW4-DU-HN050206"
-			(at 0 0 0)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 292.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 292.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77101"
+			(at 292.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10856,12 +11135,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e664dda0-78f0-4034-9235-38ae8bd3dfcd")
+			(uuid "c71286b4-59fd-45fc-b384-9a19726fe4bc")
+		)
+		(pin "2"
+			(uuid "756de626-3f55-4a1f-a349-0f760f6f0af4")
 		)
 		(instances
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
-					(reference "U3")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -11543,7 +11825,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 259.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11576,7 +11858,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "CL21A476MQYNNNE"
+		(property "PARTNO" "GRM32ER61C476KE15L"
 			(at 259.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11598,7 +11880,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "16V"
 			(at 263.398 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11608,7 +11890,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata Electronics"
 			(at 259.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11641,11 +11923,22 @@
 				)
 			)
 		)
-		(property "LCSC" "C16780"
+		(property "LCSC" "C77101"
 			(at 259.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 259.08 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12134,7 +12427,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -13318,114 +13611,13 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:STHW4-DU-HN050206")
-		(at 210.82 179.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e0b41850-c2e9-45ef-b923-0af626afb33e")
-		(property "Reference" "U16"
-			(at 222.25 177.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "STHW4-DU-HN050206"
-			(at 222.25 180.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bitaxe:PAD-SMD_L5.0-W2.0_STHW4-DU-HN050206"
-			(at 210.82 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 210.82 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C18548300"
-			(at 210.82 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "STHW4-DU-HN050206"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4153e3b-f170-444e-bd85-44aade4e3181")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
-					(reference "U16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 135.89 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3be3c1d-6aa0-4919-af6c-625efac7770f")
@@ -13855,7 +14047,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "47uF"
 			(at 150.114 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13899,7 +14091,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 147.32 63.246 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13909,7 +14101,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "CL32B106KBJNNNE"
+		(property "PARTNO" "GRM32ER61C476KE15L"
 			(at 148.59 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13931,7 +14123,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata Electronics"
 			(at 148.59 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -13964,11 +14156,22 @@
 				)
 			)
 		)
-		(property "LCSC" "C138687"
+		(property "LCSC" "C77101"
 			(at 148.59 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 148.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14023,7 +14226,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 269.24 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14056,7 +14259,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "CL21A476MQYNNNE"
+		(property "PARTNO" "GRM32ER61C476KE15L"
 			(at 269.24 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14078,7 +14281,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "16V"
 			(at 273.558 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14088,7 +14291,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata Electronics"
 			(at 269.24 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14121,11 +14324,22 @@
 				)
 			)
 		)
-		(property "LCSC" "C16780"
+		(property "LCSC" "C77101"
 			(at 269.24 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER61C476KE15L"
+			(at 269.24 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)

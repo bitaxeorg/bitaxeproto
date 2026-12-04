@@ -98,7 +98,7 @@
 		(uuid "26a6fbd0-757a-41a7-99d5-8e8460c2302b")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d/display_tft_1p9.step"
+	(model "${KIPRJMOD}/mech/display_tft_1p9.step"
 		(offset
 			(xyz 0 0 0)
 		)

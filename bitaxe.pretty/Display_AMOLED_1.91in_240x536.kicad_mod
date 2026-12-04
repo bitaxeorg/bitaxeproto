@@ -1,0 +1,224 @@
+(footprint "Display_AMOLED_1.91in_240x536"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1.91 inch 240x536 RM67162 AMOLED panel (UG-4036HDDAG33), glass 51.32 x 22.4 x 0.89 mm, 33-pin 0.3 mm FPC tail on the +X short edge. The tail folds over the board edge 0.3 mm beyond the glass; B.Fab shows the folded tail and the connector's front edge on the back.")
+	(property "Reference" "REF**"
+		(at 0 -12.6 0)
+		(layer "F.SilkS")
+		(uuid "8f332f39-28e2-4a62-af7f-e80484f9b8b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AMOLED 1.91in 240x536"
+		(at 0 12.6 0)
+		(layer "F.Fab")
+		(uuid "89a8f939-6abc-43d8-ad5e-3ad50717a63d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a29f357-d827-469c-8536-e4aeefb88095")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a4c174c-5eb3-4af1-8261-af4717142b9f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -25.66 -11.2)
+		(end 25.66 11.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8dfb1077-11bd-4a0b-be8e-c6406f68f5ea")
+	)
+	(fp_rect
+		(start -25.91 -11.45)
+		(end 26.21 11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0b69bd82-5a11-42a7-a243-a197ee11f26c")
+	)
+	(fp_rect
+		(start -25.66 -11.2)
+		(end 25.66 11.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b433af23-6c37-43b9-842f-94438e8dd759")
+	)
+	(fp_rect
+		(start -24.36 -9.9)
+		(end 19.86 9.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "edae904e-62f6-462c-a463-77e45dafffbb")
+	)
+	(fp_line
+		(start 25.96 -7.8)
+		(end 16.215 -7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "7fe16512-ae28-4506-8e08-265252d50792")
+	)
+	(fp_line
+		(start 16.215 -7.8)
+		(end 16.215 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "0c849cdc-d75a-43b2-bda0-46abaccb3551")
+	)
+	(fp_line
+		(start 16.215 -5.1)
+		(end 5.57 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "dcc646ee-afac-4847-91a2-e4ae484e7ab7")
+	)
+	(fp_line
+		(start 5.57 -5.1)
+		(end 5.57 5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "10c0400c-7361-47e2-ab13-d24b5e00eb17")
+	)
+	(fp_line
+		(start 5.57 5.1)
+		(end 16.215 5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "66bb8d27-a196-4a5c-9d6a-8f56d46e0ede")
+	)
+	(fp_line
+		(start 16.215 5.1)
+		(end 16.215 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "b4220155-cee0-48b9-a248-4a0ebf524020")
+	)
+	(fp_line
+		(start 16.215 7.8)
+		(end 25.96 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "eca35325-6f87-4908-88dd-8e977de89f7b")
+	)
+	(fp_line
+		(start 8.27 -5.3)
+		(end 8.27 5.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "4d3315f6-3822-4f76-b198-aaa4f0714174")
+	)
+	(fp_line
+		(start 8.27 -4.8)
+		(end 5.069999999999999 -4.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "3e69cb9e-e4aa-44a2-b46d-24638a758329")
+	)
+	(fp_text user "folded tail"
+		(at 20.5 0 0)
+		(layer "B.Fab")
+		(uuid "cecfec21-78f4-4e2d-a97b-ad3a143d31c7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify mirror)
+		)
+	)
+	(fp_text user "connector front, pin 1"
+		(at 6.67 -6.3 0)
+		(layer "B.Fab")
+		(uuid "ab7d950c-4369-46b8-aad1-e86f9d1f89a6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+			(justify mirror)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/mech/display_amoled_1p91.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -14381,7 +14381,7 @@
 		)
 		(uuid "52633a69-4cf5-4f2d-80b7-da263b811e07")
 	)
-	(text "Level shifters 1 to 5 are five copies of level_shifter.kicad_sch (TLV9062),"
+	(text "Level shifters 1 to 5 are five copies of level_shifter.kicad_sch (TLV9061),"
 		(exclude_from_sim no)
 		(at 38.1 54.43 0)
 		(effects
@@ -56577,4 +56577,5 @@
 		)
 		(uuid "c81aa0be-3f7d-4bd5-ba49-27bd652daa11")
 	)
+
 )

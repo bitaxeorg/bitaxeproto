@@ -939,16 +939,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 114.3) (xy 148.59 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31967e1f-840e-4cb3-8384-6bcaf56a64a8")
-	)
-	(wire
-		(pts
 			(xy 71.12 54.61) (xy 71.12 58.42)
 		)
 		(stroke
@@ -1109,16 +1099,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 54.61) (xy 148.59 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98b3a16e-d858-4ab0-bc54-4191c3fb7044")
-	)
-	(wire
-		(pts
 			(xy 128.27 41.91) (xy 198.12 41.91)
 		)
 		(stroke
@@ -1176,16 +1156,6 @@
 			(type default)
 		)
 		(uuid "c1dbdb08-1f49-4b1e-9db7-3dbf1614f127")
-	)
-	(wire
-		(pts
-			(xy 198.12 54.61) (xy 148.59 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4d9099d-9bd9-4060-bdca-c8060ee82e1e")
 	)
 	(wire
 		(pts
@@ -3067,16 +3037,6 @@
 				(justify right)
 			)
 		)
-		(pin "ASIC_RST" input
-			(at 128.27 114.3 0)
-			(uuid "b5ddce7a-c513-4bd8-bd3b-dbf6615231e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "ASIC_RX" input
 			(at 128.27 119.38 0)
 			(uuid "1f248682-3d4a-4438-a496-d0667a601c02")
@@ -3317,16 +3277,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "RST_3V3" input
-			(at 198.12 54.61 180)
-			(uuid "834463d9-5339-4201-9cd2-1bf0e68a54f2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "RX_3V3" input
@@ -5045,4 +4995,5 @@
 			(checksum "B53E50F69909B3078CBB12AF8F752D2A")
 		)
 	)
+
 )

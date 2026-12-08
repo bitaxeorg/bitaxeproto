@@ -740,7 +740,7 @@
 		)
 		(uuid "6a3fb425-3e75-4288-adaa-f85b159c8254")
 	)
-	(text "Reset shifter  (op-amp unit B)"
+	(text "Unused op-amp unit B  (parked as a GND_HI follower)"
 		(exclude_from_sim no)
 		(at 85.09 82.55 0)
 		(effects
@@ -763,7 +763,7 @@
 		)
 		(uuid "cb2116c6-af52-4d3a-8c4a-0dd0dbcc68a2")
 	)
-	(text "Each half is a non-inverting summer: OUT = IN + (VDDIO_HI - GND_HI), so a 1.2 V logic signal of the lower"
+	(text "Unit A is a non-inverting summer: OUT = IN + (VDDIO_HI - GND_HI), so a 1.2 V logic signal of the lower"
 		(exclude_from_sim no)
 		(at 85.09 127.25 0)
 		(effects
@@ -871,16 +871,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 104.14) (xy 107.95 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cbd97d0-eefa-4e58-abfd-d3e2f62a74b5")
-	)
-	(wire
-		(pts
 			(xy 166.37 46.99) (xy 166.37 60.96)
 		)
 		(stroke
@@ -948,16 +938,6 @@
 			(type default)
 		)
 		(uuid "8195f1ec-230c-4041-8012-94b69f834545")
-	)
-	(wire
-		(pts
-			(xy 97.79 99.06) (xy 107.95 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bfbc637-a2fa-4d9b-b163-0614f51fd6c6")
 	)
 	(wire
 		(pts
@@ -1081,16 +1061,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 99.06) (xy 124.46 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "deb98ba8-9414-44fb-ae6b-fbe2f25fe93a")
-	)
-	(wire
-		(pts
 			(xy 201.93 66.04) (xy 208.28 66.04)
 		)
 		(stroke
@@ -1118,16 +1088,6 @@
 			(type default)
 		)
 		(uuid "e6b16710-f28f-48f2-97f2-7ca048c8b37e")
-	)
-	(wire
-		(pts
-			(xy 119.38 104.14) (xy 124.46 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee11f365-b3d5-4bf6-816a-e12e835c625d")
 	)
 	(wire
 		(pts
@@ -1168,36 +1128,6 @@
 			(justify right bottom)
 		)
 		(uuid "3c3b88ca-dd81-4932-9870-49fa262679d6")
-	)
-	(label "GND_HI"
-		(at 97.79 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3f7d8085-6c09-4de3-a82f-7a0ee14fe823")
-	)
-	(label "VDDIO_HI"
-		(at 97.79 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "58ce38a4-3541-44e9-bc1a-3f9edde18280")
-	)
-	(label "RST_OUT"
-		(at 179.07 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "79348961-7117-46ff-9768-47a84fe0c4c6")
 	)
 	(label "GND_HI"
 		(at 97.79 58.42 0)
@@ -1248,17 +1178,6 @@
 			(justify right bottom)
 		)
 		(uuid "f7c12dfd-f745-4186-87b0-d737e687d9cf")
-	)
-	(hierarchical_label "RST_OUT"
-		(shape output)
-		(at 181.61 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1a8f5771-092e-4353-977e-80f4b6d50707")
 	)
 	(hierarchical_label "GND_LO"
 		(shape input)
@@ -1314,17 +1233,6 @@
 			(justify right)
 		)
 		(uuid "c0db242c-78b7-40b0-ad0a-8b7452f42803")
-	)
-	(hierarchical_label "RST_IN"
-		(shape input)
-		(at 101.6 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8059082-9b2d-4f81-af3a-1ae7435262f4")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2598,5 +2506,86 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 124.46 99.06) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b469ea2-ccf4-4d3b-ac48-de8a02a7a8b7")
+	)
+	(wire
+		(pts
+			(xy 121.92 99.06) (xy 121.92 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0c0924f-ed09-4d62-94c4-4eceefd51c52")
+	)
+	(wire
+		(pts
+			(xy 121.92 93.98) (xy 142.24 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ea777ca-b9a1-4bee-8705-a9e296060bbf")
+	)
+	(wire
+		(pts
+			(xy 142.24 93.98) (xy 142.24 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6479093-b5c8-43bf-aee1-dca007a83a82")
+	)
+	(wire
+		(pts
+			(xy 142.24 101.6) (xy 139.7 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47346689-4ed1-41a5-bcc9-ebbc14198abb")
+	)
+	(wire
+		(pts
+			(xy 124.46 104.14) (xy 114.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28aa7c7f-4dff-40f7-b9e6-8c6369d3d039")
+	)
+	(label "GND_HI"
+		(at 114.3 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9016f4f1-210e-4c0b-b691-09a69c63c3c7")
+	)
+	(text "Unit B is spare: ASIC reset is now a local RC at each chip (see the ASIC sheet)."
+		(exclude_from_sim no)
+		(at 85.09 138.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39714ce5-d59e-46a2-b819-e6c180a30bcc")
 	)
 )

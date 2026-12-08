@@ -14226,7 +14226,7 @@
 		)
 		(uuid "19213278-9aa3-4c22-a81d-74d64a3be54c")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (DNP backup)"
 		(exclude_from_sim no)
 		(at 510.54 191.77 0)
 		(effects
@@ -14304,7 +14304,7 @@
 		)
 		(uuid "37c961b0-4cc2-4e05-aef5-28a1d58fbbd4")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (DNP backup)"
 		(exclude_from_sim no)
 		(at 160.02 313.69 0)
 		(effects
@@ -14392,7 +14392,7 @@
 		)
 		(uuid "54e5a34e-092d-409c-a7ae-e9949f108afc")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (DNP backup)"
 		(exclude_from_sim no)
 		(at 335.28 191.77 0)
 		(effects
@@ -14403,7 +14403,7 @@
 		)
 		(uuid "581360ef-b223-40a3-a16f-749b82ea1437")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (feeds the chain)"
 		(exclude_from_sim no)
 		(at 160.02 191.77 0)
 		(effects
@@ -14630,7 +14630,7 @@
 		)
 		(uuid "d33eb910-6d84-4299-89d3-70062380e19d")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (DNP backup)"
 		(exclude_from_sim no)
 		(at 510.54 313.69 0)
 		(effects
@@ -14664,7 +14664,7 @@
 		)
 		(uuid "da18c18e-0607-4737-b67e-f569ff7c4583")
 	)
-	(text "25 MHz clock"
+	(text "25 MHz clock  (DNP backup)"
 		(exclude_from_sim no)
 		(at 335.28 313.69 0)
 		(effects
@@ -16049,14 +16049,6 @@
 		(uuid "4a5e2072-5c06-4342-98d0-cc333a54618e")
 	)
 	(no_connect
-		(at 322.58 290.83)
-		(uuid "5a9e20ef-6caa-446c-8881-e26bfc326804")
-	)
-	(no_connect
-		(at 323.85 168.91)
-		(uuid "6b7aa6e7-f2ac-49ed-ac07-7e4951699526")
-	)
-	(no_connect
 		(at 497.84 166.37)
 		(uuid "7158a3d9-6f20-4759-b40c-260180712d3b")
 	)
@@ -16077,10 +16069,6 @@
 		(uuid "8ecd0087-6a24-4cc6-989b-6e7429bf639f")
 	)
 	(no_connect
-		(at 497.84 168.91)
-		(uuid "970126b7-0f47-4759-a4a4-de9d620f9f52")
-	)
-	(no_connect
 		(at 110.49 270.51)
 		(uuid "adbab580-6b5f-4ad4-a53c-650f853f78a3")
 	)
@@ -16089,20 +16077,12 @@
 		(uuid "b19411e0-49ab-4059-b403-3830cb0b8faa")
 	)
 	(no_connect
-		(at 148.59 168.91)
-		(uuid "b3ad10ac-bd9b-423c-9abc-3e15002e4d93")
-	)
-	(no_connect
 		(at 323.85 148.59)
 		(uuid "c117b2ff-bd1c-40b8-bf4e-402a7167a3b7")
 	)
 	(no_connect
 		(at 322.58 283.21)
 		(uuid "c2c61723-7830-4472-b9e9-cc2c222f5667")
-	)
-	(no_connect
-		(at 147.32 290.83)
-		(uuid "c6053140-1141-4290-b7d6-8a000c16ea94")
 	)
 	(no_connect
 		(at 461.01 166.37)
@@ -27293,7 +27273,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "134b92dd-cc3f-4a2d-ae56-981e4f0f2728")
 		(property "Reference" "U26"
 			(at 528.32 195.58 0)
@@ -37177,7 +37157,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "725c7c48-dd36-43fc-bbf8-16a7c784ca57")
 		(property "Reference" "U30"
 			(at 353.06 317.5 0)
@@ -44771,7 +44751,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "adab5b31-3f29-41a2-8bd7-a111f1391233")
 		(property "Reference" "U31"
 			(at 528.32 317.5 0)
@@ -50141,7 +50121,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ea7b23bc-bdc5-45c0-800f-9f8a3802f561")
 		(property "Reference" "U27"
 			(at 177.8 317.5 0)
@@ -50768,7 +50748,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "edb251cc-f757-4f84-8202-3b5104412795")
 		(property "Reference" "U15"
 			(at 353.06 195.58 0)
@@ -56578,4 +56558,2600 @@
 		(uuid "c81aa0be-3f7d-4bd5-ba49-27bd652daa11")
 	)
 
+	(rectangle
+		(start 35.56 340.36)
+		(end 382.27 383.54)
+		(stroke
+			(width 0.15)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b8217b6-547c-450d-9954-eb1bc2bdf28e")
+	)
+	(text "Clock chain  (U8 25 MHz -> A1 -> A2 -> A3 -> A4 -> A5 -> A6, AC coupled across each domain step)"
+		(exclude_from_sim no)
+		(at 38.1 345.44 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "da1d3ad8-4609-4f83-a86a-5fb295b5837c")
+	)
+	(text "Each hop: 1nF blocks the one-domain DC step; 10k/10k re-centres the clock at half of the receiving chip 1.2 V rail (corner about 32 kHz)."
+		(exclude_from_sim no)
+		(at 38.1 378.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6448b99e-3ae1-49e7-b0a3-1007536edbb1")
+	)
+	(text "U15, U26, U27, U30, U31 are DNP backups: to give a chip its own oscillator, fit it and remove that hop capacitor. CLKO running by default is not yet verified."
+		(exclude_from_sim no)
+		(at 38.1 380.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd70aee9-605e-4a69-8d35-2cc01ef89fd5")
+	)
+	(text "A1 to A2"
+		(exclude_from_sim no)
+		(at 43.18 353.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b56870ca-e178-4d8c-94dc-44a4b276d6a0")
+	)
+	(label "A1_CLKO"
+		(at 43.18 365.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0545c169-8b9a-4f06-8fac-ee7b94f9636c")
+	)
+	(wire
+		(pts
+			(xy 43.18 365.76) (xy 55.88 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36da461a-1920-4d30-a2f8-f792dd55f1be")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 58.42 365.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f13093c7-2ebb-4e6a-8a4d-a7c071d03497")
+		(property "Reference" "C335"
+			(at 58.42 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 58.42 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "CL05C102JB5NNNC"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05C102JB5NNNC"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 58.42 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f79485b9-01a9-47bc-bb43-0fbb4a6582f7")
+		)
+		(pin "2"
+			(uuid "7492eaa9-7a14-4251-9035-eb238bc99380")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "C335")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 365.76) (xy 81.28 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b6f684-ea62-4da3-a6dd-21b3074736df")
+	)
+	(junction
+		(at 68.58 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b95b9269-ad70-40c0-a528-0fa7dc1b4f77")
+	)
+	(label "CLKI-0"
+		(at 81.28 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cdca80ed-1c50-4c9e-baa2-8382149cf404")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 68.58 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "702bab08-489f-4d0f-969c-9cd21172524b")
+		(property "Reference" "R135"
+			(at 70.48 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 70.48 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 68.58 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be836fc2-6d51-4253-97b6-ef941d68b283")
+		)
+		(pin "2"
+			(uuid "319ba834-d655-42e3-a362-5d0d8bec95a7")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 68.58 370.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "701be8a9-810b-4c81-99c5-5c5b21d3c8e1")
+		(property "Reference" "R136"
+			(at 70.48 369.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 70.48 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 68.58 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34a03b24-e835-48da-ba2f-da97b7e07180")
+		)
+		(pin "2"
+			(uuid "6ac4b216-a45a-44bc-b75c-8cd5bab50c92")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R136")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 68.58 363.22) (xy 68.58 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "005d6090-4d74-4ca1-b1ad-1f89e0ad9532")
+	)
+	(wire
+		(pts
+			(xy 68.58 365.76) (xy 68.58 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70a16c3-9c26-4fba-8e59-649a3eff94b2")
+	)
+	(wire
+		(pts
+			(xy 68.58 358.14) (xy 68.58 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea88ab54-933f-4e09-a84f-e0f0d728ec90")
+	)
+	(label "1V2-0"
+		(at 68.58 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4037180f-e0d9-4cf1-9c43-5ed624416c94")
+	)
+	(wire
+		(pts
+			(xy 68.58 373.38) (xy 68.58 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2d24ea9-7bfd-4c16-a1c7-7491ed76d1e9")
+	)
+	(label "GND0"
+		(at 68.58 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7956f72f-cad4-4922-815e-c443cbb285b9")
+	)
+	(text "A2 to A3"
+		(exclude_from_sim no)
+		(at 109.22 353.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d9f2f35-2056-45e0-a45a-a16fa0beb528")
+	)
+	(label "A2_CLKO"
+		(at 109.22 365.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "977d36f2-6351-43bd-8c97-d06bdb5b4f7c")
+	)
+	(wire
+		(pts
+			(xy 109.22 365.76) (xy 121.92 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4661e8e-8c23-48d6-8ca0-48d8dc403ed7")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 124.46 365.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f184f8de-2729-4807-be55-2aa8707e3ca4")
+		(property "Reference" "C336"
+			(at 124.46 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 124.46 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "CL05C102JB5NNNC"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05C102JB5NNNC"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 124.46 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc0844c0-9169-41ff-af7a-cbf71db45abf")
+		)
+		(pin "2"
+			(uuid "f3b1a169-518b-4b06-b702-e5398f473671")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "C336")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127 365.76) (xy 147.32 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ebf1fd7-b8ae-4071-ad37-21b79057491b")
+	)
+	(junction
+		(at 134.62 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d66ca3d-500a-4096-9807-b748be1fd403")
+	)
+	(label "CLKI-1"
+		(at 147.32 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9b998b7-4916-4228-a2e5-17a481fe3c9a")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8019fac8-26a7-4a97-9c4c-cd8bc7d4643c")
+		(property "Reference" "R137"
+			(at 136.52 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 136.52 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 134.62 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26e6f369-9f98-4a11-947d-c9db44f06ea3")
+		)
+		(pin "2"
+			(uuid "9ce612d4-312a-4957-9400-3349323359bb")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 134.62 370.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "181d3a1f-41c3-4345-8bc7-83ad452e2cf3")
+		(property "Reference" "R138"
+			(at 136.52 369.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 136.52 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 134.62 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5713d6fb-d790-46b6-a1b7-dd5868c9d49f")
+		)
+		(pin "2"
+			(uuid "7dcc460e-abcf-4fc4-ae1f-56fdf64205cd")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R138")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 363.22) (xy 134.62 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f2c9f9-fd71-4882-971e-33d9ecd5a2b2")
+	)
+	(wire
+		(pts
+			(xy 134.62 365.76) (xy 134.62 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "067e0377-5884-432c-9676-5f4c7d145fd0")
+	)
+	(wire
+		(pts
+			(xy 134.62 358.14) (xy 134.62 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09e3ff31-f500-43a6-9fb2-2d6804a5351d")
+	)
+	(label "1V2-1"
+		(at 134.62 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "284bd378-b155-4473-ad98-a74dec1f68ae")
+	)
+	(wire
+		(pts
+			(xy 134.62 373.38) (xy 134.62 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b104537b-76c5-422f-9e66-a6b4044bdde5")
+	)
+	(label "GND1"
+		(at 134.62 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "890b7122-1684-4994-9fb8-3e6bc34f7ecc")
+	)
+	(text "A3 to A4"
+		(exclude_from_sim no)
+		(at 175.26 353.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bcdbc78c-c2ff-4514-a072-f68cfdb23f37")
+	)
+	(label "A3_CLKO"
+		(at 175.26 365.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f13ed86d-bd43-48e2-9633-f9e868674db3")
+	)
+	(wire
+		(pts
+			(xy 175.26 365.76) (xy 187.96 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94b39f7e-5177-4edd-8d93-55a8c7295c9c")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 190.5 365.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8542b39f-e2ce-4296-b90e-4e8ffa92c8c2")
+		(property "Reference" "C337"
+			(at 190.5 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 190.5 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "CL05C102JB5NNNC"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05C102JB5NNNC"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 190.5 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4bbe244-60af-42e5-a633-e1a0afcfb151")
+		)
+		(pin "2"
+			(uuid "6e1fb2e6-9689-40d0-a646-44324b656838")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "C337")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 365.76) (xy 213.36 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1657c907-7268-43ba-887c-105cbc5a85df")
+	)
+	(junction
+		(at 200.66 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "310f6bbe-3f08-4733-856b-ea00933472c0")
+	)
+	(label "CLKI-2"
+		(at 213.36 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "498a1192-e3f0-45ea-a2b9-02b05b64082d")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 200.66 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "587be292-82e2-4f7e-86c2-b1689d1493ec")
+		(property "Reference" "R139"
+			(at 202.56 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 202.56 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 200.66 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "792122ce-7908-4b56-a314-5435c2cad3be")
+		)
+		(pin "2"
+			(uuid "456aa55e-0c34-461f-b56d-283a1613c172")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R139")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 200.66 370.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71fa2f55-0eaa-4bf8-bc06-d91463a28598")
+		(property "Reference" "R140"
+			(at 202.56 369.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 202.56 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 200.66 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b907d08e-003e-4829-8617-632979230ac2")
+		)
+		(pin "2"
+			(uuid "b0157ff7-a82d-4e2c-9f30-67d93cc700df")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 363.22) (xy 200.66 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78b5cf99-ea14-4c58-b416-c945d2d19e81")
+	)
+	(wire
+		(pts
+			(xy 200.66 365.76) (xy 200.66 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdeed0e0-c3e6-4f1d-9c76-fba3b72720e5")
+	)
+	(wire
+		(pts
+			(xy 200.66 358.14) (xy 200.66 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec511cee-8ed2-4ebe-95fb-8bee5629fb38")
+	)
+	(label "1V2-2"
+		(at 200.66 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "031aa069-26aa-499e-9f05-a59c004aa071")
+	)
+	(wire
+		(pts
+			(xy 200.66 373.38) (xy 200.66 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd6e998c-2ba3-412d-983c-ece8817c3adb")
+	)
+	(label "GND2"
+		(at 200.66 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "926d0c69-4b43-4c99-a913-6389eafab261")
+	)
+	(text "A4 to A5"
+		(exclude_from_sim no)
+		(at 241.3 353.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7282937-ca48-4be4-8fbe-61ad2f74457d")
+	)
+	(label "A4_CLKO"
+		(at 241.3 365.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a2cd055-36dd-4078-949c-7d2a0d58fb7c")
+	)
+	(wire
+		(pts
+			(xy 241.3 365.76) (xy 254 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "648088e3-95cd-41c4-b738-91965b599bac")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 256.54 365.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "382b39e9-c8a5-4e1d-94bf-738314a2457b")
+		(property "Reference" "C338"
+			(at 256.54 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 256.54 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "CL05C102JB5NNNC"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05C102JB5NNNC"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 256.54 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c80d9f6-51fa-400a-9c3b-7e683f123315")
+		)
+		(pin "2"
+			(uuid "5f0007af-2dee-47cf-b953-96d4dd166ef8")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "C338")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 259.08 365.76) (xy 279.4 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f42cd010-68ea-4831-b6ab-fea97b515951")
+	)
+	(junction
+		(at 266.7 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bd22047-9e14-4601-9c66-47101f1bd179")
+	)
+	(label "CLKI-3"
+		(at 279.4 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "999d9d2a-adab-43a5-8b56-fb729deda02d")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 266.7 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94bc1d8c-6847-4797-989a-cb059328832d")
+		(property "Reference" "R141"
+			(at 268.6 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 268.6 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 266.7 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5572dcee-666e-4ab5-b807-8388309e468f")
+		)
+		(pin "2"
+			(uuid "03b1479e-7206-437c-8732-5217dc2d854b")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 266.7 370.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a143fe3-ff7c-478a-a09a-c4c8bb678226")
+		(property "Reference" "R142"
+			(at 268.6 369.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 268.6 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 266.7 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "917511d0-eec2-40b8-ba48-4b94ebff312a")
+		)
+		(pin "2"
+			(uuid "b2252312-b316-429e-8ae3-62b6486b3a11")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 266.7 363.22) (xy 266.7 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67131e72-cb1f-441f-b3fe-791dd1957ddd")
+	)
+	(wire
+		(pts
+			(xy 266.7 365.76) (xy 266.7 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "457f2d43-19e3-4090-8e6e-0cc8a999712a")
+	)
+	(wire
+		(pts
+			(xy 266.7 358.14) (xy 266.7 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32099eef-0db4-4897-99f8-756f25fbe2fc")
+	)
+	(label "1V2-3"
+		(at 266.7 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3162c116-d76e-4d78-b31d-28166d8d71fa")
+	)
+	(wire
+		(pts
+			(xy 266.7 373.38) (xy 266.7 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd7cb6e-03bb-4ba4-ac10-486b2f228ef4")
+	)
+	(label "GND3"
+		(at 266.7 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54b876c1-c202-4165-8b05-200e4adfc40b")
+	)
+	(text "A5 to A6"
+		(exclude_from_sim no)
+		(at 307.34 353.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f4335f8-944e-4a3b-a1c8-581f7602364d")
+	)
+	(label "A5_CLKO"
+		(at 307.34 365.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f72dbbb-1562-45d5-bcd5-b69d08162c69")
+	)
+	(wire
+		(pts
+			(xy 307.34 365.76) (xy 320.04 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04a327dd-b27d-4695-8164-c1116b6b0d4c")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 322.58 365.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65ec263e-b89d-4d85-9342-5f6e86b77d02")
+		(property "Reference" "C339"
+			(at 322.58 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 322.58 368.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "CL05C102JB5NNNC"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05C102JB5NNNC"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 322.58 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7eae4e4f-2f0b-4d4e-a148-7fd837e8e1db")
+		)
+		(pin "2"
+			(uuid "8347a413-eeea-487a-8e4a-afccb36e3f95")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "C339")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 325.12 365.76) (xy 345.44 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "886d5507-c7cf-418b-bc6a-80f133f41db5")
+	)
+	(junction
+		(at 332.74 365.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "073fc807-bcef-401b-87dc-4cfe1b789297")
+	)
+	(label "CLKI-4"
+		(at 345.44 365.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "19c656d2-3cf1-48a3-b657-ea53f09d0138")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 332.74 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27bf2ceb-81e5-4010-b2cc-796195f676fb")
+		(property "Reference" "R143"
+			(at 334.64 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 334.64 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 332.74 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41e14d84-36df-4d53-a862-206f99dcd571")
+		)
+		(pin "2"
+			(uuid "48f62308-2455-4b93-bdcd-f9e386b3da52")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R143")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 332.74 370.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d019af5d-e653-468a-9b96-1cfb5f920b3f")
+		(property "Reference" "R144"
+			(at 334.64 369.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 334.64 372.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1002TCE"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 332.74 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08985c5d-8028-436e-b4cf-208c9f5eb602")
+		)
+		(pin "2"
+			(uuid "a50de1dc-4fdf-4861-b173-6101352e660b")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 332.74 363.22) (xy 332.74 365.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "054d1f46-6568-4489-bc77-ccc38f931b7b")
+	)
+	(wire
+		(pts
+			(xy 332.74 365.76) (xy 332.74 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4605cb23-ddc7-4f45-af35-f8e1ad9b6632")
+	)
+	(wire
+		(pts
+			(xy 332.74 358.14) (xy 332.74 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8bac3d-51e6-4ace-b7d9-6b3f3148d69c")
+	)
+	(label "1V2-4"
+		(at 332.74 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04ddd97d-bfcf-417d-80c0-4361d54bbc05")
+	)
+	(wire
+		(pts
+			(xy 332.74 373.38) (xy 332.74 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb35962-f9ec-4348-9923-86b528f1c709")
+	)
+	(label "GND4"
+		(at 332.74 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "741202cc-adcc-4488-bbc9-8d4a961b4073")
+	)
+	(wire
+		(pts
+			(xy 148.59 168.91) (xy 152.4 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4576cfb0-c427-498b-9482-d70c12b254ee")
+	)
+	(label "A1_CLKO"
+		(at 152.4 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9dff22c6-f70f-4207-b26c-1d5c37f1ff2a")
+	)
+	(wire
+		(pts
+			(xy 323.85 168.91) (xy 327.66 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b3a0a6-3140-45cd-afdc-c08794b0e16a")
+	)
+	(label "A2_CLKO"
+		(at 327.66 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f022027-841a-40fd-90f8-3e8962831149")
+	)
+	(wire
+		(pts
+			(xy 497.84 168.91) (xy 501.65 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f49ceb7-a6d0-4ab4-bbc1-23020017a2ed")
+	)
+	(label "A3_CLKO"
+		(at 501.65 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2abba911-39cb-4f74-b94d-569fc652c604")
+	)
+	(wire
+		(pts
+			(xy 147.32 290.83) (xy 151.13 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccfef202-cfa4-4dc7-a394-917247bc3cf9")
+	)
+	(label "A4_CLKO"
+		(at 151.13 290.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6cec0d5-eb29-452d-b922-70f30c35b2d3")
+	)
+	(wire
+		(pts
+			(xy 322.58 290.83) (xy 326.39 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a470cc-9933-4fde-b0d9-7f0a62070877")
+	)
+	(label "A5_CLKO"
+		(at 326.39 290.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6727b98e-0a82-4379-93ca-f849f5b04c0f")
+	)
 )

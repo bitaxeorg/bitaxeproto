@@ -841,16 +841,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 87.63) (xy 166.37 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1396c936-6be9-4bf0-85d9-ff2b6ea04695")
-	)
-	(wire
-		(pts
 			(xy 166.37 60.96) (xy 139.7 60.96)
 		)
 		(stroke
@@ -1131,16 +1121,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 87.63) (xy 166.37 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e791c71c-7571-4135-b313-32ffa9bb626b")
-	)
-	(wire
-		(pts
 			(xy 119.38 104.14) (xy 124.46 104.14)
 		)
 		(stroke
@@ -1168,16 +1148,6 @@
 			(type default)
 		)
 		(uuid "f4ac34af-72bc-4c3b-9a97-66f906815f84")
-	)
-	(wire
-		(pts
-			(xy 166.37 101.6) (xy 139.7 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec08702-3c03-43f9-b2c2-514efaf2e557")
 	)
 	(label "GND_LO"
 		(at 138.43 69.85 180)

@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
 	(generator_version "10.99")
 	(uuid "61fe8d2c-9301-4ad9-8caf-c47acfa835b0")
@@ -5042,7 +5042,7 @@
 				sy2rbPijU2eKyn1Kx583DimsiYEFzbHj8Tj7oatymPBRHcgdXWeq3/7pD8KPl1NvFdDvfFZGRlx1
 				14LPlaOB2zwm/r8PgZQTk/U69wUD|
 			)
-			(checksum "B9F53A851B40459A1172900A7139BF96")
+			(checksum "B53E50F69909B3078CBB12AF8F752D2A")
 		)
 	)
 )

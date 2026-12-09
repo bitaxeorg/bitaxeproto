@@ -110318,14 +110318,6 @@
 		(uuid "948675e1-6419-4347-8e1e-4a2264ced47b")
 	)
 	(via
-		(at 204.05 85.1)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/ASIC/GND2")
-		(uuid "96d41748-2a54-4b1d-8b45-f041c696530c")
-	)
-	(via
 		(at 197.95 82)
 		(size 0.5)
 		(drill 0.3)

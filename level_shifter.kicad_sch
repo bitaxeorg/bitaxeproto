@@ -1089,16 +1089,6 @@
 		)
 		(uuid "ba3e44a2-1bb2-47d2-8a9f-6b35f2e2a37c")
 	)
-	(label "BP_TIMING_PROBE"
-		(at 10.16 10.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "df5d6026-b469-4a5a-850f-8f5cf9fd3099")
-	)
 	(label "TX_OUT"
 		(at 177.8 60.96 180)
 		(effects

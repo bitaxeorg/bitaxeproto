@@ -14215,7 +14215,7 @@
 		)
 		(uuid "054c1921-f553-48cf-8ef1-c2b1b4960acc")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 215.9 172.72 0)
 		(effects
@@ -14560,7 +14560,7 @@
 		)
 		(uuid "7b83f872-d3ab-48f1-a6f0-38372e072c52")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 391.16 172.72 0)
 		(effects
@@ -14639,7 +14639,7 @@
 		)
 		(uuid "8e485402-650a-4d02-b07f-37ba2f7202ca")
 	)
-	(text "each chip has a 100k pull-up. Timing assumes no internal pull on nRST (TBC)."
+	(text "one node inside the package with no internal pull (per Proto); tune with the 47k."
 		(exclude_from_sim no)
 		(at 38.1 77.13 0)
 		(effects
@@ -14831,7 +14831,7 @@
 		)
 		(uuid "dd70aee9-605e-4a69-8d35-2cc01ef89fd5")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 40.64 294.64 0)
 		(effects
@@ -14876,7 +14876,7 @@
 		)
 		(uuid "e5a2ce3b-6e58-401b-80d0-d2934a7c64f9")
 	)
-	(text "To reset the chain, turn 5V_SWITCH off for at least 1 s. The other nRST pin of"
+	(text "To reset the chain, turn 5V_SWITCH off for at least 1 s. nRST pins 7 and 19 are"
 		(exclude_from_sim no)
 		(at 38.1 74.93 0)
 		(effects
@@ -14887,7 +14887,7 @@
 		)
 		(uuid "e5b1f9cb-4813-49fc-b626-2b9fccd2e931")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 391.16 294.64 0)
 		(effects
@@ -14898,7 +14898,7 @@
 		)
 		(uuid "e658bc6c-8a76-42ac-989a-4e805215d18f")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 215.9 294.64 0)
 		(effects
@@ -14909,7 +14909,7 @@
 		)
 		(uuid "e8b500bd-27da-48e2-a468-f9df43825f4a")
 	)
-	(text "Power-on reset  (RC on nRST; other nRST pin pulled up)"
+	(text "Power-on reset  (RC on nRST; pins 7 and 19 are one node)"
 		(exclude_from_sim no)
 		(at 40.64 172.72 0)
 		(effects
@@ -16308,6 +16308,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff38d606-8edc-4e6e-ba39-d67e92741763")
+	)
+	(no_connect
+		(at 147.32 275.59)
+		(uuid "f63c02cc-f50b-430d-9bc1-3c22f273e382")
+	)
+	(no_connect
+		(at 322.58 275.59)
+		(uuid "b0fd2577-75cf-43d2-b588-347ce6f628a4")
+	)
+	(no_connect
+		(at 497.84 275.59)
+		(uuid "9a848d31-e5ed-44fb-974b-48d1560e29ea")
 	)
 	(no_connect
 		(at 461.01 275.59)

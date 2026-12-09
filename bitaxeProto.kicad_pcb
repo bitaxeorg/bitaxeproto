@@ -13380,12 +13380,12 @@
 		(layer "F.Cu")
 		(uuid "34c63f10-0937-4752-845d-daaefa0fb839")
 		(transform
-			(translate -20 0)
+			(translate 73 0)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(property "Reference" "G***"
-			(at 149.85 131.88 180)
+			(at 56.85 131.88 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a2dc5432-8fe9-415d-917d-182ccdd12b6f")
@@ -13397,7 +13397,7 @@
 			)
 		)
 		(property "Value" "LOGO"
-			(at 150.6 131.88 180)
+			(at 57.6 131.88 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ad5210f0-69e0-41eb-adb5-26c0a4437eb4")
@@ -13409,7 +13409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.85 131.88 180)
+			(at 56.85 131.88 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b4ecfdc-114c-4ecd-99e1-9e4e77bb77f5")
@@ -13421,7 +13421,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.85 131.88 180)
+			(at 56.85 131.88 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1ae48e6c-05ab-4496-91e4-315fc818beb0")
@@ -38144,14 +38144,14 @@
 		(layer "F.Cu")
 		(uuid "907d8e08-6571-4b12-b379-633263138626")
 		(transform
-			(translate 174.5 64.6)
+			(translate 174.5 64.95)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U38"
-			(at 0 2.4 0)
+			(at 0 2.75 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ec797bda-1b6a-4e0d-9243-8250aa885f20")
@@ -38163,7 +38163,7 @@
 			)
 		)
 		(property "Value" "TLV9061IDBVR"
-			(at 0 -2.4 0)
+			(at 0 -2.05 0)
 			(layer "F.Fab")
 			(uuid "13ae0d9b-4798-462b-8818-fb36c18c57c3")
 			(effects
@@ -38174,7 +38174,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9061.pdf"
-			(at 0 0 0)
+			(at 0 0.35 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "203f4599-68df-4630-927d-f65e489dc529")
@@ -38185,7 +38185,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0.35 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c8a495db-fdc1-465a-9f9e-8ae452a67762")
@@ -38199,7 +38199,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "94cc3d31-1689-438c-9c35-fb8aaf322ba8")
+			(uuid "1f134c8b-56df-4b4f-9a88-0b2980e13a96")
 			(effects
 				(font
 					(size 1 1)
@@ -38212,7 +38212,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "04bbce42-38b2-4f10-a481-ee94a4a2c898")
+			(uuid "cf85789d-4f06-4219-9744-591487f4a057")
 			(effects
 				(font
 					(size 1 1)
@@ -38225,7 +38225,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "beb4f901-4b99-47b1-b9fc-01aa10b0870f")
+			(uuid "38837eef-8577-464d-9627-0afe8ecd1030")
 			(effects
 				(font
 					(size 1 1)
@@ -38238,7 +38238,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d9288003-7cec-4ff8-b948-740b13725e6d")
+			(uuid "a4512887-a645-42cc-bf7e-50be7a7aff14")
 			(effects
 				(font
 					(size 1 1)
@@ -38251,7 +38251,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5cd1321e-b2f3-461f-9912-50c1d8ce685f")
+			(uuid "5922f576-90ce-4e44-8e2e-384131da4507")
 			(effects
 				(font
 					(size 1 1)
@@ -38264,7 +38264,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63c35989-1c8f-465e-875e-9e3b859ec243")
+			(uuid "4aabf411-159d-4ca9-b596-c4d5f97df19d")
 			(effects
 				(font
 					(size 1 1)
@@ -38277,7 +38277,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f225732-99bb-44e1-abcf-b2b579142afb")
+			(uuid "a80c7a4d-b25f-4526-8380-181818dfc68f")
 			(effects
 				(font
 					(size 1 1)

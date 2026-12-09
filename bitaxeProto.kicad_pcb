@@ -130854,28 +130854,12 @@
 		(uuid "74bf285c-9df2-465a-a995-259282f3161a")
 	)
 	(via
-		(at 141.785683 128.624684)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Data/FAN_PWM")
-		(uuid "80e60ad9-51cc-46a1-9cf1-6c72036c83ca")
-	)
-	(via
 		(at 100.1 92.5)
 		(size 0.5)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/Data/FAN_PWM")
 		(uuid "f35acf1e-7af7-4306-833f-b8fbd5fb2d40")
-	)
-	(via
-		(at 122.537941 128.624684)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Data/FAN_PWM")
-		(uuid "f5eaa2b7-9a05-4075-8c9b-d93189ce0d21")
 	)
 	(segment
 		(start 100.1 92.5)
@@ -131590,14 +131574,6 @@
 		(uuid "e387392b-3024-46da-b67b-098df08d7dba")
 	)
 	(via
-		(at 139.889919 129.163802)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Data/FAN_TACH")
-		(uuid "19d9f796-1265-4e99-844c-239475600334")
-	)
-	(via
 		(at 142.5 131)
 		(size 0.5)
 		(drill 0.3)
@@ -131612,14 +131588,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "/Data/FAN_TACH")
 		(uuid "98d339ab-5eb6-459b-8d26-2ddd1c268ffa")
-	)
-	(via
-		(at 119.070826 129.163802)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Data/FAN_TACH")
-		(uuid "bcb80fb7-6e5d-4111-b514-51db7e24d405")
 	)
 	(segment
 		(start 98.61 94.21)

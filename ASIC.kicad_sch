@@ -17059,16 +17059,6 @@
 	)
 	(wire
 		(pts
-			(xy 497.84 275.59) (xy 502.92 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1609b804-fc10-4a69-957a-97da191a71a3")
-	)
-	(wire
-		(pts
 			(xy 83.82 115.57) (xy 83.82 119.38)
 		)
 		(stroke
@@ -17509,16 +17499,6 @@
 	)
 	(wire
 		(pts
-			(xy 431.8 177.8) (xy 439.42 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2126602f-10dd-4705-9f91-3b6fc4af5caa")
-	)
-	(wire
-		(pts
 			(xy 147.32 285.75) (xy 152.4 285.75)
 		)
 		(stroke
@@ -17846,16 +17826,6 @@
 			(type default)
 		)
 		(uuid "2f50e19d-9516-40fb-bdbf-db888f8204bd")
-	)
-	(wire
-		(pts
-			(xy 444.5 299.72) (xy 459.74 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f8c6b48-7795-476e-a61e-56207658dedf")
 	)
 	(wire
 		(pts
@@ -18639,16 +18609,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 177.8) (xy 88.9 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46134453-e285-4183-b024-a15b0c766808")
-	)
-	(wire
-		(pts
 			(xy 497.84 251.46) (xy 500.38 251.46)
 		)
 		(stroke
@@ -19149,16 +19109,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 299.72) (xy 284.48 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5933cb92-4fd0-4176-b17e-ac103c35a14f")
-	)
-	(wire
-		(pts
 			(xy 248.92 278.13) (xy 251.46 278.13)
 		)
 		(stroke
@@ -19376,16 +19326,6 @@
 			(type default)
 		)
 		(uuid "5f26d5bb-2bc9-413c-a2dd-2e3a76392152")
-	)
-	(wire
-		(pts
-			(xy 81.28 299.72) (xy 88.9 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f2df370-2cce-452c-b1c0-dc5bc682b648")
 	)
 	(wire
 		(pts
@@ -19689,16 +19629,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 177.8) (xy 109.22 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a7c1437-30ad-481f-a832-f254191a6395")
-	)
-	(wire
-		(pts
 			(xy 370.84 166.37) (xy 370.84 168.91)
 		)
 		(stroke
@@ -19906,16 +19836,6 @@
 			(type default)
 		)
 		(uuid "6f724d6f-f643-4e41-aa8f-59448364b0d9")
-	)
-	(wire
-		(pts
-			(xy 269.24 177.8) (xy 284.48 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f76650f-8501-460c-9895-7500ba627f94")
 	)
 	(wire
 		(pts
@@ -21226,16 +21146,6 @@
 			(type default)
 		)
 		(uuid "9c2a0eaa-32fe-4061-aef1-b2fce6f39949")
-	)
-	(wire
-		(pts
-			(xy 322.58 275.59) (xy 327.66 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c6dc56a-bd18-4764-8960-048d72933562")
 	)
 	(wire
 		(pts
@@ -22749,16 +22659,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 177.8) (xy 264.16 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc91c2f5-a546-4505-a828-a0ebeb26c91e")
-	)
-	(wire
-		(pts
 			(xy 53.34 200.66) (xy 50.8 200.66)
 		)
 		(stroke
@@ -23179,16 +23079,6 @@
 	)
 	(wire
 		(pts
-			(xy 444.5 177.8) (xy 459.74 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcab08cf-edac-42c0-80ef-8c2c59374c67")
-	)
-	(wire
-		(pts
 			(xy 449.58 251.46) (xy 447.04 251.46)
 		)
 		(stroke
@@ -23266,16 +23156,6 @@
 			(type default)
 		)
 		(uuid "e151c744-04aa-4fbf-8e5d-1cdd599d53a4")
-	)
-	(wire
-		(pts
-			(xy 147.32 275.59) (xy 152.4 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e173682e-cd50-49f5-a1d8-95727eba5055")
 	)
 	(wire
 		(pts
@@ -23406,16 +23286,6 @@
 			(type default)
 		)
 		(uuid "e77cd69b-6d90-4cef-8edd-17f22aae3a2b")
-	)
-	(wire
-		(pts
-			(xy 93.98 299.72) (xy 109.22 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e791d9f1-ff90-430e-a0b6-9d69f244a470")
 	)
 	(wire
 		(pts
@@ -23606,16 +23476,6 @@
 			(type default)
 		)
 		(uuid "edf0e818-0220-4322-a82b-db622bbd1e6f")
-	)
-	(wire
-		(pts
-			(xy 256.54 299.72) (xy 264.16 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee134447-ab6a-4a82-a3ec-c8a9896ee6c8")
 	)
 	(wire
 		(pts
@@ -24106,16 +23966,6 @@
 			(type default)
 		)
 		(uuid "fbd623a1-4ec2-4d22-a6ba-b98e54f930cf")
-	)
-	(wire
-		(pts
-			(xy 431.8 299.72) (xy 439.42 299.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbf6448d-7279-4456-8ff4-d36f485b3452")
 	)
 	(wire
 		(pts
@@ -24777,16 +24627,6 @@
 		)
 		(uuid "36f72d32-c43e-4789-9a7f-f674227b8557")
 	)
-	(label "A4_nRST_B"
-		(at 109.22 299.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "374070eb-7837-40b5-b4b2-b26bd38066d1")
-	)
 	(label "GND1"
 		(at 435.61 119.38 0)
 		(effects
@@ -24957,16 +24797,6 @@
 		)
 		(uuid "4514022e-a59c-4476-badc-82c100f43e6c")
 	)
-	(label "A2_nRST_B"
-		(at 284.48 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "46a46801-d705-4b21-81b0-8c3d09b7e575")
-	)
 	(label "GND2"
 		(at 53.34 307.34 0)
 		(effects
@@ -25086,26 +24916,6 @@
 			(justify right bottom)
 		)
 		(uuid "570ad031-1d51-484f-9749-8c9d44ea6fe6")
-	)
-	(label "1V2-3"
-		(at 256.54 299.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "578daba7-88db-49a3-8f08-e1fb887780da")
-	)
-	(label "A6_nRST_B"
-		(at 459.74 299.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "57c1193c-ab60-40e6-9855-85f34479847c")
 	)
 	(label "1V2-1"
 		(at 393.7 177.8 0)
@@ -25347,16 +25157,6 @@
 		)
 		(uuid "71fa23f8-a507-4c79-bd69-f00d11f0d4c4")
 	)
-	(label "A5_nRST_B"
-		(at 284.48 299.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "735b5160-1e19-412e-bb19-42ca036dbe6f")
-	)
 	(label "GND4"
 		(at 332.74 375.92 0)
 		(effects
@@ -25426,16 +25226,6 @@
 			(justify left bottom)
 		)
 		(uuid "7871f64a-5b85-4f31-bab4-6da54ec565d5")
-	)
-	(label "A3_nRST_B"
-		(at 459.74 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "78d4f8fc-42f1-44e9-afe5-5e059e20b66b")
 	)
 	(label "1V2-4"
 		(at 393.7 299.72 0)
@@ -25667,16 +25457,6 @@
 		)
 		(uuid "890b7122-1684-4994-9fb8-3e6bc34f7ecc")
 	)
-	(label "A1_nRST_B"
-		(at 109.22 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8cb4895b-61c1-4d3f-9b2d-69af00b9eec7")
-	)
 	(label "1V2-0"
 		(at 353.06 156.21 0)
 		(effects
@@ -25897,16 +25677,6 @@
 		)
 		(uuid "a537da07-f356-490a-a495-3e5dfe59357c")
 	)
-	(label "1V2-1"
-		(at 431.8 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a54dae4f-8db2-4624-99a5-bbe7cca592d6")
-	)
 	(label "1V2-2"
 		(at 149.86 320.04 180)
 		(effects
@@ -25916,16 +25686,6 @@
 			(justify right bottom)
 		)
 		(uuid "a625ee38-b256-4c59-939f-c913164b256e")
-	)
-	(label "1V2-0"
-		(at 256.54 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a733f9fa-c117-4213-a65b-4345cffd4571")
 	)
 	(label "A6_nRST"
 		(at 457.2 273.05 180)
@@ -25996,16 +25756,6 @@
 			(justify right bottom)
 		)
 		(uuid "af7d8a1c-533d-4311-8a12-21f9d3e6d4cc")
-	)
-	(label "1V2"
-		(at 81.28 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0df5a28-0fb1-47b7-8150-cefe75e4ac8e")
 	)
 	(label "A2_nRST"
 		(at 281.94 153.67 180)
@@ -26207,16 +25957,6 @@
 		)
 		(uuid "c604e25b-c18e-4c99-bdde-782e356f0e1c")
 	)
-	(label "1V2-4"
-		(at 431.8 299.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c68422d1-8a7b-465e-8324-9fdd24aa1ecf")
-	)
 	(label "GND0"
 		(at 342.9 201.93 180)
 		(effects
@@ -26237,16 +25977,6 @@
 		)
 		(uuid "c6cdc992-d463-4f35-a401-40b04191bacf")
 	)
-	(label "A4_nRST_B"
-		(at 152.4 275.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c76e56fd-e2a7-4c84-a873-2cd91fb60dde")
-	)
 	(label "5V_SWITCH"
 		(at 388.62 198.12 0)
 		(effects
@@ -26256,16 +25986,6 @@
 			(justify left bottom)
 		)
 		(uuid "c76fd749-7ed3-4f94-95c7-fc586078637e")
-	)
-	(label "A6_nRST_B"
-		(at 502.92 275.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c81aa0be-3f7d-4bd5-ba49-27bd652daa11")
 	)
 	(label "GND"
 		(at 190.5 175.26 0)
@@ -26326,16 +26046,6 @@
 			(justify right bottom)
 		)
 		(uuid "cde6c3d2-a4d4-4a87-a23f-2e4f8f46ba80")
-	)
-	(label "A5_nRST_B"
-		(at 327.66 275.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce8cb9cb-4ffd-43a4-b17e-6aa025bcbf35")
 	)
 	(label "0V75-1"
 		(at 457.2 158.75 180)
@@ -26776,16 +26486,6 @@
 			(justify left bottom)
 		)
 		(uuid "f9d8f41b-2239-4e0f-ba34-25324ab08b59")
-	)
-	(label "1V2-2"
-		(at 81.28 299.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fbd2bc4e-cd31-45b3-8890-a50683766c70")
 	)
 	(label "GND0"
 		(at 398.78 158.75 180)
@@ -28553,129 +28253,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 266.7 299.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0c5b2ed2-34e8-4542-ade4-c11ae0405848")
-		(property "Reference" "R133"
-			(at 266.7 297.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 266.7 302.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 266.7 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "803d22d7-543c-462c-93ef-05650735bfb7")
-		)
-		(pin "2"
-			(uuid "bc601deb-94d4-4515-b8bd-dcb6c83004d1")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R133")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 363.22 180.34 90)
 		(unit 1)
@@ -30014,129 +29591,6 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "TP54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 266.7 177.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "197014c8-d8c9-41cc-bd2d-f6f1e2817e1e")
-		(property "Reference" "R130"
-			(at 266.7 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 266.7 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 266.7 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b363e03-e26c-4ab9-be6c-6b162121fb42")
-		)
-		(pin "2"
-			(uuid "7ceed154-89f1-4f76-a4c5-525724db7023")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R130")
 					(unit 1)
 				)
 			)
@@ -48199,129 +47653,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 91.44 177.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a4bcf517-77ad-494a-930a-22dac4caed8a")
-		(property "Reference" "R129"
-			(at 91.44 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 91.44 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 91.44 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53e67bf0-def7-4e97-9f95-40850e2caa80")
-		)
-		(pin "2"
-			(uuid "6027a1b4-0803-4b34-b90a-1d5226e4ff1a")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 351.79 55.88 180)
 		(unit 1)
@@ -53329,129 +52660,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 441.96 177.8 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d285f344-3cdf-4fb9-9a08-1fd877dac55a")
-		(property "Reference" "R131"
-			(at 441.96 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 441.96 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 441.96 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3953e0fb-4309-4c56-b5e9-987c4328266d")
-		)
-		(pin "2"
-			(uuid "b76f2a80-56f5-40d7-964d-03122ac93657")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 60.96 181.61 0)
 		(unit 1)
@@ -54133,129 +53341,6 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "U23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 441.96 299.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dd67c9b8-cd67-4e51-b27b-f030bf729b09")
-		(property "Reference" "R134"
-			(at 441.96 297.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 441.96 302.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 441.96 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "709bf6b1-c187-4dab-9e6d-35759112c015")
-		)
-		(pin "2"
-			(uuid "f763bd2f-227c-403e-bb77-bfd9b8e3cf97")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R134")
 					(unit 1)
 				)
 			)
@@ -57264,129 +56349,6 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "C336")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 91.44 299.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f375d3f5-635f-4a70-b72d-6cd254509d98")
-		(property "Reference" "R132"
-			(at 91.44 297.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 91.44 302.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 91.44 299.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7264052-bad6-4809-ae31-73e17f3f644b")
-		)
-		(pin "2"
-			(uuid "a7e103c3-f670-4888-8bd0-0d288ffce835")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R132")
 					(unit 1)
 				)
 			)

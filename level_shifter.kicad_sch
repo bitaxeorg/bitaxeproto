@@ -539,17 +539,17 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "-"
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name "V-"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "4"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -575,17 +575,17 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 3.81)
-					(name "V-"
+				(pin input line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "2"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1088,6 +1088,16 @@
 			(justify left bottom)
 		)
 		(uuid "ba3e44a2-1bb2-47d2-8a9f-6b35f2e2a37c")
+	)
+	(label "BP_TIMING_PROBE"
+		(at 10.16 10.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df5d6026-b469-4a5a-850f-8f5cf9fd3099")
 	)
 	(label "TX_OUT"
 		(at 177.8 60.96 180)
@@ -2284,5 +2294,4 @@
 			)
 		)
 	)
-
 )

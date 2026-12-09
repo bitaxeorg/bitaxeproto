@@ -6766,6 +6766,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "ASIC reset is an RC at each chip: hold 5V_EN low >= 1 s to reset the chain."
+		(exclude_from_sim no)
+		(at 300.99 169.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "130749fc-1976-4ff8-9af0-ae5588fa84e4")
+	)
 	(text "U39 runs from 3V3 (2.9 to 4.5 V input) and makes ELVDD +4.6 V and ELVSS -4.0 V\n(default), up to 200 mA. CTRL enables it; pulses on CTRL set ELVSS (-1.4 to -4.4 V).\nR119 fitted: the panel's SWIRE output drives CTRL. R120 (not fitted) is the option\nto drive CTRL from GPIO21 instead. R121 keeps the supply off until CTRL is driven.\nOL_EN (the panel's enable output for other supply chips) only goes to TP60."
 		(exclude_from_sim no)
 		(at 300.99 177.8 0)
@@ -6821,6 +6832,17 @@
 			)
 		)
 		(uuid "5215b8fb-5f85-42b3-b5cc-fc1ab769e260")
+	)
+	(text "R122 keeps 5V_SWITCH off while the ESP32 is in reset or unprogrammed."
+		(exclude_from_sim no)
+		(at 300.99 167.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "578fef29-51c8-4aa0-a781-75bdaea491cb")
 	)
 	(text "RESET\n"
 		(exclude_from_sim no)
@@ -6981,6 +7003,12 @@
 		(uuid "77650c00-7664-4584-9e1f-8dbe389fe7e6")
 	)
 	(junction
+		(at 336.55 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79a3ae33-af23-41ea-bfcb-d036e3bb5b5e")
+	)
+	(junction
 		(at 304.8 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7027,6 +7055,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a714eb69-190b-4d35-9135-cf232837b57a")
+	)
+	(junction
+		(at 336.55 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad3b1b54-17a5-47fc-82d3-244cbaab8d7c")
 	)
 	(junction
 		(at 226.06 210.82)
@@ -7127,6 +7161,10 @@
 	(no_connect
 		(at 236.22 246.38)
 		(uuid "3703a86f-1d47-4172-a7ef-1a24bebe56d7")
+	)
+	(no_connect
+		(at 170.18 110.49)
+		(uuid "395bdc74-cbd1-4838-8fb5-781254b90138")
 	)
 	(no_connect
 		(at 327.66 85.09)
@@ -8202,6 +8240,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 152.4) (xy 336.55 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b9222a1-2583-4c0a-8037-91f4ec06a54a")
+	)
+	(wire
+		(pts
 			(xy 236.22 228.6) (xy 231.14 228.6)
 		)
 		(stroke
@@ -8759,6 +8807,16 @@
 			(type default)
 		)
 		(uuid "d2266ac3-000f-4904-871b-d06b984ccd50")
+	)
+	(wire
+		(pts
+			(xy 336.55 160.02) (xy 336.55 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2b93d98-b3be-464e-aa04-646dbd3c5576")
 	)
 	(wire
 		(pts
@@ -12373,6 +12431,131 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
+		(at 336.55 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68e32a8e-f5bb-4c8c-92ca-d48c34116f25")
+		(property "Reference" "R122"
+			(at 335.28 156.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 335.28 159 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "0402WGF1003TCE"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 336.55 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f062c42-7ad9-4aec-988c-ef9a54dcdec9")
+		)
+		(pin "2"
+			(uuid "783dec8a-6020-41df-8d17-a9caa6b40fe2")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/0703810a-9d38-4b42-b83c-c94ab6e668a1"
+					(reference "R122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
 		(at 364.49 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -15418,188 +15601,5 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 170.18 110.49)
-		(uuid "395bdc74-cbd1-4838-8fb5-781254b90138")
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 336.55 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "68e32a8e-f5bb-4c8c-92ca-d48c34116f25")
-		(property "Reference" "R122"
-			(at 335.28 156.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 335.28 159.0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0402WGF1003TCE"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 336.55 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f062c42-7ad9-4aec-988c-ef9a54dcdec9")
-		)
-		(pin "2"
-			(uuid "783dec8a-6020-41df-8d17-a9caa6b40fe2")
-		)
-		(instances
-			(project "bitaxeProto"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/0703810a-9d38-4b42-b83c-c94ab6e668a1"
-					(reference "R122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 336.55 152.4) (xy 336.55 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b9222a1-2583-4c0a-8037-91f4ec06a54a")
-	)
-	(wire
-		(pts
-			(xy 336.55 160.02) (xy 336.55 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2b93d98-b3be-464e-aa04-646dbd3c5576")
-	)
-	(junction
-		(at 336.55 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79a3ae33-af23-41ea-bfcb-d036e3bb5b5e")
-	)
-	(junction
-		(at 336.55 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad3b1b54-17a5-47fc-82d3-244cbaab8d7c")
-	)
-	(text "R122 keeps 5V_SWITCH off while the ESP32 is in reset or unprogrammed."
-		(exclude_from_sim no)
-		(at 300.99 167.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "578fef29-51c8-4aa0-a781-75bdaea491cb")
-	)
-	(text "ASIC reset is an RC at each chip: hold 5V_EN low >= 1 s to reset the chain."
-		(exclude_from_sim no)
-		(at 300.99 169.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "130749fc-1976-4ff8-9af0-ae5588fa84e4")
 	)
 )

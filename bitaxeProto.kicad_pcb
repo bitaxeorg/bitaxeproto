@@ -121476,14 +121476,6 @@
 		(uuid "7f09ace3-1686-400d-a3a2-086ffb8ba6e8")
 	)
 	(segment
-		(start 185.5 87)
-		(end 185.17981 87.32019)
-		(width 0.15)
-		(layer "In3.Cu")
-		(net "/ASIC/1V2-4")
-		(uuid "a54893e3-2e51-453c-846b-e4503c261560")
-	)
-	(segment
 		(start 182.6 87.5)
 		(end 181.6 87.5)
 		(width 0.15)

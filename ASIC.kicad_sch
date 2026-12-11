@@ -14515,7 +14515,7 @@
 		)
 		(uuid "664c0ee6-5096-4510-a04c-d7f26ba3bbcc")
 	)
-	(text "500 kHz at 7.8 V."
+	(text "500 kHz at 7.8 V (off-time limit). Fixed setting: 450 kHz, L1 3.3 uH."
 		(exclude_from_sim no)
 		(at 38.1 63.23 0)
 		(effects
@@ -16310,18 +16310,6 @@
 		(uuid "ff38d606-8edc-4e6e-ba39-d67e92741763")
 	)
 	(no_connect
-		(at 147.32 275.59)
-		(uuid "f63c02cc-f50b-430d-9bc1-3c22f273e382")
-	)
-	(no_connect
-		(at 322.58 275.59)
-		(uuid "b0fd2577-75cf-43d2-b588-347ce6f628a4")
-	)
-	(no_connect
-		(at 497.84 275.59)
-		(uuid "9a848d31-e5ed-44fb-974b-48d1560e29ea")
-	)
-	(no_connect
 		(at 461.01 275.59)
 		(uuid "0713260f-f8c0-4785-8ec1-3e16886ab215")
 	)
@@ -16390,8 +16378,16 @@
 		(uuid "8ecd0087-6a24-4cc6-989b-6e7429bf639f")
 	)
 	(no_connect
+		(at 497.84 275.59)
+		(uuid "9a848d31-e5ed-44fb-974b-48d1560e29ea")
+	)
+	(no_connect
 		(at 110.49 270.51)
 		(uuid "adbab580-6b5f-4ad4-a53c-650f853f78a3")
+	)
+	(no_connect
+		(at 322.58 275.59)
+		(uuid "b0fd2577-75cf-43d2-b588-347ce6f628a4")
 	)
 	(no_connect
 		(at 497.84 288.29)
@@ -16436,6 +16432,10 @@
 	(no_connect
 		(at 285.75 288.29)
 		(uuid "f1a6a1ea-0625-44c1-a79b-b7187bfb852f")
+	)
+	(no_connect
+		(at 147.32 275.59)
+		(uuid "f63c02cc-f50b-430d-9bc1-3c22f273e382")
 	)
 	(no_connect
 		(at 110.49 288.29)

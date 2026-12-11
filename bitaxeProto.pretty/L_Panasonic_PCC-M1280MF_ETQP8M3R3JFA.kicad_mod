@@ -1,0 +1,192 @@
+(footprint "L_Panasonic_PCC-M1280MF_ETQP8M3R3JFA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor, Panasonic, PCC-M1280MF, ETQP8M3R3JFA, 12.6x13.1x8.0mm, two lands per terminal, no copper in the 2 mm centre strip (Panasonic PCC-M1280MF data sheet, recommended land pattern)")
+	(tags "ferrite power automotive ETQP8M inductor")
+	(property "Reference" "REF**"
+		(at 0 -8.6 0)
+		(layer "F.SilkS")
+		
+		(uuid "b7d280c3-cf43-4f53-84b9-dcb17c342b33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Panasonic_PCC-M1280MF_ETQP8M3R3JFA"
+		(at 0 8.6 0)
+		(layer "F.Fab")
+		
+		(uuid "101bb5c4-7b3b-4044-a942-fa67d978d021")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C7.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0baec24-4963-4160-88c2-4a72aab11564")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "3.3 uH power choke coil, 3.6 mOhm typ, 27.6 A saturation"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1a74b17-fea9-4b10-b20c-274214944f7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.1 -6.67)
+		(end 3.1 -6.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7728d33-017e-4219-9386-61619c635252")
+	)
+	(fp_line
+		(start -3.1 6.67)
+		(end 3.1 6.67)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0841d827-8715-4e3b-958c-7d8293634dac")
+	)
+	(fp_line
+		(start -6.42 -1.6)
+		(end -6.42 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78fd6914-3ed3-444e-9b06-ff1fdc424624")
+	)
+	(fp_line
+		(start 6.42 -1.6)
+		(end 6.42 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "62458b95-4ee7-409f-a02a-eb9efc9e9977")
+	)
+	(fp_rect
+		(start -6.3 -6.55)
+		(end 6.3 6.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f57337ed-0724-45da-94f8-45cb3c6beb3c")
+	)
+	(fp_rect
+		(start -7.15 -7.65)
+		(end 7.15 7.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7e23e6f3-d32a-4b14-9a6e-a42e46463e4f")
+	)
+	(pad "1" smd roundrect
+		(at -5.2 -4.7)
+		(size 3.4 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.073529)
+		(uuid "c55b919f-5e1f-48e5-8a55-f91141a9f0d0")
+	)
+	(pad "1" smd roundrect
+		(at -5.2 4.7)
+		(size 3.4 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.073529)
+		(uuid "0be1da49-dbf9-419d-b7a0-4d3deeaf182c")
+	)
+	(pad "2" smd roundrect
+		(at 5.2 -4.7)
+		(size 3.4 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.073529)
+		(uuid "b19eda60-db60-44c9-b535-604736c8486f")
+	)
+	(pad "2" smd roundrect
+		(at 5.2 4.7)
+		(size 3.4 5.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.073529)
+		(uuid "cc8c3348-3ef5-4cfc-9de5-c8c836b60d3f")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "cf9c2119-cbf6-4f97-837a-babb851e71a0")
+		(name "L_centre_strip_no_copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -1 -6.55) (xy 1 -6.55) (xy 1 6.55) (xy -1 6.55)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/L_Panasonic_PCC-M1280MF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

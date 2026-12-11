@@ -192,6 +192,186 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "C_Polarized_Small_US_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized_Small_US"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_US_2_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.524) (xy -0.762 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 -0.762)
+					(mid 0 -0.3734)
+					(end 1.524 -0.762)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_US_2_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "C_Small_1"
 			(pin_numbers
 				(hide yes)
@@ -3906,6 +4086,12 @@
 		(uuid "ea69f6a7-a0e8-479c-bcaf-fbfdc376e595")
 	)
 	(junction
+		(at 118.11 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eed5c1d2-2533-498e-bee2-53a5c0d2d627")
+	)
+	(junction
 		(at 213.36 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3928,6 +4114,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5a11afc-ca4b-4dc3-a120-bc1f3e2c8dfb")
+	)
+	(junction
+		(at 118.11 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f77a26fe-51fe-4272-845d-799271fdc829")
 	)
 	(junction
 		(at 140.97 55.88)
@@ -4379,6 +4571,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 55.88) (xy 118.11 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c730651-b048-4fc0-b6cf-f15bceb79bb6")
+	)
+	(wire
+		(pts
 			(xy 269.24 87.63) (xy 269.24 96.52)
 		)
 		(stroke
@@ -4659,7 +4861,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 74.93) (xy 125.73 74.93)
+			(xy 110.49 74.93) (xy 125.73 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5109,6 +5311,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 68.58) (xy 118.11 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "818da434-444e-4d6a-9a90-36df86dc7f83")
+	)
+	(wire
+		(pts
 			(xy 177.8 80.01) (xy 177.8 82.55)
 		)
 		(stroke
@@ -5509,7 +5721,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 55.88) (xy 125.73 55.88)
+			(xy 115.57 55.88) (xy 125.73 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6488,7 +6700,7 @@
 		(uuid "baf81770-c3bb-4331-9b05-bd412f348bc9")
 	)
 	(label "GND"
-		(at 118.11 74.93 0)
+		(at 110.49 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6661,7 +6873,7 @@
 	)
 	(hierarchical_label "12V"
 		(shape input)
-		(at 123.19 55.88 180)
+		(at 115.57 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11099,7 +11311,7 @@
 				)
 			)
 		)
-		(property "Value" "1uH"
+		(property "Value" "3.3uH"
 			(at 237.0564 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11109,7 +11321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxeProto:IND-SMD_L13.8-W12.6"
+		(property "Footprint" "bitaxeProto:L_Panasonic_PCC-M1280MF_ETQP8M3R3JFA"
 			(at 237.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11120,7 +11332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AGL0000/AGL0000C7.pdf"
 			(at 237.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11142,7 +11354,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "MS1350-1R0M"
+		(property "PARTNO" "ETQP8M3R3JFA"
 			(at 237.49 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -11164,7 +11376,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Panasonic"
 			(at 237.49 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -11175,7 +11387,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C380067"
+		(property "LCSC" "C542345"
 			(at 237.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11199,6 +11411,17 @@
 		)
 		(property "Sim.Pins" ""
 			(at 237.49 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ETQP8M3R3JFA"
+			(at 237.49 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15035,6 +15258,142 @@
 			(project "bitaxeProto"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "C_Polarized_Small_US_2")
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 118.11 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd5d0a7b-0e93-4b47-b4eb-0b9ba282619c")
+		(property "Reference" "C340"
+			(at 119.38 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "56uF"
+			(at 119.634 72.136 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.3"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "20SVPF56MX"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "20SVPF56MX"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "20V"
+			(at 117.094 69.088 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2162042"
+			(at 118.11 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b70329a-7d9d-4a53-91ae-233541225119")
+		)
+		(pin "2"
+			(uuid "c7c876c8-ddd9-403f-b1bd-6356ec7e0ec6")
+		)
+		(instances
+			(project "bitaxeProto"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/24036843-8461-4d4b-b738-f953c909ed6c"
+					(reference "C340")
 					(unit 1)
 				)
 			)

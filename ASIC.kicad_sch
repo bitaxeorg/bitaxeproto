@@ -15023,6 +15023,12 @@
 		(uuid "1d8f14a7-a740-4478-9a03-3b350411c80b")
 	)
 	(junction
+		(at 189.23 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ec9c50c-9ac2-416f-98ca-763ea3883e09")
+	)
+	(junction
 		(at 411.48 177.8)
 		(diameter 0)
 		(color 0 0 0 0)

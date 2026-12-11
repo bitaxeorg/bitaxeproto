@@ -54229,14 +54229,14 @@
 		(layer "F.Cu")
 		(uuid "d3adbb9f-c5c5-48f6-a6cd-4b17131ffe77")
 		(transform
-			(translate 174.2125 99.1)
-			(rotate 180)
+			(translate 176.6 100.25)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 5 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=171, JEDEC MO-203, variant AA, https://www.jedec.org/document_search?search_api_views_fulltext=MO-203)")
 		(tags "SOT TO_SOT_SMD SC-88A SOT-353 SC-70-5")
 		(property "Reference" "U14"
-			(at 0 2.2 90)
+			(at -2.3875 -3.35 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d87af7a5-f544-4dab-a223-925bff7de754")
@@ -54248,7 +54248,7 @@
 			)
 		)
 		(property "Value" "74AUP1G126GW"
-			(at 0 -2.2 90)
+			(at -2.3875 1.05 270)
 			(layer "F.Fab")
 			(uuid "fb0844f5-38b7-433e-95c1-4baa4997872e")
 			(effects
@@ -54259,7 +54259,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74AUP1G126.pdf"
-			(at 0 0 90)
+			(at -2.3875 -1.15 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6e729037-5fc8-4cbc-81ae-a96254324e1b")
@@ -54270,7 +54270,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at -2.3875 -1.15 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fef1fc5e-9032-4075-8717-4498793c70cd")
@@ -54281,11 +54281,11 @@
 			)
 		)
 		(property "DK" "296-17993-1-ND"
-			(at -2.3875 -1.4 180)
+			(at -2.3875 -1.4 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fe9ed922-ff4f-41c1-aaf7-299fe6d90f27")
+			(uuid "c2266b95-8a7c-4ef9-b18f-f12798157554")
 			(effects
 				(font
 					(size 1 1)
@@ -54294,11 +54294,11 @@
 			)
 		)
 		(property "LCSC" "C554970"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "033cdb91-9a98-4038-8961-33ab2c5a93a5")
+			(uuid "1222538e-f7f1-4be2-a4a9-e8637b6bf04b")
 			(effects
 				(font
 					(size 1 1)
@@ -54307,11 +54307,11 @@
 			)
 		)
 		(property "PARTNO" "74AUP1G126GW,125"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c06fe78-11be-4b55-8b96-e667866af41d")
+			(uuid "ea92448b-40b2-4f82-94a2-87498bd23b8e")
 			(effects
 				(font
 					(size 1 1)
@@ -54389,7 +54389,7 @@
 			(uuid "457367cf-cd71-4e1c-a71a-2ce106d8e47c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "dfa81e3a-6deb-4dbf-b57d-d36a7717e675")
 			(effects
@@ -54400,7 +54400,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.8375 -0.65 180)
+			(at -0.8375 -0.65)
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -54408,7 +54408,7 @@
 			(uuid "2bfa0699-a2f3-4b98-97c8-f3f6ffdf7291")
 		)
 		(pad "2" smd roundrect
-			(at -0.8375 0 180)
+			(at -0.8375 0)
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -54416,7 +54416,7 @@
 			(uuid "3681812d-2efb-4cbe-b349-2383e738b05b")
 		)
 		(pad "3" smd roundrect
-			(at -0.8375 0.65 180)
+			(at -0.8375 0.65)
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -54424,7 +54424,7 @@
 			(uuid "acafdd5b-08e2-4a8b-b22b-f24c130b645e")
 		)
 		(pad "4" smd roundrect
-			(at 0.8375 0.65 180)
+			(at 0.8375 0.65)
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -54432,7 +54432,7 @@
 			(uuid "183deea0-edd8-4437-9f0b-d11e6d5a1315")
 		)
 		(pad "5" smd roundrect
-			(at 0.8375 -0.65 180)
+			(at 0.8375 -0.65)
 			(size 1.025 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)

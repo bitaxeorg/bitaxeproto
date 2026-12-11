@@ -110,7 +110,7 @@
 		(start -0.7 -1.25)
 		(end 0.7 1.25)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)

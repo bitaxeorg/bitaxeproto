@@ -317,7 +317,7 @@
 		(start -3.5 -3.5)
 		(end 3.5 3.5)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)

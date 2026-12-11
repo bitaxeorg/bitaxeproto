@@ -69,7 +69,7 @@
 		(start -5.4 -3.75)
 		(end 5.4 3.75)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(fill none)

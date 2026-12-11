@@ -57,7 +57,7 @@
 		(start -5 -5.65)
 		(end 5 5.65)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)

@@ -12,7 +12,7 @@
 		(comment 1 "OHL v2")
 	)
 	(lib_symbols
-		(symbol "Mechanical:Fiducial"
+		(symbol "bitaxeProto:Fiducial"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -109,7 +109,7 @@
 			(symbol "Fiducial_1_1")
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
+		(symbol "bitaxeProto:MountingHole"
 			(pin_names
 				(offset 1.016)
 			)
@@ -475,7 +475,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMC"
+			(property "Footprint" "bitaxeProto:D_SMC"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -625,7 +625,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
+			(property "Footprint" "bitaxeProto:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 				(at 0.254 -15.748 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1372,7 +1372,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 77.47 163.83 270)
 		(unit 1)
 		(body_style 1)
@@ -1604,7 +1604,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 77.47 171.45 270)
 		(unit 1)
 		(body_style 1)
@@ -1713,7 +1713,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 102.87 163.83 270)
 		(unit 1)
 		(body_style 1)
@@ -1822,7 +1822,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 102.87 186.69 270)
 		(unit 1)
 		(body_style 1)
@@ -1962,7 +1962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
+		(property "Footprint" "bitaxeProto:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 			(at 50.546 58.928 0)
 			(hide yes)
 			(show_name no)
@@ -2110,7 +2110,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 102.87 179.07 270)
 		(unit 1)
 		(body_style 1)
@@ -2219,7 +2219,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
+		(lib_id "bitaxeProto:Fiducial")
 		(at 52.07 162.56 0)
 		(unit 1)
 		(body_style 1)
@@ -2328,7 +2328,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "bitaxeProto:MountingHole")
 		(at 102.87 171.45 270)
 		(unit 1)
 		(body_style 1)
@@ -2437,7 +2437,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
+		(lib_id "bitaxeProto:Fiducial")
 		(at 52.07 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -2578,7 +2578,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMC"
+		(property "Footprint" "bitaxeProto:D_SMC"
 			(at 71.12 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2682,7 +2682,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
+		(lib_id "bitaxeProto:Fiducial")
 		(at 52.07 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -2791,7 +2791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
+		(lib_id "bitaxeProto:Fiducial")
 		(at 52.07 168.91 0)
 		(unit 1)
 		(body_style 1)

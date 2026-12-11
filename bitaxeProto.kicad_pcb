@@ -193,7 +193,7 @@
 			(outputdirectory "Manufacturing Files/${TITLE}-${REVISION}-gerbers")
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "00120e6f-fdef-429f-a521-fa1ef9eba840")
 		(transform
@@ -461,7 +461,7 @@
 			(uuid "781d010c-704d-4ddb-8d76-78bc548cf02e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -473,7 +473,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "003b5e58-698b-43b8-ad45-59c366f780fe")
 		(transform
@@ -529,11 +529,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d10cd96c-3793-47f1-9264-eb86256cd8d6")
+			(uuid "019ba859-e833-42d7-8bbd-3cad67ae0f2e")
 			(effects
 				(font
 					(size 1 1)
@@ -611,19 +611,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "caf62601-c57b-4f84-9560-7a0c0f4c9286")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "019ba859-e833-42d7-8bbd-3cad67ae0f2e")
 			(effects
 				(font
 					(size 1 1)
@@ -739,7 +726,7 @@
 			(uuid "6b3c60a4-c592-44ac-b218-5064f82ca750")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -751,7 +738,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0146fcf2-b2f8-47b3-a819-d95b1953e8c4")
 		(transform
@@ -1019,7 +1006,7 @@
 			(uuid "f94d7196-bb2b-48f8-9b93-b7573071c78e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1031,7 +1018,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "02ac3e10-135c-4e4a-b7b9-fba09ce26d37")
 		(transform
@@ -1312,7 +1299,7 @@
 			(uuid "1926527f-bce0-4b61-9d09-b72c5b0e82ab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1324,7 +1311,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "02af3c3e-6162-4f41-a3de-a60248744cb0")
 		(transform
@@ -1566,7 +1553,7 @@
 			(uuid "7f81075a-f300-4448-b026-0baa186a3d2b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1578,7 +1565,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "041e6768-0810-48e5-a8bb-4337a3137169")
 		(transform
@@ -1768,7 +1755,7 @@
 			(uuid "ad60eab3-781e-4208-b92c-8e875d4ee4ca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1780,7 +1767,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0545600e-292b-4c2d-a2f9-21329942d0a8")
 		(transform
@@ -2048,7 +2035,7 @@
 			(uuid "2d2d4784-37aa-4327-ad61-571f92bf0b03")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2060,7 +2047,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "08572633-7af3-451b-b8fc-5a77dbb1dda2")
 		(transform
@@ -2328,7 +2315,7 @@
 			(uuid "98a19fb4-524e-4dc7-a111-adc120f8ffc2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2340,7 +2327,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0d3d39f8-5af2-4681-a53a-a79f9628ff0b")
 		(transform
@@ -2517,7 +2504,7 @@
 			(uuid "ff115414-0cc9-4b7c-bc59-75d1de7d9946")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2529,7 +2516,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0f14542e-5a80-4b1d-be25-d19a0fac0c4c")
 		(transform
@@ -2732,7 +2719,7 @@
 			(uuid "90b72665-0982-46ba-a1ea-18dc9ce44578")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2744,7 +2731,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "100c58d8-38ce-499c-9387-d96aeed53805")
 		(transform
@@ -2986,7 +2973,7 @@
 			(uuid "bb7d66c8-b186-46a8-a6ce-20f1d06dbd4b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2998,7 +2985,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1010cac7-af63-459b-96c6-1f66131f0196")
 		(transform
@@ -3290,7 +3277,7 @@
 			(uuid "ab015921-bee2-4da7-b22b-d02fcff0de38")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3302,7 +3289,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "106c4774-5d83-4b8e-b23e-3e89a559a834")
 		(transform
@@ -3358,11 +3345,11 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80b17a10-c487-4172-b350-39dd2506dae8")
+			(uuid "8a41a3ab-94eb-4ad2-9805-aceb25db4a83")
 			(effects
 				(font
 					(size 1 1)
@@ -3440,19 +3427,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd838eb9-4d08-405d-849b-761c2913ed8f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8a41a3ab-94eb-4ad2-9805-aceb25db4a83")
 			(effects
 				(font
 					(size 1 1)
@@ -3568,7 +3542,7 @@
 			(uuid "334efd74-128b-4e08-bd4f-9f23facbaf70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3580,7 +3554,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "121416e1-a291-4436-8d99-26d94fb72b6a")
 		(transform
@@ -3636,11 +3610,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6f131fd-74e3-420b-adcd-138813e188d0")
+			(uuid "a658bcf9-5638-4b4b-983a-5f8f02315267")
 			(effects
 				(font
 					(size 1 1)
@@ -3731,19 +3705,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64507070-71ad-4e37-bf93-6d3c91fef79e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a658bcf9-5638-4b4b-983a-5f8f02315267")
 			(effects
 				(font
 					(size 1 1)
@@ -3859,7 +3820,7 @@
 			(uuid "74272acf-90a3-47f1-8542-f6a706b7f30e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3871,7 +3832,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "1260d50a-ed59-49c2-8c36-1401c1933deb")
 		(transform
@@ -4305,7 +4266,7 @@
 			(uuid "4c89f014-8dd6-4ded-acbc-d5b030d684ba")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4317,7 +4278,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "145711fb-8c35-4e97-a736-caed2103d6d5")
 		(transform
@@ -4373,11 +4334,11 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d9806e44-83df-4861-afd7-8b66a01672c6")
+			(uuid "61149f15-20f2-4ee3-86a8-d95c9f886154")
 			(effects
 				(font
 					(size 1 1)
@@ -4455,19 +4416,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a7018066-3906-45d4-8012-4cbb90a80e6e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "61149f15-20f2-4ee3-86a8-d95c9f886154")
 			(effects
 				(font
 					(size 1 1)
@@ -4583,7 +4531,7 @@
 			(uuid "891670a6-1330-410f-95cc-874a5aa901ed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4595,7 +4543,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "146a3eb4-492b-4926-861d-025aed93634f")
 		(transform
@@ -4850,7 +4798,7 @@
 			(uuid "130f2887-5b25-4cb4-a6f5-0140a976e56a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4862,7 +4810,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "154c4d58-9a33-405d-b781-347cead0d024")
 		(transform
@@ -5039,7 +4987,7 @@
 			(uuid "85efe94e-60d7-4beb-b9c6-cc880a8406bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5051,7 +4999,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "170848ef-1b06-44dc-a92b-ff800d9df97f")
 		(transform
@@ -5332,7 +5280,7 @@
 			(uuid "c27e2f3b-dcc0-41fe-80fa-18c74f960555")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5344,7 +5292,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "187a2381-e743-4d57-a8d7-960209064037")
 		(transform
@@ -5625,7 +5573,7 @@
 			(uuid "a75738d1-bc56-4385-8d64-2e8cb0dafb70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5637,7 +5585,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "18814cd2-d407-4bfd-a8eb-e945fda7eb49")
 		(transform
@@ -5918,7 +5866,7 @@
 			(uuid "3864d84b-2fe8-4340-944c-0e122a5f3b5a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5930,7 +5878,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1959d5f3-9c65-4c55-a1ab-3383b5fa4cc1")
 		(transform
@@ -6159,7 +6107,7 @@
 			(uuid "5c6d51f7-8c58-4883-916e-386dc098d0ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6171,7 +6119,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1970eea7-6701-4c0a-97e3-fc68e97c600e")
 		(transform
@@ -6413,7 +6361,7 @@
 			(uuid "5fcd32b8-b2c0-4afe-9e78-73a4e3db4718")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6425,7 +6373,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1bf60539-fa8f-4651-9901-bbd919a4bfe0")
 		(transform
@@ -6680,7 +6628,7 @@
 			(uuid "b7c86407-b5f0-45e1-966c-ccd4210dc029")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6692,7 +6640,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1cf96b88-3887-4597-bfeb-5bec450f2401")
 		(transform
@@ -6973,7 +6921,7 @@
 			(uuid "6b51157a-2613-402e-9bd9-b73dc65bb234")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6985,7 +6933,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1e6f6198-5451-4a30-a8c3-1f88d5e86680")
 		(transform
@@ -7240,7 +7188,7 @@
 			(uuid "a0411b84-1a4b-46ae-acf8-678a879c7052")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7252,7 +7200,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1fe71f25-9746-4a0c-a685-07b4d60f5178")
 		(transform
@@ -7520,7 +7468,7 @@
 			(uuid "706dcd66-b4be-463e-8166-7cfe87bdb0b9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7532,7 +7480,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "217a1fc7-fba5-45fc-9eca-a21d137de7f8")
 		(transform
@@ -7800,7 +7748,7 @@
 			(uuid "6041f78e-8b3e-4656-8b7c-a1ab685aaa88")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7812,7 +7760,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "21959964-7e39-42e3-8abf-a59081918eb1")
 		(transform
@@ -8284,7 +8232,7 @@
 			(uuid "cc23bb1c-5347-4a9d-9621-c21ee485a2a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8296,7 +8244,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "21afd3c0-ea51-4343-bd0a-d13212f2326f")
 		(transform
@@ -8588,7 +8536,7 @@
 			(uuid "2e6f7ed0-fe5b-4acf-8bcc-ebc989d2666d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8600,7 +8548,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "22910cf7-98c6-4656-9589-0b133a2fdc61")
 		(transform
@@ -8777,7 +8725,7 @@
 			(uuid "f0159b14-0b10-4fc4-8b34-34268e649ff1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8789,7 +8737,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "23357aff-0a30-4b42-bd3c-070d2466a1b4")
 		(transform
@@ -9070,7 +9018,7 @@
 			(uuid "86cd0171-d746-46ec-b487-cecc0bb6ea84")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9082,7 +9030,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "23e7e025-66b3-44c2-9f70-aeee02daf40b")
 		(transform
@@ -9337,7 +9285,7 @@
 			(uuid "3db0c578-033b-4953-a630-ad14fab465a2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9349,7 +9297,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "255fd17a-0a67-4b58-a227-b3941350b7fe")
 		(transform
@@ -9630,7 +9578,7 @@
 			(uuid "5b46c489-eadf-4a58-b8f3-e08608f83010")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9642,7 +9590,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "26581546-94d4-43a2-8de1-10e3b2926b67")
 		(transform
@@ -10089,7 +10037,7 @@
 			(uuid "52e356a3-d2c5-4cdd-8532-f1bca1b4f3e5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10101,7 +10049,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "285064cf-d833-426f-b8ef-ef568a9cb222")
 		(transform
@@ -10356,7 +10304,7 @@
 			(uuid "585c1482-7e5e-48bd-bee3-67c35fc82dcb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10368,7 +10316,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "291fe869-9722-4467-91a6-b45b4c68b29d")
 		(transform
@@ -10610,7 +10558,7 @@
 			(uuid "8a8841e2-ea91-4c24-b54e-26998f015ad0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10622,7 +10570,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "2b44ffa9-cc38-48ea-81c8-6f80f465fd34")
 		(transform
@@ -11056,7 +11004,7 @@
 			(uuid "cc969e13-028a-4d1a-884d-53b819cbd197")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11068,7 +11016,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2b81e970-a5ab-4a16-b2a3-4397ef97145d")
 		(transform
@@ -11310,7 +11258,7 @@
 			(uuid "314b6b31-f9c0-45f1-83a4-ef83a9a6f86e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11322,7 +11270,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2c81ebed-9552-4edc-a1eb-b12a6b15fa23")
 		(transform
@@ -11603,7 +11551,7 @@
 			(uuid "f8e02344-9262-494b-a6e5-7c53c8a91176")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11856,7 +11804,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2dc689b0-9219-46fa-b2ed-41deef327dc2")
 		(transform
@@ -12098,7 +12046,7 @@
 			(uuid "409045dc-b20a-44a6-a0d4-e6dda74f3702")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12110,7 +12058,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2e661010-09bf-412c-9e6f-18a15cb301ce")
 		(transform
@@ -12391,7 +12339,7 @@
 			(uuid "01466623-2caf-472f-9531-afd6f493813c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12403,7 +12351,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2ff206ff-2fa3-4ef5-b49b-81385bd98779")
 		(transform
@@ -12593,7 +12541,7 @@
 			(uuid "94b416fc-76a8-49cb-957f-c208369e03e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12605,7 +12553,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3223b426-9cf4-4cf9-a602-1d7653651d02")
 		(transform
@@ -12661,11 +12609,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f1cb1d74-89f8-4f5b-a35e-651b6450a709")
+			(uuid "58410e77-64aa-48df-bdab-41a600fbf709")
 			(effects
 				(font
 					(size 1 1)
@@ -12743,19 +12691,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0f60af0-27bd-4c10-af94-cc7ed44badcf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "58410e77-64aa-48df-bdab-41a600fbf709")
 			(effects
 				(font
 					(size 1 1)
@@ -12871,7 +12806,7 @@
 			(uuid "7bb544e7-35a2-4c5c-a5e0-44e900114482")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12883,7 +12818,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "34bde403-e578-4222-9dfc-e316c259ec62")
 		(transform
@@ -13125,7 +13060,7 @@
 			(uuid "30c25452-e631-485b-b749-232e6065cf28")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13779,7 +13714,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3543e59a-8b7e-4411-94b9-294e445ca165")
 		(transform
@@ -14047,7 +13982,7 @@
 			(uuid "e4257020-73df-4952-9833-c266df9d9b1b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14059,7 +13994,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "35f06230-1ac3-4197-9c3c-692c9318572e")
 		(transform
@@ -14249,7 +14184,7 @@
 			(uuid "35a36c00-7f93-4ba5-b25e-7b30ab400475")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14261,7 +14196,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "369163bb-1c4a-456f-9cb9-1425c6c54cb9")
 		(transform
@@ -14542,7 +14477,7 @@
 			(uuid "c6f92a33-db2a-4c72-9c52-52ac24200e23")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14554,7 +14489,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "379d147d-0118-4962-a1a1-23d00fed0a1a")
 		(transform
@@ -14835,7 +14770,7 @@
 			(uuid "f474cf65-7983-4ef6-9030-6591df3c1dcc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14847,7 +14782,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3bc470b8-a67e-4ca0-8705-a40a758b8136")
 		(transform
@@ -15050,7 +14985,7 @@
 			(uuid "3afa7a0e-8610-478d-b4ed-1edb78a7bdd9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15062,7 +14997,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "3c145deb-ac7b-4d28-a7f3-d2dedc176096")
 		(transform
@@ -15509,7 +15444,7 @@
 			(uuid "6ec0293a-845b-4a10-ba5d-1393eeedaf12")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15521,7 +15456,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3c457039-036e-40b5-bfcc-43bee4b2ecc8")
 		(transform
@@ -15698,7 +15633,7 @@
 			(uuid "0b18c9a6-5b2b-4f51-9fc7-aeaaa9113532")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15912,7 +15847,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3cdf51ee-1427-4a81-b8cd-e1ff804e510c")
 		(transform
@@ -16193,7 +16128,7 @@
 			(uuid "ded45c19-c968-4b93-b3ba-9428089e1fee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16205,7 +16140,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3e2d0971-b2a9-4bed-b924-8865271d7ced")
 		(transform
@@ -16491,7 +16426,7 @@
 			(uuid "9968cd87-22ce-4a65-b50e-416c7701a75d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16503,7 +16438,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3e83dce8-7f23-4b1e-b546-bccdb232ee63")
 		(transform
@@ -16706,7 +16641,7 @@
 			(uuid "ae296624-9489-4c4a-b0f3-d868232309bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16718,7 +16653,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "40ad6560-8dcc-4c8a-9045-c4a43d591b14")
 		(transform
@@ -16960,7 +16895,7 @@
 			(uuid "1312c1ad-423e-4489-b2f6-e0f702812902")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16972,7 +16907,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "40d526db-6a06-44d5-bd23-9691e59a8838")
 		(transform
@@ -17149,7 +17084,7 @@
 			(uuid "fbc07686-ddd2-4b32-9918-16af8a1ce5cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17161,7 +17096,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "41318e40-3fbd-4b0a-96f9-8bfd33deedb4")
 		(transform
@@ -17453,7 +17388,7 @@
 			(uuid "1e1c721b-e7f1-4927-bce8-0e925e2fd627")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17465,7 +17400,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4184db91-838f-4523-a6bf-b7175cdffc15")
 		(transform
@@ -17694,7 +17629,7 @@
 			(uuid "6c57d2ec-8e47-4a15-bf5b-ab9cae51c75d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17706,7 +17641,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "419a22f9-d3c5-4620-8c5a-073325536028")
 		(transform
@@ -17883,7 +17818,7 @@
 			(uuid "783a9e6b-2609-4616-ab81-869bc6a27d30")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18117,7 +18052,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "41d8cd4f-3df3-4b7d-8261-ab4a98463e60")
 		(transform
@@ -18409,7 +18344,7 @@
 			(uuid "e57caeaf-20bb-4fc1-a287-8fd89e1ff390")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18421,7 +18356,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "43867a04-6444-4e13-9a81-43610d7c8412")
 		(transform
@@ -18650,7 +18585,7 @@
 			(uuid "ee8c3678-6866-4fb9-89a9-711ea58b7d96")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18891,7 +18826,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "456b44ba-d2d3-4a39-84c8-0579983f2384")
 		(transform
@@ -19172,7 +19107,7 @@
 			(uuid "144d81d3-4fc3-4cd2-aa17-31575f3eb771")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19184,7 +19119,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "47b2722b-37b9-4ea1-a546-d1ff26c09855")
 		(transform
@@ -19465,7 +19400,7 @@
 			(uuid "f55773c7-545e-430f-ba6f-d0e05557f1f1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19477,7 +19412,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4880bd44-41cb-43e9-a9d2-51f2d50e3278")
 		(transform
@@ -19769,7 +19704,7 @@
 			(uuid "a83a9278-e782-49f4-b4b0-6e55c091d278")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19781,7 +19716,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4af5a3f3-de83-4357-a16d-b51fd1c648e7")
 		(transform
@@ -20073,7 +20008,7 @@
 			(uuid "38ba7db2-dff6-465a-9625-10d731c89364")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20085,7 +20020,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4d26de8c-a6c2-41d7-8620-a4c3787c3403")
 		(transform
@@ -20314,7 +20249,7 @@
 			(uuid "707bdc33-c622-4c85-ab08-3f81da8f69d0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20326,7 +20261,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4d488b06-39f3-4089-97a7-21af1f0386b9")
 		(transform
@@ -20555,7 +20490,7 @@
 			(uuid "ccd4dea2-c919-4c5e-b900-e45812c37ea0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20567,7 +20502,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4e9ad5eb-fdab-458e-8b06-7578ef5b8c73")
 		(transform
@@ -20848,7 +20783,7 @@
 			(uuid "32208e39-f3aa-40f6-8691-ce8320c719b3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20860,7 +20795,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4fe7a2e0-3df7-4283-8705-2e73e4b08022")
 		(transform
@@ -21037,7 +20972,7 @@
 			(uuid "89f8f686-186b-4e6d-a47c-7fbda98ebf69")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21049,7 +20984,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "50afd698-a79d-40e3-bab8-ccda116a853e")
 		(transform
@@ -21496,7 +21431,7 @@
 			(uuid "1ce7ee7f-62ef-47b6-a1a0-ebe1d5ac6de0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21710,7 +21645,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5223c92f-ac2c-4c58-8362-6fde51749bcd")
 		(transform
@@ -21887,7 +21822,7 @@
 			(uuid "abfbd61e-ca4e-462b-a9df-bc496342ca2b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21899,7 +21834,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "5291abbc-9fd3-4690-b781-f2023ab7eff3")
 		(transform
@@ -22346,7 +22281,7 @@
 			(uuid "56b136a6-7ad3-4bed-9693-cc82baab3012")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22358,7 +22293,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "52a576db-9eb3-4888-bccf-9f81a738e1b2")
 		(transform
@@ -22535,7 +22470,7 @@
 			(uuid "b91ad72f-54cb-4a0a-b450-c76796ff5074")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22547,7 +22482,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "54bc9ad0-c803-4a03-afce-ae6781102fb0")
 		(transform
@@ -22724,7 +22659,7 @@
 			(uuid "0d9e89dd-fa39-47e9-aff0-fe78e682d419")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22736,7 +22671,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "57748be0-6928-43b4-906e-fa50e93ee692")
 		(transform
@@ -23017,7 +22952,7 @@
 			(uuid "53f68a42-800c-4c4f-b411-9afe72800d79")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23029,7 +22964,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "57ec554e-1bb5-4dad-abc4-c2aece6f8af1")
 		(transform
@@ -23310,7 +23245,7 @@
 			(uuid "a1959575-aec1-4008-9f16-7969cc6e53b2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23322,7 +23257,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "585abf18-3dc4-4974-8bbd-bbd543c8ec33")
 		(transform
@@ -23577,7 +23512,7 @@
 			(uuid "74d2ed86-f7b5-40fc-bfce-a3c4c0552d3f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23589,7 +23524,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "597f11ab-6110-4e1a-b5a4-f873fdb4be77")
 		(transform
@@ -23792,7 +23727,7 @@
 			(uuid "5f519474-3f1d-4ab1-b699-0ef0d79f341b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23804,7 +23739,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5a0d64e5-4194-4142-b372-c031ae526cf3")
 		(transform
@@ -24072,7 +24007,7 @@
 			(uuid "843cbbf2-9306-410e-adc9-5cdefa6329bd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24084,7 +24019,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5aae8cad-ef29-4abd-9c90-c91ab2e3a01e")
 		(transform
@@ -24365,7 +24300,7 @@
 			(uuid "dc85576a-30de-4079-91ad-8dcba0f10de2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24377,7 +24312,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5ae9e995-8945-4cb0-8502-3ccedc8d8ec8")
 		(transform
@@ -24658,7 +24593,7 @@
 			(uuid "dd3b7ef0-06a5-4856-aa9c-c018dc241a7b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24670,7 +24605,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5de6ad25-8016-4aa4-847e-e36dab7cf52e")
 		(transform
@@ -24873,7 +24808,7 @@
 			(uuid "1e825823-02e0-4c42-aaa7-2e5f3fac64c5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24885,7 +24820,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "60a8bce2-3b80-4951-9c11-3515cb35c86c")
 		(transform
@@ -25127,7 +25062,7 @@
 			(uuid "c3ff0965-41d3-4c9b-92c9-69626f742930")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25139,7 +25074,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "61267f4a-854d-4186-bd4b-72108132323c")
 		(transform
@@ -25420,7 +25355,7 @@
 			(uuid "10ddcb37-1799-4ccb-bd84-8f5b549fb6a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25432,7 +25367,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "621c007b-9d76-41cc-a1cf-afb93a17ca19")
 		(transform
@@ -25700,7 +25635,7 @@
 			(uuid "eba0d1f7-6c4b-4544-8d1c-092432533230")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25712,7 +25647,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "628bfcbb-9035-4b64-971d-2b3ff1023263")
 		(transform
@@ -25889,7 +25824,7 @@
 			(uuid "e5ce60d1-e4ba-46a7-b6b9-d021a19b200b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26142,7 +26077,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6534ba7e-a278-4644-9d6e-878560c9bb12")
 		(transform
@@ -26332,7 +26267,7 @@
 			(uuid "84276bf7-251e-4fcd-b1a8-37d829ee36f6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26344,7 +26279,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "65f4240d-fb2c-41ba-8e89-2093cc0b2dc6")
 		(transform
@@ -26612,7 +26547,7 @@
 			(uuid "7273417e-a641-422f-9c23-3569d8233508")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26624,7 +26559,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6764d1e9-ac9e-4f8f-a3a8-86f8cdd09518")
 		(transform
@@ -26892,7 +26827,7 @@
 			(uuid "d40fb8a4-7932-460a-bc7a-d584b40d6b86")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26904,7 +26839,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "67b18056-ed25-42fe-b9ad-a28792700bec")
 		(transform
@@ -26960,11 +26895,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eee29d8f-cc6c-4120-835b-25a375128da0")
+			(uuid "df21af77-14d2-47bc-ae8f-76ae17d6ff48")
 			(effects
 				(font
 					(size 1 1)
@@ -27055,19 +26990,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "202fc6bd-5770-4dc3-ba92-f766d7e0d95c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "df21af77-14d2-47bc-ae8f-76ae17d6ff48")
 			(effects
 				(font
 					(size 1 1)
@@ -27183,7 +27105,7 @@
 			(uuid "d0844128-6c31-44f2-8b4c-f893bbd1b12c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27195,7 +27117,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "67fc7a55-9923-4676-ab12-104585df047a")
 		(transform
@@ -27642,7 +27564,7 @@
 			(uuid "f88b79b0-6ce1-4462-b3fe-aa3a2403d615")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27895,7 +27817,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6b16645f-bb41-44b2-8448-fbe2e93f17a6")
 		(transform
@@ -28072,7 +27994,7 @@
 			(uuid "fc707ca8-80af-420d-9008-d2855bf438ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28084,7 +28006,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6bab1e6f-51f6-4188-a0d1-f92bc938fb89")
 		(transform
@@ -28376,7 +28298,7 @@
 			(uuid "902452b0-5c38-4e81-a694-2ca260555bbf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28388,7 +28310,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6cc23045-8321-440e-9cfe-e7a4a7a85aaa")
 		(transform
@@ -28680,7 +28602,7 @@
 			(uuid "c4b7e651-4f89-4140-9131-d468274c820c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28692,7 +28614,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "6e1e6fd0-5461-4884-bfb7-25f41464ad19")
 		(transform
@@ -29164,7 +29086,7 @@
 			(uuid "3027cac3-cc59-4866-b147-68c19ce62255")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29176,7 +29098,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "708c11bb-61ac-4b11-9912-f74e3a9854e9")
 		(transform
@@ -29444,7 +29366,7 @@
 			(uuid "21f96a53-3b46-4078-bdc3-3f82c98dbee4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29456,7 +29378,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "70d36a3c-2617-41c0-99ac-64ba03b981c3")
 		(transform
@@ -29737,7 +29659,7 @@
 			(uuid "ac39f03b-48f8-46bd-9ea6-f5115405ad57")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29749,7 +29671,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "724bf756-fdbc-4e2e-86f5-08fe1efb5fd6")
 		(transform
@@ -30017,7 +29939,7 @@
 			(uuid "aec7ec98-3c66-498e-9dc4-ef2ad8b56418")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30029,7 +29951,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "753db229-ad83-4fab-893f-dbfad1c2b9eb")
 		(transform
@@ -30321,7 +30243,7 @@
 			(uuid "8e63467e-4b68-4d81-bfeb-65c7ff1f6508")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30333,7 +30255,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "75d5e45b-1372-40ec-b76c-097901531c41")
 		(transform
@@ -30625,7 +30547,7 @@
 			(uuid "53e6e5d6-a428-4692-86e4-57bc28ca9073")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30637,7 +30559,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "763ba0d8-7727-47e4-86f3-fcb18f98f015")
 		(transform
@@ -30929,7 +30851,7 @@
 			(uuid "a6bfff04-fd68-4fbd-82a1-6669c2157c37")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30941,7 +30863,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "786f972b-644a-40fe-864e-b9104b8982c1")
 		(transform
@@ -31183,7 +31105,7 @@
 			(uuid "a33c6e43-eb9e-404c-9d07-7af6568518a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31195,7 +31117,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "78e2f563-b1b2-494a-9486-975e8b1203b2")
 		(transform
@@ -31476,7 +31398,7 @@
 			(uuid "0ad088cf-0d26-4de4-8359-22ac532b6c8c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31488,7 +31410,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7d990332-32fb-4d6d-966f-883a7642e30f")
 		(transform
@@ -31730,7 +31652,7 @@
 			(uuid "acfed1aa-09c4-4139-ae16-c6e213c51451")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31742,7 +31664,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7e019c4a-a039-4f99-83e6-46e83bbcc874")
 		(transform
@@ -32034,7 +31956,7 @@
 			(uuid "e699bc1b-1ee2-4db3-89c5-1592b9e7e94d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32046,7 +31968,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7e9683f8-3ec8-4ed1-8321-bd2c12fdbe29")
 		(transform
@@ -32288,7 +32210,7 @@
 			(uuid "1cb9af98-ccd1-45dd-9fac-8629d762351e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32300,7 +32222,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7f412b7c-9405-4875-bebd-bf80311e10b9")
 		(transform
@@ -32599,7 +32521,7 @@
 			(uuid "1f1b2034-fba8-421e-8ef0-9bd88125f651")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32611,7 +32533,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7f6bc4a5-8b8f-40b6-8ada-189827a05680")
 		(transform
@@ -32866,7 +32788,7 @@
 			(uuid "104f94c5-d004-47a5-9828-e397cab0469c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32878,7 +32800,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7fa630b5-aad0-40b7-9368-83c635cbae69")
 		(transform
@@ -33068,7 +32990,7 @@
 			(uuid "7c05b4f6-d3c6-49ad-9862-4b2d845dcd17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33080,7 +33002,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8361829b-cdfa-4eb5-9083-fadfdec00ad2")
 		(transform
@@ -33335,7 +33257,7 @@
 			(uuid "de7a6e0c-38d5-404d-962e-83425238e340")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33347,7 +33269,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "83e2dc44-6c38-4a76-b302-9dcfe319ed04")
 		(transform
@@ -33589,7 +33511,7 @@
 			(uuid "70336263-b8b8-432a-91b7-1b61fc368374")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33601,7 +33523,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8407c2cb-33ac-4732-a948-25df76b02d27")
 		(transform
@@ -33791,7 +33713,7 @@
 			(uuid "51bb3d46-3807-4e46-a821-5f6f8da550f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33803,7 +33725,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "84648b92-c758-4962-a2e8-43ef4d8abc09")
 		(transform
@@ -34084,7 +34006,7 @@
 			(uuid "d2894b7b-7a6d-49db-87c3-0ed5decc3e80")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34096,7 +34018,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "8535c748-ce3b-4570-a91e-e4b61141c879")
 		(transform
@@ -34543,7 +34465,7 @@
 			(uuid "c4108bdb-12ca-4471-9cdb-8ae3847abe54")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34555,7 +34477,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "85523d48-36a9-4164-9c7d-72d185d600f8")
 		(transform
@@ -34797,7 +34719,7 @@
 			(uuid "7f9f2db8-6334-47cd-a504-5836d0f48e6b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34809,7 +34731,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8567ed96-d147-4ffb-8382-5fabf3996899")
 		(transform
@@ -35101,7 +35023,7 @@
 			(uuid "970bf60c-da34-45a2-870b-1d848773899d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35113,7 +35035,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "888987b9-6c9e-45cd-b588-1e00ebd433d6")
 		(transform
@@ -35585,7 +35507,7 @@
 			(uuid "83c1b725-b146-4535-a577-b2468bf13935")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35597,7 +35519,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "88f9b9a4-003e-49ff-aef3-fe2c7dd968b5")
 		(transform
@@ -35889,7 +35811,7 @@
 			(uuid "69b7d216-2816-438e-916d-967402743213")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35901,7 +35823,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "89dd7a7d-3776-41a3-a1ad-15f1c18418ab")
 		(transform
@@ -35957,11 +35879,11 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aefbc7db-202b-469c-b989-0aff483588d4")
+			(uuid "6717a9e1-dd7e-4eff-83df-019d87df22e5")
 			(effects
 				(font
 					(size 1 1)
@@ -36039,19 +35961,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3d968b8-1d62-4ed7-b560-dbffbde36181")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6717a9e1-dd7e-4eff-83df-019d87df22e5")
 			(effects
 				(font
 					(size 1 1)
@@ -36167,7 +36076,7 @@
 			(uuid "b954eaa4-f2e8-46b7-9297-6f2b0e466e08")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36179,7 +36088,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8a5d42db-6b8d-4e88-a78c-edd90815082c")
 		(transform
@@ -36408,7 +36317,7 @@
 			(uuid "87936c21-8e2b-4bfd-b7c8-506bce98157f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36420,7 +36329,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8a8b9aab-10c5-4548-8d88-bd1aba934834")
 		(transform
@@ -36712,7 +36621,7 @@
 			(uuid "9a0587f7-2fe3-40fc-86f1-a560f52f0f53")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36724,7 +36633,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8afbfac3-f447-4558-872d-88f9e7afa6b0")
 		(transform
@@ -36901,7 +36810,7 @@
 			(uuid "03acabd4-a7fe-4bcd-92f2-998b38c45a40")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37301,7 +37210,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8f23755a-230f-456a-a5ea-f90e1887d371")
 		(transform
@@ -37593,7 +37502,7 @@
 			(uuid "96ef0c0c-6bd8-475b-a981-0e4075f12cf4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37605,7 +37514,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "907d8e08-6571-4b12-b379-633263138626")
 		(transform
@@ -38077,7 +37986,7 @@
 			(uuid "59a22d34-4288-4b3e-8c24-f0abd84b6946")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38089,7 +37998,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9297a204-bd43-4fe3-a0b1-a52b57958ada")
 		(transform
@@ -38318,7 +38227,7 @@
 			(uuid "a410b893-4a10-48f1-8fe2-37220a76e99f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38330,7 +38239,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9304d9e2-3dd4-4df4-9129-59cc13e883b3")
 		(transform
@@ -38386,11 +38295,11 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2cb85acc-2e45-42cb-9e96-d1ee393f37e7")
+			(uuid "0d0becf1-1df5-4c1c-85ff-2050b3ea210f")
 			(effects
 				(font
 					(size 1 1)
@@ -38468,19 +38377,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44ac40d1-b101-4252-bcc3-9f2ce2f43fb5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0d0becf1-1df5-4c1c-85ff-2050b3ea210f")
 			(effects
 				(font
 					(size 1 1)
@@ -38596,7 +38492,7 @@
 			(uuid "a9a10fdd-248a-41fc-9e0d-39880aaffb4c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38608,7 +38504,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "94140818-9347-45c8-b512-edd24de66caa")
 		(transform
@@ -38900,7 +38796,7 @@
 			(uuid "3b4bac55-e1e1-46f7-a64e-12653d2173a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38912,7 +38808,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "94a0f8c1-2c42-4fb5-a9ea-1d08090c3623")
 		(transform
@@ -39359,7 +39255,7 @@
 			(uuid "39b3d60e-5892-41b3-b6d3-d645835cf155")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39371,7 +39267,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "969e69e5-d809-4d61-adbc-15f2e13852c0")
 		(transform
@@ -39818,7 +39714,7 @@
 			(uuid "f30b8c3b-26a3-4a97-9253-c92fe19a2acb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39830,7 +39726,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9823354c-0056-41ef-884d-099b4584b2ae")
 		(transform
@@ -40085,7 +39981,7 @@
 			(uuid "fb9fcd7f-b46f-4c19-98a5-b4084e169071")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40097,7 +39993,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "98988871-1b0d-4a48-9e3c-fd915d590e65")
 		(transform
@@ -40365,7 +40261,7 @@
 			(uuid "f96e9ccd-fc62-4292-b13b-4c1c86400cee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40377,7 +40273,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9b08b1a8-1794-47a1-9e93-b742e2ba491d")
 		(transform
@@ -40567,7 +40463,7 @@
 			(uuid "be6dbae9-194b-4a88-932d-234dc0f434e8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40579,7 +40475,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9b51ea76-151a-4d94-817b-ed1b15837e5a")
 		(transform
@@ -40821,7 +40717,7 @@
 			(uuid "fc616c13-923b-4c47-b395-04865fc4e08e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40833,7 +40729,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9be8ced8-4fdc-4bf4-9f89-96e31e5a58fd")
 		(transform
@@ -41010,7 +40906,7 @@
 			(uuid "8377f27a-7782-4deb-8724-2defad7a0fb5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41022,7 +40918,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9d27fecf-c441-44fa-834e-bc5d1ad9c62b")
 		(transform
@@ -41199,7 +41095,7 @@
 			(uuid "481d8a57-1739-491f-b0cf-d530d9b3a763")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41211,7 +41107,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9ddd250d-1292-4336-9a38-b02d56d43001")
 		(transform
@@ -41267,11 +41163,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1898c860-c3a0-4336-bd79-f65a81c7c087")
+			(uuid "21abf65c-5a8f-409b-b4f5-62bdebc204d9")
 			(effects
 				(font
 					(size 1 1)
@@ -41349,19 +41245,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8cbd0be0-484c-4af1-b78f-fbd8858fb2b5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21abf65c-5a8f-409b-b4f5-62bdebc204d9")
 			(effects
 				(font
 					(size 1 1)
@@ -41477,7 +41360,7 @@
 			(uuid "86d250cb-c53b-4eba-b6a0-1141e8bec5f3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41489,7 +41372,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9e4f4dc1-e202-41ac-b21e-889af612e516")
 		(transform
@@ -41781,7 +41664,7 @@
 			(uuid "86329285-0b2b-412a-a1d6-a77211d8f869")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41793,7 +41676,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9ecd4c6e-ee93-44de-8c86-c08b3032a2ec")
 		(transform
@@ -41983,7 +41866,7 @@
 			(uuid "00402036-04fd-4959-adad-32122ca30afb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41995,7 +41878,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a081d175-1eae-48ba-bd37-c7be5dc8c795")
 		(transform
@@ -42287,7 +42170,7 @@
 			(uuid "b2a1e345-b92a-4e19-a7ef-4228c3cd6bfd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42299,7 +42182,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a166d99f-bab0-43b2-adc2-3a2866f846b5")
 		(transform
@@ -42567,7 +42450,7 @@
 			(uuid "c2ca2af9-f543-496d-ac60-70f89d3e767b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42579,7 +42462,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a1d86d21-2aa9-42b0-8442-0c2e7eeaddc1")
 		(transform
@@ -42782,7 +42665,7 @@
 			(uuid "0abe131f-e0a8-491e-af6f-5d6d6f7b996e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42794,7 +42677,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "a2555f14-7053-4e9e-8b07-b4c0fdcaf1a9")
 		(transform
@@ -43228,7 +43111,7 @@
 			(uuid "58b40dbf-6e00-4a11-86ff-f3f8e673f9d2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43240,7 +43123,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a38ac7db-f311-437f-8657-b55c79e80234")
 		(transform
@@ -43495,7 +43378,7 @@
 			(uuid "06b3772d-e46f-4da2-af1f-b58b0318670f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43507,7 +43390,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a66f4d7f-2aaa-41d7-8303-d20faea5f675")
 		(transform
@@ -43710,7 +43593,7 @@
 			(uuid "aaefeab3-ea3f-4fc9-a89f-3b099f558015")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43722,7 +43605,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a68bcb85-1efc-497e-a541-5318d093eaec")
 		(transform
@@ -43990,7 +43873,7 @@
 			(uuid "39536ced-8dca-4d72-b342-cfdde0a267b9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44002,7 +43885,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a7585074-1067-4a0e-848e-fadbb55b009d")
 		(transform
@@ -44294,7 +44177,7 @@
 			(uuid "34468977-b50b-47e0-b8f9-35ab30805915")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44306,7 +44189,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a79c587f-e03f-4c37-bfb6-55c9252b0867")
 		(transform
@@ -44362,11 +44245,11 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6cfa9d7b-a698-4a47-b7de-2307208f12d1")
+			(uuid "da2a410b-ae76-47e4-81da-5a4cb5217f08")
 			(effects
 				(font
 					(size 1 1)
@@ -44444,19 +44327,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "815dd41e-b17c-4baf-b9dc-154196e594cb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "da2a410b-ae76-47e4-81da-5a4cb5217f08")
 			(effects
 				(font
 					(size 1 1)
@@ -44572,7 +44442,7 @@
 			(uuid "ca9063ee-dc9b-4317-8115-827d5b8f6dd7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44584,7 +44454,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ad912fbd-c044-4e06-854f-cb6e755ceb0a")
 		(transform
@@ -44839,7 +44709,7 @@
 			(uuid "7f030d35-d39e-4ee2-b7af-0d7e44039e4e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44851,7 +44721,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ae84503b-1c11-4127-b44d-75d9c0d4abd8")
 		(transform
@@ -45093,7 +44963,7 @@
 			(uuid "177b0de1-dc02-4cc3-ac05-d7631c1867bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45105,7 +44975,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "afa7428d-ac39-44fa-9692-61433a743f34")
 		(transform
@@ -45282,7 +45152,7 @@
 			(uuid "c09ddd3c-dd1e-457f-9927-4d54c60f5f0f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45294,7 +45164,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b03541cb-3937-4b36-aa90-dc67c847db0d")
 		(transform
@@ -45484,7 +45354,7 @@
 			(uuid "e5b797d4-e537-4303-8487-e6274246c19a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45496,7 +45366,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b0659d6a-ab53-4306-9801-a928cd5608a5")
 		(transform
@@ -45738,7 +45608,7 @@
 			(uuid "b746084c-0e67-446c-b384-dcf2af97e2bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45750,7 +45620,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b3bd58a0-095f-4f50-a309-379a65d1267d")
 		(transform
@@ -45992,7 +45862,7 @@
 			(uuid "4d81767a-fcda-4919-8cef-4542213f8c10")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46004,7 +45874,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b4429cb1-9ef7-41f8-b5c8-8587914eea83")
 		(transform
@@ -46285,7 +46155,7 @@
 			(uuid "708e9182-19e3-4d23-8982-bd5513bb2177")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46297,7 +46167,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "b49a6414-6a17-4b5c-ad13-b0528620c105")
 		(transform
@@ -46744,7 +46614,7 @@
 			(uuid "68eca985-fd3e-45e0-8942-c57e26e53a62")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46756,7 +46626,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b65575d0-6c1d-4358-a97b-8ad7278d6085")
 		(transform
@@ -47048,7 +46918,7 @@
 			(uuid "c455120e-3c5f-4fd7-af3d-9d6d321395a4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47060,7 +46930,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b6be4206-068f-4bce-a8bf-57af78404dce")
 		(transform
@@ -47302,7 +47172,7 @@
 			(uuid "af8ab27a-aa22-4795-b6ec-e98333859c50")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47314,7 +47184,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b7560056-ac5f-43f6-90eb-2bae4f19d70f")
 		(transform
@@ -47582,7 +47452,7 @@
 			(uuid "82843baa-ccb5-487d-a41c-fb7550104d9b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47594,7 +47464,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b847cd2c-4e4e-4078-a5e5-9422aab231b7")
 		(transform
@@ -47797,7 +47667,7 @@
 			(uuid "da38deae-4a03-4d8f-b215-f581ac463852")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47809,7 +47679,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b9190627-5d53-4f02-bd62-77f02768c5d6")
 		(transform
@@ -48090,7 +47960,7 @@
 			(uuid "b30626ae-ddb7-4975-a410-71a8e7224978")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48102,7 +47972,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b923f1f6-2c79-4048-92a6-c5d4022e0841")
 		(transform
@@ -48292,7 +48162,7 @@
 			(uuid "8143017c-7814-48de-bbd0-5f0ee1013cfd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48304,7 +48174,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ba4c1c96-df97-4749-bb6e-b6564c0efb7b")
 		(transform
@@ -48596,7 +48466,7 @@
 			(uuid "e31178da-59e0-46d2-bf6b-88dfd42fe911")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48608,7 +48478,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "bc0d8120-e9bd-45da-b7a7-c674acf98fda")
 		(transform
@@ -48863,7 +48733,7 @@
 			(uuid "d6dd5ce0-c4ea-4ad3-9cec-774b27f55a94")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48875,7 +48745,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "bd6a1cff-52fd-43bf-b89a-f498145172d0")
 		(transform
@@ -49143,7 +49013,7 @@
 			(uuid "a43b28c5-765b-4a82-b176-b6ec2a4b160b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49155,7 +49025,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "bdcc42d8-1b5b-4412-a8e0-97004f333453")
 		(transform
@@ -49447,7 +49317,7 @@
 			(uuid "93e2bafe-a188-4f85-8edb-4ef96194cd68")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49459,7 +49329,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "be0ffa88-ee3d-456f-a83a-2f206b8bd86d")
 		(transform
@@ -49701,7 +49571,7 @@
 			(uuid "ce4ad51d-2851-4d58-b965-a657ddaa93ca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49713,7 +49583,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "be5cac12-9fa8-4056-a2d3-e9ed9e79e444")
 		(transform
@@ -50005,7 +49875,7 @@
 			(uuid "73b5e823-e464-4d7e-abc9-20dcdf4b046f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50017,7 +49887,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "bfde18e4-5670-4aa7-800d-b6d23dfd9edf")
 		(transform
@@ -50309,7 +50179,7 @@
 			(uuid "b448af40-3853-49b0-b7c9-090f43037962")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50321,7 +50191,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c0f72fae-adbe-46f9-8434-0da730f29dbe")
 		(transform
@@ -50511,7 +50381,7 @@
 			(uuid "68f3e041-803d-4c75-918e-75fdfa73caa3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50523,7 +50393,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c1e8d61c-295b-4f7c-b4c6-207dfc242112")
 		(transform
@@ -50778,7 +50648,7 @@
 			(uuid "8fa91a92-0234-4e7d-81e0-b109d8952849")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50790,7 +50660,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c3237a8e-8d95-406b-a1c5-38ad34b7eca3")
 		(transform
@@ -51071,7 +50941,7 @@
 			(uuid "dd45b9eb-cce7-4e43-83a6-92669664c006")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51083,7 +50953,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c45779c2-795b-4524-ba91-5679f458ea55")
 		(transform
@@ -51325,7 +51195,7 @@
 			(uuid "b22cd7c9-f387-405a-92d2-d94b10fc49f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51337,7 +51207,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c6cdc929-3589-4361-bc7f-1edb9905fde1")
 		(transform
@@ -51605,7 +51475,7 @@
 			(uuid "5cd9a004-39e7-47d1-9628-a840b016ccaa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51617,7 +51487,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c95adbce-c989-4df2-9528-3ce9cf169e72")
 		(transform
@@ -51807,7 +51677,7 @@
 			(uuid "aaa0cd14-e665-4956-9d9b-18b2544cf30c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51819,7 +51689,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "cb3d2507-402b-41c7-a0de-b1e179bdb0e2")
 		(transform
@@ -52111,7 +51981,7 @@
 			(uuid "47ea8d89-439b-4447-a583-fba492497209")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52123,7 +51993,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "cd527b98-4d9f-4799-a1b2-ab319b20ee4f")
 		(transform
@@ -52300,7 +52170,7 @@
 			(uuid "ebd7817d-63d7-4886-b8d6-a4e987452ee0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52312,7 +52182,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ceb629d7-c5e5-4466-9cc3-a427e177d060")
 		(transform
@@ -52368,11 +52238,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c349bada-22a8-455c-902f-c5f6b1e48271")
+			(uuid "c1d19b36-43c2-4bee-be0d-1f5583fa2f20")
 			(effects
 				(font
 					(size 1 1)
@@ -52450,19 +52320,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aac43fef-3a53-468e-97ae-f1ae0e61413e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c1d19b36-43c2-4bee-be0d-1f5583fa2f20")
 			(effects
 				(font
 					(size 1 1)
@@ -52578,7 +52435,7 @@
 			(uuid "6d893030-92fb-49d0-b68a-17628394b8d9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52812,7 +52669,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d09f806a-c188-44fc-ba23-f66b43e5513f")
 		(transform
@@ -53002,7 +52859,7 @@
 			(uuid "c6da3f88-afbc-41be-8326-7701a173ceb4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53014,7 +52871,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d0cda092-871c-47d7-bb40-83801d8a828e")
 		(transform
@@ -53070,11 +52927,11 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e14d308-51da-413c-9f9b-1d1b9bef96f1")
+			(uuid "ad0390be-5c19-4da5-89d2-17d2a14b1ea6")
 			(effects
 				(font
 					(size 1 1)
@@ -53152,19 +53009,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b54eb743-494b-4d88-889e-8c828d35d46d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ad0390be-5c19-4da5-89d2-17d2a14b1ea6")
 			(effects
 				(font
 					(size 1 1)
@@ -53280,7 +53124,7 @@
 			(uuid "fede5754-5269-44f0-925d-fbfc3fbb2afe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53292,7 +53136,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d1aa713e-8862-4d50-a6f3-632f2c446dbf")
 		(transform
@@ -53547,7 +53391,7 @@
 			(uuid "693ad722-7f93-437e-ab42-6c100c62ff28")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53559,7 +53403,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d2b8fead-159e-4ac1-a1bc-70f642e55dd2")
 		(transform
@@ -53762,7 +53606,7 @@
 			(uuid "c12ee715-b5d8-4fe1-8337-60aaf7c406bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53774,7 +53618,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d3866b44-df38-47b1-a02f-ae1019cc85fc")
 		(transform
@@ -54003,7 +53847,7 @@
 			(uuid "36431a80-898a-4144-aa0a-ebaac597a93b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54015,7 +53859,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+	(footprint "bitaxeProto:SOT-353_SC-70-5"
 		(layer "F.Cu")
 		(uuid "d3adbb9f-c5c5-48f6-a6cd-4b17131ffe77")
 		(transform
@@ -54075,7 +53919,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "156b64ce-2898-4436-b704-f59b0ab8f733")
+			(uuid "1222538e-f7f1-4be2-a4a9-e8637b6bf04b")
 			(effects
 				(font
 					(size 1 1)
@@ -54089,19 +53933,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2266b95-8a7c-4ef9-b18f-f12798157554")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C554970"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1222538e-f7f1-4be2-a4a9-e8637b6bf04b")
 			(effects
 				(font
 					(size 1 1)
@@ -54439,7 +54270,7 @@
 			(uuid "30b912f0-aee3-49a8-a95d-a780b689784a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step"
+		(model "${KIPRJMOD}/3d/SOT-353_SC-70-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54451,7 +54282,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d3d2b92b-45db-4c00-9cd0-9fa5673cc817")
 		(transform
@@ -54654,7 +54485,7 @@
 			(uuid "3bb001fd-43f7-464c-bf5b-5978f909ad93")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54666,7 +54497,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d448fc9e-6b63-4f6c-82af-3634be073225")
 		(transform
@@ -54934,7 +54765,7 @@
 			(uuid "6eb19384-2338-48e1-a93c-9edd145a7e85")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54946,7 +54777,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d4f945f7-3182-4b33-b83f-b6566868e5eb")
 		(transform
@@ -55227,7 +55058,7 @@
 			(uuid "587a9f5f-f33b-4f19-90ed-93a6387ce679")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55239,7 +55070,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d54510fb-2e7a-4aaa-9837-28607a03b96e")
 		(transform
@@ -55416,7 +55247,7 @@
 			(uuid "7948e645-8bd5-4f86-9dfe-3d8c0480b937")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55428,7 +55259,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d5ade601-e690-4704-88a0-8afd0a47b81d")
 		(transform
@@ -55709,7 +55540,7 @@
 			(uuid "4d1798b4-65d1-4c71-8f54-b52d9a815822")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55721,7 +55552,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d5fd330e-e253-4998-9d22-7d225b36aea0")
 		(transform
@@ -55976,7 +55807,7 @@
 			(uuid "98b834c9-c0e3-4948-be3a-3f82e08172b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55988,7 +55819,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d76a39fa-c67f-4327-8f17-1f2cda96ff2a")
 		(transform
@@ -56178,7 +56009,7 @@
 			(uuid "4d2f3078-93b4-4ad8-aa78-3bfb63ed0cb3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56190,7 +56021,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d7d75a6a-2cd2-473a-93f6-f938c0ec7de5")
 		(transform
@@ -56380,7 +56211,7 @@
 			(uuid "8db338d4-5496-4889-95ef-8ee27c9f2c18")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56392,7 +56223,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "d82b1d32-fe99-43e7-aedc-d47a5ba476a7")
 		(transform
@@ -56839,7 +56670,7 @@
 			(uuid "fbdbe35c-16da-4d73-9ed2-81b76ad47687")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56851,7 +56682,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "db637482-6c08-4342-8ac9-fe489721bb3d")
 		(transform
@@ -57143,7 +56974,7 @@
 			(uuid "25316802-4e9a-46b2-b4be-535c71aca0d3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57155,7 +56986,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "db6608ea-4a00-4b69-aedc-c804f22aaec6")
 		(transform
@@ -57423,7 +57254,7 @@
 			(uuid "b9283a44-a430-49d2-bf0b-a303b0250919")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57435,7 +57266,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "db94a7aa-2bbd-40d7-a2ae-45ce7e0c7432")
 		(transform
@@ -57612,7 +57443,7 @@
 			(uuid "bef7a2e2-1932-4efb-8b66-ea0932751b47")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57772,7 +57603,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "dd23dcaf-0af4-4c33-849e-900eab12baa6")
 		(transform
@@ -58064,7 +57895,7 @@
 			(uuid "23931cd9-9f3c-4814-80a9-de39dec4b74f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58076,7 +57907,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "de0f7556-7651-4e7b-bfc4-fa191827ad3b")
 		(transform
@@ -58344,7 +58175,7 @@
 			(uuid "90c483ed-cb5d-4a58-8568-35e611949d00")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58356,7 +58187,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "def30526-94f2-46e3-8f23-4fd1fd1ca442")
 		(transform
@@ -58648,7 +58479,7 @@
 			(uuid "baa55244-64ff-4057-bb9e-685af5ef0680")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58660,7 +58491,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "df6529f1-d06d-42c8-a2d0-122405d221a8")
 		(transform
@@ -58941,7 +58772,7 @@
 			(uuid "66c526e5-df35-4f6a-9508-841bccc6b3b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -59101,7 +58932,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e2826288-daea-45d4-9493-ce134ab9634f")
 		(transform
@@ -59330,7 +59161,7 @@
 			(uuid "6209b541-b587-4a32-9ae2-e67efe7f5a5f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -59342,7 +59173,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "e2f0bb24-0ef8-4f80-9436-543be3ccd2f0")
 		(transform
@@ -59789,7 +59620,7 @@
 			(uuid "57469a32-f7ce-4a03-a5b5-5210edd75636")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -59801,7 +59632,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e3681dd0-18ec-45ea-8cdc-fc149cbb0b78")
 		(transform
@@ -60069,7 +59900,7 @@
 			(uuid "f8006b46-1c63-4732-8dbe-61c4845a99a8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60081,7 +59912,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e3d022ca-3dce-4fd3-8652-dd5fe8ed50d1")
 		(transform
@@ -60349,7 +60180,7 @@
 			(uuid "0acbd233-b77e-4851-ae4b-79ae6eb322f1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60361,7 +60192,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e3d5eb4f-8421-4a6f-badc-502123a7066a")
 		(transform
@@ -60629,7 +60460,7 @@
 			(uuid "033d4e00-a124-431c-9c08-b1ef42011779")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60641,7 +60472,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "bitaxeProto:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "e461d739-1f78-4272-a37f-5758657da288")
 		(transform
@@ -61113,7 +60944,7 @@
 			(uuid "91013ce7-05aa-4541-a3bb-12d99bc31253")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/3d/SOT-23-5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61125,7 +60956,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e68f667c-45f9-4d5a-80ea-45def4d00dad")
 		(transform
@@ -61393,7 +61224,7 @@
 			(uuid "1217e32e-d77d-47e5-87e1-e34ff91d8df8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61405,7 +61236,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e6f06428-8f4e-458d-9b8b-caef612a8eb6")
 		(transform
@@ -61686,7 +61517,7 @@
 			(uuid "a60069c2-ebbf-4fcc-82c6-f521b8948f9d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61698,7 +61529,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e769ec04-bf71-4c85-9040-2257f74a9ac1")
 		(transform
@@ -61979,7 +61810,7 @@
 			(uuid "3a852537-ffac-49e3-937c-a50b57df48e3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61991,7 +61822,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e80a14a2-0add-41e1-8754-d583af25cfbc")
 		(transform
@@ -62283,7 +62114,7 @@
 			(uuid "1daa0923-f87b-46e7-9890-8ece5cde94ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62295,7 +62126,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e8277b56-940c-427d-9f42-4f7969958833")
 		(transform
@@ -62587,7 +62418,7 @@
 			(uuid "953b8dd1-cbcc-4fa9-97bb-9b86c672c73f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62599,7 +62430,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e8c96ad2-c0df-4806-aefe-a3266ca28cc6")
 		(transform
@@ -62841,7 +62672,7 @@
 			(uuid "79a08d3c-7802-45bc-8d08-8af36861e7c6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62853,7 +62684,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e9a6ca50-8695-47de-9755-63905ac6520b")
 		(transform
@@ -63095,7 +62926,7 @@
 			(uuid "292421fd-ee90-48d7-9b6b-17c8cd382f92")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63107,7 +62938,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ea8d2a1b-230e-4edf-b677-1a95452fdc78")
 		(transform
@@ -63310,7 +63141,7 @@
 			(uuid "b956e607-ae1f-4e23-bdb7-f912583e38a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63322,7 +63153,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ec244036-9438-449f-ab86-3be990094014")
 		(transform
@@ -63590,7 +63421,7 @@
 			(uuid "b386ebc7-dbe0-458e-907d-080e6b8b8486")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63602,7 +63433,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ec3edea5-d36d-448b-8a9d-1813cc4267e9")
 		(transform
@@ -63831,7 +63662,7 @@
 			(uuid "77d50571-3671-455f-904a-955ffab6c744")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63843,7 +63674,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ec65d0f9-2faa-4cf0-8d4a-81f15b95a291")
 		(transform
@@ -64020,7 +63851,7 @@
 			(uuid "54bd17e4-36e6-4479-8e8d-d7cb612df61f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64032,7 +63863,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ec89a08b-44ae-48a3-bb94-05831c20637a")
 		(transform
@@ -64222,7 +64053,7 @@
 			(uuid "e0c7383a-8331-469e-9477-c7c839c3979c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64234,7 +64065,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "efc4370f-7a5c-4593-b1b3-e24c9f4052fd")
 		(transform
@@ -64437,7 +64268,7 @@
 			(uuid "054e8d82-8c34-4130-9f58-41b5b10cad7f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64449,7 +64280,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f16a794b-07e9-46f8-b516-f293e288e41e")
 		(transform
@@ -64741,7 +64572,7 @@
 			(uuid "ee7493d6-ee1e-4929-95b3-891879133420")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64753,7 +64584,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f2cadcee-abc1-41e6-8eca-330fd03dac4a")
 		(transform
@@ -64995,7 +64826,7 @@
 			(uuid "a398f91b-1571-440e-b90e-7958c8cf8771")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65007,7 +64838,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f55d25f2-01fc-4c2b-8e1a-d1b792201130")
 		(transform
@@ -65197,7 +65028,7 @@
 			(uuid "d54aa0dc-8657-4df3-b083-5b10749a0eea")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65209,7 +65040,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f5852d29-5354-4070-a0f5-1f58fe7660eb")
 		(transform
@@ -65464,7 +65295,7 @@
 			(uuid "84624102-83e0-46b9-a591-5b86295836e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65476,7 +65307,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f59163d7-db90-48ce-9f71-fafbd47edad0")
 		(transform
@@ -65744,7 +65575,7 @@
 			(uuid "e5630ca8-4ca7-47f4-95c5-fbed9493b95d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65756,7 +65587,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f7affd47-0aca-410b-9042-be29aae325ea")
 		(transform
@@ -65933,7 +65764,7 @@
 			(uuid "440d2f16-6113-4868-baeb-0b81b003a2fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65945,7 +65776,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "fc2da7ff-30fe-4fb7-a98d-b550a5003ccf")
 		(transform
@@ -66213,7 +66044,7 @@
 			(uuid "ef6a748b-0e39-4d8b-9e19-7f6c605ddeb7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -66225,7 +66056,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "fc8a1433-7085-4737-83d6-d57057dc2c8a")
 		(transform
@@ -66428,7 +66259,7 @@
 			(uuid "9e6536b8-2687-4811-b3d7-d63a2aa020b6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -66985,7 +66816,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "08d063cd-30b2-4ab2-a198-b12da0569d52")
 		(transform
@@ -67301,7 +67132,7 @@
 			(uuid "98069465-d57e-4655-ad76-b0423c0df39f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67540,7 +67371,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "0b5491be-9efc-439b-a005-4a89c745de42")
 		(transform
@@ -67823,7 +67654,7 @@
 			(uuid "1593a5ca-778e-45b6-bf3b-50f555eb3060")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67835,7 +67666,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_1008_2520Metric"
+	(footprint "bitaxeProto:L_1008_2520Metric"
 		(layer "B.Cu")
 		(uuid "0c10a603-386f-4b37-a28a-fb6819d74ba9")
 		(transform
@@ -68048,7 +67879,7 @@
 			(uuid "2bb70345-96a2-4d7f-a8ca-0574d7bb1cef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
+		(model "${KIPRJMOD}/3d/L_1008_2520Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -68060,7 +67891,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "1c1e1b73-d3af-4049-ac78-2a836b0426e8")
 		(transform
@@ -68287,7 +68118,7 @@
 			(uuid "c6f0bded-926f-481d-9814-aa1009a0ac62")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -68299,7 +68130,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "1e38d0c4-cc68-4b35-950a-1306e3df8d00")
 		(transform
@@ -68568,7 +68399,7 @@
 			(uuid "46d634fd-7f1e-4a59-98a0-ce85a9333a8b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -68580,7 +68411,7 @@
 			)
 		)
 	)
-	(footprint "Connector_FFC-FPC:Hirose_FH26-33S-0.3SHW_2Rows-33Pins-1MP_P0.60mm_Horizontal"
+	(footprint "bitaxeProto:Hirose_FH26-33S-0.3SHW_2Rows-33Pins-1MP_P0.60mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "20cb8aac-d69b-44ba-9592-4e683d66dbe8")
 		(transform
@@ -69562,7 +69393,7 @@
 			(uuid "3e616673-5eb3-42fd-85cc-93b37f3ddfdb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/Hirose_FH26-33S-0.3SHW_2Rows-33Pins-1MP_P0.60mm_Horizontal.step"
+		(model "${KIPRJMOD}/3d/Hirose_FH26-33S-0.3SHW_2Rows-33Pins-1MP_P0.60mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69574,7 +69405,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "218a2d04-63d1-4b0a-851d-d71eb7c6503f")
 		(transform
@@ -69843,7 +69674,7 @@
 			(uuid "97d6cf02-507b-4325-9b39-f89d60f0c253")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69855,7 +69686,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "2b0dd81b-b933-4d28-948c-8259699a8095")
 		(transform
@@ -70127,7 +69958,7 @@
 			(uuid "82757ad4-7331-4605-9cee-2dc1a8ac7cea")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70139,7 +69970,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "2e0200ac-c4a1-4f86-bdde-7d0fb8f4d3f4")
 		(transform
@@ -70435,7 +70266,7 @@
 			(uuid "f40e6bd6-35c5-4626-9afd-fb1f06f048d0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70680,7 +70511,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "32d7dccb-1605-42a5-b23e-a7671df88122")
 		(transform
@@ -70935,7 +70766,7 @@
 			(uuid "f5ea587d-beac-4664-9b5d-1b12558d25f4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -71350,7 +71181,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "3b6a8e4a-c158-4701-b299-48b938024b83")
 		(transform
@@ -71636,7 +71467,7 @@
 			(uuid "03456ec0-67b0-4814-8fa7-6e677b242ecd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72658,7 +72489,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "3cc97faa-20c3-4ae9-9216-9fd80c9aa051")
 		(transform
@@ -72885,7 +72716,7 @@
 			(uuid "a5090170-7773-4454-bf4d-01a2d66c8aaf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72897,7 +72728,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "3d143c54-e260-46da-8dfe-b2e631b1bd26")
 		(transform
@@ -73124,7 +72955,7 @@
 			(uuid "ab5bbb43-0979-4298-8324-e0181c775b51")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -73343,7 +73174,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "41ce1e65-731c-4676-81f0-da45536d1819")
 		(transform
@@ -73611,7 +73442,7 @@
 			(uuid "78458f18-f439-4151-9bdb-aafd8668169a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -74304,7 +74135,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "4d914e3f-9a43-4b9b-b9ca-f68d21706124")
 		(transform
@@ -74517,7 +74348,7 @@
 			(uuid "e8eb75a1-6af6-4a42-9cc5-2642a7b9e21c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -74589,11 +74420,11 @@
 			)
 		)
 		(property "LCSC" "C542345"
-			(at 1.05 4.7 90)
+			(at 1.05 14.1 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c27b2e8d-e314-443d-a1ef-361fd6559cdb")
+			(uuid "271b4cdc-218b-464c-8fd1-2f9c1b67b7a5")
 			(effects
 				(font
 					(size 1 1)
@@ -74650,20 +74481,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "1d704a26-d9bd-42a4-84b0-aa8e9c3ea679")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC" "C542345"
-			(at 1.05 14.1 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "271b4cdc-218b-464c-8fd1-2f9c1b67b7a5")
 			(effects
 				(font
 					(size 1 1)
@@ -74850,7 +74667,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "57c15909-8deb-4297-8b2d-ed9457b71ec9")
 		(transform
@@ -75136,7 +74953,7 @@
 			(uuid "ef88a1db-df41-4c94-a7f8-72e3858ba9d0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75148,7 +74965,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "5af66ead-8971-49bb-9dbc-069be7f17bf5")
 		(transform
@@ -75411,7 +75228,7 @@
 			(uuid "7289e669-43fe-4893-b6cb-eead7e40b04a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75806,7 +75623,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "5d62dd30-1ed7-4015-bd24-f4c8d0d72819")
 		(transform
@@ -76074,7 +75891,7 @@
 			(uuid "e14ac101-de55-4da1-82a9-cee0d22fb72c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -76086,7 +75903,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:CP_Elec_6.3x7.7"
+	(footprint "bitaxeProto:CP_Elec_6.3x7.7"
 		(layer "B.Cu")
 		(uuid "5dce7682-8324-4dff-875d-3fb0d40278e4")
 		(transform
@@ -76644,7 +76461,7 @@
 			(uuid "cb86d971-b7f5-4952-95dd-e426025ea79b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+		(model "${KIPRJMOD}/3d/CP_Elec_6.3x7.7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77691,7 +77508,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "60d5eb51-6132-4974-bf21-adc1378b62e2")
 		(transform
@@ -77949,7 +77766,7 @@
 			(uuid "f00ba5cd-8139-4d5c-995d-15b96f2c3f3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77961,7 +77778,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "60e8ccf5-cce0-4b21-919d-9871bb34a59b")
 		(transform
@@ -78188,7 +78005,7 @@
 			(uuid "c523bcbf-9243-47d4-a0b0-ca4ca76801de")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78200,7 +78017,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "674042c3-a83b-4e28-9c2d-fc3adab78dd9")
 		(transform
@@ -78413,7 +78230,7 @@
 			(uuid "07cb83cb-8695-4045-a87a-505eaeb7cc00")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78425,7 +78242,7 @@
 			)
 		)
 	)
-	(footprint "Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
+	(footprint "bitaxeProto:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm"
 		(layer "B.Cu")
 		(uuid "685d34b5-d7ee-4c29-962e-080d32eb02d5")
 		(transform
@@ -78881,7 +78698,7 @@
 			(uuid "a8faff25-5d37-457e-84f1-fde66077bd2b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+		(model "${KIPRJMOD}/3d/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78893,7 +78710,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:CP_Elec_5x5.3"
+	(footprint "bitaxeProto:CP_Elec_5x5.3"
 		(layer "B.Cu")
 		(uuid "6997523c-7fb3-428a-ad07-bf529e6402a7")
 		(transform
@@ -79408,7 +79225,7 @@
 			(uuid "d426bf55-c11c-409c-82a1-aa817dd0fbf7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_5x5.3.step"
+		(model "${KIPRJMOD}/3d/CP_Elec_5x5.3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -79420,7 +79237,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "6a24ef87-ccd1-4617-8612-825d7bd59e48")
 		(transform
@@ -79692,7 +79509,7 @@
 			(uuid "8194bbfb-548c-48ab-8c3e-2e649dad39c3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80208,7 +80025,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "bitaxeProto:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "737b811f-bc67-4a86-adc6-ca1059473de5")
 		(transform
@@ -80494,7 +80311,7 @@
 			(uuid "6627583e-38af-4f7d-b8e3-48056c431fcb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80506,7 +80323,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_1206_3216Metric"
+	(footprint "bitaxeProto:L_1206_3216Metric"
 		(layer "B.Cu")
 		(uuid "74a862b8-ace4-4b7c-80f1-56cc02158093")
 		(transform
@@ -80705,7 +80522,7 @@
 			(uuid "cc7ba0d5-f1d7-4496-91d5-59ca72bb9a1d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1206_3216Metric.step"
+		(model "${KIPRJMOD}/3d/L_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80717,7 +80534,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "7553c620-a916-4975-8140-ddefb235889a")
 		(transform
@@ -80985,7 +80802,7 @@
 			(uuid "8a1861f9-fcbc-48b1-a4e8-f3596710fa24")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80997,7 +80814,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_SMC"
+	(footprint "bitaxeProto:D_SMC"
 		(layer "B.Cu")
 		(uuid "76e2b824-2e64-44d9-830e-93f88492d1ba")
 		(transform
@@ -81345,7 +81162,7 @@
 			(uuid "b0145052-8ed2-4384-ac9d-ab48320428ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step"
+		(model "${KIPRJMOD}/3d/D_SMC.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -81760,7 +81577,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23"
+	(footprint "bitaxeProto:SOT-23"
 		(layer "B.Cu")
 		(uuid "77dc5022-2b74-4de2-8e41-10554d1cca5a")
 		(transform
@@ -81826,21 +81643,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4fe25544-0610-4623-b6f7-dfb7f2b3b3f7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "87c67dfa-705f-4c55-a679-d1aeb6865a44")
+			(uuid "4b7dd021-dbef-43a7-8d93-061c5483254f")
 			(effects
 				(font
 					(size 1 1)
@@ -81925,20 +81728,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "48831fac-487b-46a7-ba99-2f8cf4dce07b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4b7dd021-dbef-43a7-8d93-061c5483254f")
 			(effects
 				(font
 					(size 1 1)
@@ -82278,7 +82067,7 @@
 			(uuid "2c44ab36-4abb-4d28-9f42-2ecad8834ddd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/3d/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -83578,7 +83367,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "791e2c30-47b9-4a08-955e-7d7191830b47")
 		(transform
@@ -83836,7 +83625,7 @@
 			(uuid "3b06de77-1e7e-45b6-a2ee-5682550577d8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -83848,7 +83637,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "7ae3882f-d295-49c6-866d-11a466803cf3")
 		(transform
@@ -84150,7 +83939,7 @@
 			(uuid "21cef08e-91db-4d99-80c1-82b97803b52b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84162,7 +83951,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric"
+	(footprint "bitaxeProto:R_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "7ba18480-cb89-42a6-adb2-40bfd25b5529")
 		(transform
@@ -84230,21 +84019,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "25de5648-eb4a-449f-bd13-eb39e81a614e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "ALT1" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "ced72215-4750-4dce-ace2-c0f24c36e975")
+			(uuid "c5965b8f-ba72-4ede-9fc7-8a3a93c6887c")
 			(effects
 				(font
 					(size 1 1)
@@ -84365,20 +84140,6 @@
 				(justify mirror)
 			)
 		)
-		(property "ALT1" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c5965b8f-ba72-4ede-9fc7-8a3a93c6887c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Sim.Device" ""
 			(at 0 0 270)
 			(unlocked yes)
@@ -84490,7 +84251,7 @@
 			(uuid "d34a6595-b606-46d2-8f9a-7062c02cd45f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84502,7 +84263,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "7febfc4f-aaea-47fe-87b9-6ec6f1357da2")
 		(transform
@@ -84729,7 +84490,7 @@
 			(uuid "ea4291be-a4fa-4b52-a8ae-a78bcf01c996")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84741,7 +84502,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "bitaxeProto:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "8138668e-0a82-4652-a069-50ca7a28d284")
 		(transform
@@ -85027,7 +84788,7 @@
 			(uuid "e48077ff-b7e9-4da7-9c64-d2a4e5b4f6f8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85039,7 +84800,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "82bb2187-6364-4959-8db7-6caef0975a21")
 		(transform
@@ -85262,7 +85023,7 @@
 			(uuid "6be83dd7-8900-458e-948e-b981939ce24e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85507,7 +85268,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "8664448d-011e-4168-bd24-120f1d3eb151")
 		(transform
@@ -85793,7 +85554,7 @@
 			(uuid "bd947daa-302e-4132-8905-9ff5aa9bf479")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85805,7 +85566,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "884ec550-390e-4d36-8be7-8a3a9455b33c")
 		(transform
@@ -86018,7 +85779,7 @@
 			(uuid "475970e3-a436-4c07-96f1-d962163dad26")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86030,7 +85791,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "bitaxeProto:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "8957ea30-ec45-4b1a-8b68-10064d28e529")
 		(transform
@@ -86313,7 +86074,7 @@
 			(uuid "ae1d47e5-8b60-4c52-8ae9-ed305416b45f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86325,7 +86086,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "8b7189bb-a32b-4f96-87d6-7878cd75faaa")
 		(transform
@@ -86613,7 +86374,7 @@
 			(uuid "53db5d89-3fbf-4eb7-89be-dce63658c961")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86625,7 +86386,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "8de16283-f7ab-4831-b6cc-cb1905397b54")
 		(transform
@@ -86925,7 +86686,7 @@
 			(uuid "162f5fdf-b65f-46e1-b7e6-718534b5034d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86937,7 +86698,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "8e0d1471-da05-4522-a154-4f68c81190f0")
 		(transform
@@ -87206,7 +86967,7 @@
 			(uuid "dbcc8b24-7e1e-4521-9ab4-301dcf269e00")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87218,7 +86979,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "8ec4eed7-501a-4b83-9da0-0a117a1cd0fe")
 		(transform
@@ -87431,7 +87192,7 @@
 			(uuid "5cbeb6c4-48b3-4fbc-b3b9-a612bee2e28c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87443,7 +87204,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "8ff65805-851e-401c-a91a-3da7a878d7d4")
 		(transform
@@ -87666,7 +87427,7 @@
 			(uuid "fee09e38-de48-48fd-bd10-a953eba5f14e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87678,7 +87439,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "96506a1b-c347-4b7a-a2a4-0cc92bab6187")
 		(transform
@@ -87961,7 +87722,7 @@
 			(uuid "82cae828-1bea-4dbc-ac23-58d698403752")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87973,7 +87734,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "9d28b0f6-8e04-4298-be45-c0bcb3535b31")
 		(transform
@@ -88242,7 +88003,7 @@
 			(uuid "35e816ba-24d4-45d0-98d0-2aa59c1ce134")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88254,7 +88015,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "9db3acb5-3b9b-439d-9928-10228ea5695e")
 		(transform
@@ -88556,7 +88317,7 @@
 			(uuid "8347aa0a-4b89-4701-9ae5-09d629eda211")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88568,7 +88329,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "9e9fd8d1-c7ef-4cc1-97f5-7d96f059acf9")
 		(transform
@@ -88842,7 +88603,7 @@
 			(uuid "53f2550f-a13c-4b78-b6b4-35d53a8e002d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88854,7 +88615,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_1206_3216Metric"
+	(footprint "bitaxeProto:L_1206_3216Metric"
 		(layer "B.Cu")
 		(uuid "9feef78d-2183-4fe2-9e79-8e8f10a15b06")
 		(transform
@@ -89053,7 +88814,7 @@
 			(uuid "47e1d452-e885-4352-ad35-0416aba26faf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1206_3216Metric.step"
+		(model "${KIPRJMOD}/3d/L_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90075,7 +89836,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "a3261f63-ffd9-45c6-814d-010ae4517f6f")
 		(transform
@@ -90349,7 +90110,7 @@
 			(uuid "47c02b94-36fd-43f0-94f9-4c6e1a03a4ca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90361,7 +90122,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "a3d3c6ce-5c8d-47ff-bb95-812febe06d16")
 		(transform
@@ -90644,7 +90405,7 @@
 			(uuid "fa2d2ab8-da7e-41b1-8daf-52ae8ece1a5f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90656,7 +90417,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_1008_2520Metric"
+	(footprint "bitaxeProto:L_1008_2520Metric"
 		(layer "B.Cu")
 		(uuid "b73a30f3-0b6f-4f49-a72b-cc27454898f4")
 		(transform
@@ -90869,7 +90630,7 @@
 			(uuid "9f07608a-f69f-4f51-80fc-373a4f0f970c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1008_2520Metric.step"
+		(model "${KIPRJMOD}/3d/L_1008_2520Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90881,7 +90642,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "b8eb4d11-e028-4bc6-a2de-afecc439009f")
 		(transform
@@ -91167,7 +90928,7 @@
 			(uuid "31605633-58cd-4865-abb1-1676b88ec175")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -91179,7 +90940,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "b94026b1-7e38-48c4-b04f-d7c1232ec9b9")
 		(transform
@@ -91434,7 +91195,7 @@
 			(uuid "9da226ae-1f6f-4207-84d9-4a01bea2130f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -91446,7 +91207,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "ba4bf587-b23c-4cd9-bee2-3fa95ed109f2")
 		(transform
@@ -91687,7 +91448,7 @@
 			(uuid "62342e36-3504-44ff-bdbb-d393f28f9d6b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -92340,7 +92101,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "bce60ca2-f0ae-4b0d-9ab9-ca9d7842a82d")
 		(transform
@@ -92553,7 +92314,7 @@
 			(uuid "11c7c783-9d67-4208-ae8d-3bc4ab5a1292")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -92565,7 +92326,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "bff1d5d8-c6e2-47ba-8805-381ea4cfbd0b")
 		(transform
@@ -92853,7 +92614,7 @@
 			(uuid "c8f040f0-766b-4d61-a3b2-dc6888c1116c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -92865,7 +92626,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "c53b9ffa-d98f-4887-998d-cc53a90fb164")
 		(transform
@@ -93151,7 +92912,7 @@
 			(uuid "886fc008-ec74-4f28-adc6-67f19aa9a0ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94173,7 +93934,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "cb1ffe45-79b2-4db9-9b0d-7cb6bdebfe79")
 		(transform
@@ -94442,7 +94203,7 @@
 			(uuid "97751cd5-e03f-4e46-9b46-0ecf7849d7d8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94454,7 +94215,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "cf73a09a-f241-44ee-9f7a-b22d5c805410")
 		(transform
@@ -94770,7 +94531,7 @@
 			(uuid "dfb17704-88d7-44d4-9cd5-973f88177e4f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -95792,7 +95553,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_SOD-123"
+	(footprint "bitaxeProto:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "d7630f61-0300-4031-838b-b91fbb3e83ed")
 		(transform
@@ -95860,21 +95621,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "486281c7-e1f8-4737-900a-0fffe0f0e5f5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "ALT1" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a179d728-3fec-472a-b6ed-2efa4ebb363b")
+			(uuid "0552fe29-a031-40d6-a3d6-fe41a3f684df")
 			(effects
 				(font
 					(size 1 1)
@@ -95945,20 +95692,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "73450243-f448-4edb-a155-2cd66a9d20f3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "ALT1" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "0552fe29-a031-40d6-a3d6-fe41a3f684df")
 			(effects
 				(font
 					(size 1 1)
@@ -96216,7 +95949,7 @@
 			(uuid "10d569a9-6eb6-4989-bbb9-3ec299efc9b6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+		(model "${KIPRJMOD}/3d/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96551,7 +96284,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1210_3225Metric"
+	(footprint "bitaxeProto:C_1210_3225Metric"
 		(layer "B.Cu")
 		(uuid "d8cf01e5-054b-4125-8862-851911d9b2e9")
 		(transform
@@ -96806,7 +96539,7 @@
 			(uuid "5f07e92a-272c-443d-998a-99cdffcc4fbc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(model "${KIPRJMOD}/3d/C_1210_3225Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96818,7 +96551,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "d9bc3852-5239-4dbd-b6fb-ff095e974872")
 		(transform
@@ -97045,7 +96778,7 @@
 			(uuid "24ba6795-6278-44cb-973b-905bcd76234e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97057,7 +96790,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "dae98b14-2926-4247-819d-d8e758311ae7")
 		(transform
@@ -97329,7 +97062,7 @@
 			(uuid "884741a0-7f3e-4e0f-af23-846049117c42")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97341,7 +97074,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "bitaxeProto:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "db0834a8-4d5f-4885-83c4-43d3a4fc42a8")
 		(transform
@@ -97624,7 +97357,7 @@
 			(uuid "6a91fa65-7f29-4241-b290-6e21364278cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97636,7 +97369,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "db675468-e33e-4908-b1b2-be2f5495a4f2")
 		(transform
@@ -97938,7 +97671,7 @@
 			(uuid "b4e9d78b-45c3-42a1-8f8d-0c781e8bb4d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97950,7 +97683,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "de58b918-8291-4ee4-890f-eae50fb52c4e")
 		(transform
@@ -98252,7 +97985,7 @@
 			(uuid "19236c35-c3c4-4147-993e-1b5ef88ab8f0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98264,7 +97997,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0402_1005Metric"
+	(footprint "bitaxeProto:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "df2547e7-17b1-4bf6-af37-0464572b46c1")
 		(transform
@@ -98547,7 +98280,7 @@
 			(uuid "53c8fede-bac0-4cc6-a938-c9c86fceff80")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98559,7 +98292,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "dfa1ca60-6929-45cf-98f9-c8e8761f2963")
 		(transform
@@ -98828,7 +98561,7 @@
 			(uuid "bc8c889e-2220-499c-8a92-1f7e60910f67")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98840,7 +98573,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "bitaxeProto:C_0805_2012Metric"
 		(layer "B.Cu")
 		(uuid "e3589c28-0bcc-49f8-8e25-5587e66f5a2c")
 		(transform
@@ -99128,7 +98861,7 @@
 			(uuid "466ba9ee-1cb3-4a3c-b45f-29567ad178b1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/3d/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99140,7 +98873,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "e5c2a1f4-61ae-4ae6-bb1d-693a96fbd9a5")
 		(transform
@@ -99412,7 +99145,7 @@
 			(uuid "c9d035f6-e071-4a1d-a3d8-6f5516a5b856")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99424,7 +99157,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "ec456fce-6cfb-4f76-a8dc-fc1d8e91f9d8")
 		(transform
@@ -99682,7 +99415,7 @@
 			(uuid "1849544f-6b86-45ff-b5d0-4de21945c01d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99694,7 +99427,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "eeadba30-2554-45b8-abe0-78e5f954485e")
 		(transform
@@ -99966,7 +99699,7 @@
 			(uuid "e3c38c58-83e3-4d7c-a5e8-5d4ed656f7ec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99978,7 +99711,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "ef83227d-c14b-4759-b34c-6b099de7af68")
 		(transform
@@ -100219,7 +99952,7 @@
 			(uuid "8643957e-00c9-472a-9e96-05ab315f648c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101199,7 +100932,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "bitaxeProto:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "f955f802-55db-40af-b87f-bafafea3e00f")
 		(transform
@@ -101471,7 +101204,7 @@
 			(uuid "dad496e4-8d06-4980-ae6f-ad61c4835a1b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/3d/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101483,7 +101216,7 @@
 			)
 		)
 	)
-	(footprint "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
+	(footprint "bitaxeProto:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 		(layer "B.Cu")
 		(uuid "fa1848ba-03e1-4a12-b15f-e3a85ced176b")
 		(transform
@@ -101936,7 +101669,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "fb18dc16-548e-49b9-9b68-91eddb663d41")
 		(transform
@@ -102149,7 +101882,7 @@
 			(uuid "3c6cb6b0-c050-4dd1-8d5f-d8939bbe1936")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -102161,7 +101894,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0402_1005Metric"
+	(footprint "bitaxeProto:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "fbd79855-7832-4950-abe5-f3a39a595b80")
 		(transform
@@ -102374,7 +102107,7 @@
 			(uuid "01d6458d-ee2c-4fd8-bee2-6df0b585d4c3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/3d/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -102386,7 +102119,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:CP_Elec_5x5.3"
+	(footprint "bitaxeProto:CP_Elec_5x5.3"
 		(layer "B.Cu")
 		(uuid "feac67e9-157c-493c-9c52-36bfc4811242")
 		(transform
@@ -102916,7 +102649,7 @@
 			(uuid "d118e294-3bf9-4623-a990-87f96b6b93e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_5x5.3.step"
+		(model "${KIPRJMOD}/3d/CP_Elec_5x5.3.step"
 			(offset
 				(xyz 0 0 0)
 			)

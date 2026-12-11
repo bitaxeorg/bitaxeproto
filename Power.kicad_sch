@@ -684,7 +684,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
+		(symbol "bitaxeProto:TestPoint"
 			(pin_numbers
 				(hide yes)
 			)
@@ -807,7 +807,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized_Small_US"
+		(symbol "bitaxeProto:C_Polarized_Small_US"
 			(pin_numbers
 				(hide yes)
 			)
@@ -987,7 +987,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Small"
+		(symbol "bitaxeProto:C_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1143,7 +1143,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:FerriteBead"
+		(symbol "bitaxeProto:FerriteBead"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1308,7 +1308,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L_Small"
+		(symbol "bitaxeProto:L_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1488,7 +1488,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small_US"
+		(symbol "bitaxeProto:R_Small_US"
 			(pin_numbers
 				(hide yes)
 			)
@@ -6927,7 +6927,7 @@
 		(uuid "f4ec2ecf-31f2-4512-a0e6-e1da0bffe822")
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 251.46 119.38 90)
 		(unit 1)
 		(body_style 1)
@@ -6959,7 +6959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 251.46 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 54.61 186.69 180)
 		(unit 1)
 		(body_style 1)
@@ -7106,7 +7106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 54.61 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -7231,7 +7231,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 140.97 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -7263,7 +7263,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 140.97 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7399,7 +7399,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
+		(lib_id "bitaxeProto:FerriteBead")
 		(at 48.26 179.07 90)
 		(unit 1)
 		(body_style 1)
@@ -7430,7 +7430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1206_3216Metric"
+		(property "Footprint" "bitaxeProto:L_1206_3216Metric"
 			(at 48.26 180.848 90)
 			(hide yes)
 			(show_name no)
@@ -7512,7 +7512,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L_Small")
+		(lib_id "bitaxeProto:L_Small")
 		(at 118.11 223.52 90)
 		(unit 1)
 		(body_style 1)
@@ -7636,7 +7636,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 123.19 185.42 180)
 		(unit 1)
 		(body_style 1)
@@ -7668,7 +7668,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 123.19 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7783,7 +7783,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 176.53 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -7815,7 +7815,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 176.53 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7940,7 +7940,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 238.76 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -7972,7 +7972,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 238.76 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8097,7 +8097,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 273.05 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -8209,7 +8209,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 77.47 231.14 180)
 		(unit 1)
 		(body_style 1)
@@ -8241,7 +8241,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "bitaxeProto:C_0603_1608Metric"
 			(at 77.47 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -8357,7 +8357,7 @@
 	)
 	(symbol
 		(lib_name "C_Small_2")
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 248.92 85.09 180)
 		(unit 1)
 		(body_style 1)
@@ -8389,7 +8389,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 248.92 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8493,7 +8493,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 170.18 87.63 270)
 		(unit 1)
 		(body_style 1)
@@ -8525,7 +8525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 170.18 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8640,7 +8640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 140.97 95.25 0)
 		(mirror y)
 		(unit 1)
@@ -8993,7 +8993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 82.55 191.77 180)
 		(unit 1)
 		(body_style 1)
@@ -9025,7 +9025,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 82.55 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -9140,7 +9140,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 123.19 193.04 180)
 		(unit 1)
 		(body_style 1)
@@ -9172,7 +9172,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 123.19 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -9287,7 +9287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 160.02 87.63 90)
 		(unit 1)
 		(body_style 1)
@@ -9319,7 +9319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:C_0805_2012Metric"
 			(at 160.02 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9522,7 +9522,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 63.5 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -9554,7 +9554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 63.5 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9679,7 +9679,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 171.45 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -9711,7 +9711,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 171.45 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9836,7 +9836,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 133.35 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -9868,7 +9868,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10082,7 +10082,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 133.35 238.76 270)
 		(mirror x)
 		(unit 1)
@@ -10216,7 +10216,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 77.47 189.23 180)
 		(unit 1)
 		(body_style 1)
@@ -10248,7 +10248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "bitaxeProto:C_0603_1608Metric"
 			(at 77.47 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10364,7 +10364,7 @@
 	)
 	(symbol
 		(lib_name "R_Small_US_1")
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 251.46 109.22 270)
 		(unit 1)
 		(body_style 1)
@@ -10395,7 +10395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 251.46 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10875,7 +10875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 127 100.33 180)
 		(unit 1)
 		(body_style 1)
@@ -10907,7 +10907,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 127 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11022,7 +11022,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 135.89 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -11133,7 +11133,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 133.35 189.23 180)
 		(unit 1)
 		(body_style 1)
@@ -11165,7 +11165,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:C_0805_2012Metric"
 			(at 133.35 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11447,7 +11447,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 123.19 227.33 180)
 		(unit 1)
 		(body_style 1)
@@ -11479,7 +11479,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 123.19 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -11594,7 +11594,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L_Small")
+		(lib_id "bitaxeProto:L_Small")
 		(at 118.11 181.61 90)
 		(unit 1)
 		(body_style 1)
@@ -11719,7 +11719,7 @@
 	)
 	(symbol
 		(lib_name "C_Small_1")
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 292.1 85.09 180)
 		(unit 1)
 		(body_style 1)
@@ -11751,7 +11751,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 292.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11855,7 +11855,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
+		(lib_id "bitaxeProto:FerriteBead")
 		(at 48.26 220.98 90)
 		(unit 1)
 		(body_style 1)
@@ -11886,7 +11886,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1206_3216Metric"
+		(property "Footprint" "bitaxeProto:L_1206_3216Metric"
 			(at 48.26 222.758 90)
 			(hide yes)
 			(show_name no)
@@ -12046,7 +12046,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 214.63 69.85 90)
 		(unit 1)
 		(body_style 1)
@@ -12078,7 +12078,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 214.63 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -12204,7 +12204,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 217.17 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -12236,7 +12236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:R_0805_2012Metric"
 			(at 217.17 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12352,7 +12352,7 @@
 	)
 	(symbol
 		(lib_name "R_Small_US_2")
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 243.84 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -12385,7 +12385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 243.84 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12478,7 +12478,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 82.55 233.68 180)
 		(unit 1)
 		(body_style 1)
@@ -12510,7 +12510,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 82.55 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12625,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 259.08 85.09 180)
 		(unit 1)
 		(body_style 1)
@@ -12657,7 +12657,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 259.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12794,7 +12794,7 @@
 	)
 	(symbol
 		(lib_name "C_Polarized_Small_US_1")
-		(lib_id "Device:C_Polarized_Small_US")
+		(lib_id "bitaxeProto:C_Polarized_Small_US")
 		(at 281.94 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -12827,7 +12827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "bitaxeProto:CP_Elec_6.3x7.7"
 			(at 281.94 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12931,7 +12931,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 163.83 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -12963,7 +12963,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:C_0805_2012Metric"
 			(at 163.83 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13088,7 +13088,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 109.22 215.9 90)
 		(unit 1)
 		(body_style 1)
@@ -13120,7 +13120,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 109.22 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -13245,7 +13245,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 313.69 96.52 270)
 		(unit 1)
 		(body_style 1)
@@ -13357,7 +13357,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 133.35 231.14 180)
 		(unit 1)
 		(body_style 1)
@@ -13389,7 +13389,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:C_0805_2012Metric"
 			(at 133.35 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -13514,7 +13514,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 109.22 173.99 90)
 		(unit 1)
 		(body_style 1)
@@ -13546,7 +13546,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 109.22 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13671,7 +13671,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized_Small_US")
+		(lib_id "bitaxeProto:C_Polarized_Small_US")
 		(at 125.73 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -13703,7 +13703,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.3"
+		(property "Footprint" "bitaxeProto:CP_Elec_5x5.3"
 			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13817,7 +13817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 156.21 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -13849,7 +13849,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 156.21 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13974,7 +13974,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 54.61 228.6 180)
 		(unit 1)
 		(body_style 1)
@@ -14006,7 +14006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 54.61 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14131,7 +14131,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 160.02 100.33 90)
 		(unit 1)
 		(body_style 1)
@@ -14163,7 +14163,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 160.02 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14278,7 +14278,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 217.17 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -14310,7 +14310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "bitaxeProto:C_0805_2012Metric"
 			(at 217.17 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14435,7 +14435,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "bitaxeProto:TestPoint")
 		(at 135.89 181.61 0)
 		(unit 1)
 		(body_style 1)
@@ -14546,7 +14546,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
+		(lib_id "bitaxeProto:R_Small_US")
 		(at 123.19 234.95 180)
 		(unit 1)
 		(body_style 1)
@@ -14578,7 +14578,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:R_0402_1005Metric"
 			(at 123.19 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -14693,7 +14693,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 63.5 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -14725,7 +14725,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "bitaxeProto:C_0402_1005Metric"
 			(at 63.5 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14850,7 +14850,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 148.59 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -14882,7 +14882,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 148.59 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -15018,7 +15018,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "bitaxeProto:C_Small")
 		(at 269.24 85.09 180)
 		(unit 1)
 		(body_style 1)
@@ -15050,7 +15050,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "bitaxeProto:C_1210_3225Metric"
 			(at 269.24 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15265,7 +15265,7 @@
 	)
 	(symbol
 		(lib_name "C_Polarized_Small_US_2")
-		(lib_id "Device:C_Polarized_Small_US")
+		(lib_id "bitaxeProto:C_Polarized_Small_US")
 		(at 118.11 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -15297,7 +15297,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.3"
+		(property "Footprint" "bitaxeProto:CP_Elec_5x5.3"
 			(at 118.11 66.04 0)
 			(hide yes)
 			(show_name no)

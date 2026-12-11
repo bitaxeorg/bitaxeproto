@@ -14631,17 +14631,6 @@
 		)
 		(uuid "9a44a4d4-7f53-4c7c-bba2-f87400b263ec")
 	)
-	(text "Channel 2 is spare (ASIC reset is a local RC at each chip): A2 tied to GND, B2 open."
-		(exclude_from_sim no)
-		(at 153.67 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a092a168-592f-4b4e-acc7-1546f8895544")
-	)
 	(text "1.2 V I/O rail"
 		(exclude_from_sim no)
 		(at 271.78 189.23 0)
@@ -14888,16 +14877,6 @@
 			(justify left top)
 		)
 		(uuid "f6e4c23e-6fc9-4357-9fcd-98c8859f6341")
-	)
-	(text "Direction Control\nHIGH= A -> B\nLOW = A <- B"
-		(exclude_from_sim no)
-		(at 205.994 58.928 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "fafb6523-6e6f-4b66-8721-d2c4b6b87858")
 	)
 	(junction
 		(at 309.88 320.04)

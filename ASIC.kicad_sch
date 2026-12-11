@@ -56293,9 +56293,8 @@
 		)
 	)
 	(symbol
-		(lib_name "74xGxx:74AUP1G126")
 		(lib_id "74xGxx:74AUP1G126")
-		(at 209.55 49.53 0)
+		(at 209.55 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -56305,7 +56304,7 @@
 		(dnp no)
 		(uuid "f8381192-3219-4d48-93d2-0b3e5b5396ed")
 		(property "Reference" "U14"
-			(at 207.01 45.72 0)
+			(at 207.01 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -56315,7 +56314,7 @@
 			)
 		)
 		(property "Value" "74AUP1G126GW"
-			(at 209.55 53.34 0)
+			(at 209.55 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -56325,13 +56324,18 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56342,7 +56346,7 @@
 			)
 		)
 		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56353,22 +56357,37 @@
 			)
 		)
 		(property "LCSC" "C554970"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "PARTNO" "74AUP1G126GW,125"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 209.55 49.53 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d4ad44ac-c393-40d5-b42b-8b88ff85e255")

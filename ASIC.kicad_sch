@@ -14218,7 +14218,7 @@
 		)
 		(uuid "1f48122c-82c0-4461-ad42-a2563a6f917a")
 	)
-	(text "3.3 V to 1.2 V translator  (ESP32 to A1)"
+	(text "3.3 V to 1.2 V buffer  (ESP32 to A1)"
 		(exclude_from_sim no)
 		(at 153.67 33.02 0)
 		(effects
@@ -14405,6 +14405,17 @@
 			(justify left bottom)
 		)
 		(uuid "588e6d7f-1c32-48e6-82f9-817727de0448")
+	)
+	(text "U14 runs from A1's 1.2 V rail; its input accepts 3.3 V. OE is tied to 1V2 (always enabled)."
+		(exclude_from_sim no)
+		(at 153.67 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "593b9a60-6c27-409c-9aad-222fd6d7c87e")
 	)
 	(text "10.8 V rail  (A4 I/O, A5 and A6 LDO input)"
 		(exclude_from_sim no)
@@ -16017,12 +16028,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0e8096f-e398-480e-ab72-ab79a859eded")
-	)
-	(junction
-		(at 209.55 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e142b117-301f-43d3-9fcd-f38e2cecf087")
 	)
 	(junction
 		(at 279.4 228.6)
@@ -56351,23 +56356,25 @@
 		(dnp no)
 		(uuid "f8381192-3219-4d48-93d2-0b3e5b5396ed")
 		(property "Reference" "U14"
-			(at 207.01 43.18 0)
+			(at 214.63 40.64 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "74AUP1G126GW"
-			(at 209.55 50.8 0)
+			(at 214.63 43.18 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
@@ -56381,7 +56388,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74AUP1G126.pdf"
 			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -56425,23 +56432,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nexperia"
-			(at 209.55 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4ad44ac-c393-40d5-b42b-8b88ff85e255")
-		)
-		(pin "2"
-			(uuid "88574532-9cb6-424d-b38e-97716b02f709")
-		)
 		(pin "3"
 			(uuid "4f8bb899-2b6a-4e48-9be0-8ed5538be8da")
 		)
@@ -56450,6 +56440,12 @@
 		)
 		(pin "5"
 			(uuid "7552ba6e-cc08-44c3-8816-ae400915c7b5")
+		)
+		(pin "2"
+			(uuid "88574532-9cb6-424d-b38e-97716b02f709")
+		)
+		(pin "1"
+			(uuid "d4ad44ac-c393-40d5-b42b-8b88ff85e255")
 		)
 		(instances
 			(project "bitaxeProto"

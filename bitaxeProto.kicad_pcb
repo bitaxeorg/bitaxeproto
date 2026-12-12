@@ -70005,7 +70005,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A476MQYNNNE_C16780.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at -3.9 4.7 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -70017,7 +70017,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at -3.9 4.7 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -70056,7 +70056,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at -0.525 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -70084,7 +70084,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at -0.525 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -70112,7 +70112,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at -0.525 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -70154,7 +70154,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at -0.525 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -70168,7 +70168,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -73209,7 +73209,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -73221,7 +73221,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1210 MLCC"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -73260,7 +73260,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -73274,7 +73274,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -73302,7 +73302,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -73330,7 +73330,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -73344,7 +73344,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75000,7 +75000,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A476MQYNNNE_C16780.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75013,7 +75013,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75026,7 +75026,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75039,7 +75039,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75065,7 +75065,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75078,7 +75078,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75091,7 +75091,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -75658,7 +75658,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -75670,7 +75670,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1210 MLCC"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -75709,7 +75709,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -75723,7 +75723,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -75751,7 +75751,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -75779,7 +75779,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -75793,7 +75793,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -80570,7 +80570,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -80582,7 +80582,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1210 MLCC"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at -5 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -80621,7 +80621,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -80635,7 +80635,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -80663,7 +80663,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -80691,7 +80691,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -80705,7 +80705,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -84836,7 +84836,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at -3.6 1.45 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84848,7 +84848,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84861,7 +84861,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84887,7 +84887,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84900,7 +84900,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84913,7 +84913,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -84926,7 +84926,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87240,7 +87240,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49326807.html"
 			(at 4.2 0.1 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87252,7 +87252,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "47uF 25V X5R ±20% 1210 MLCC"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87265,7 +87265,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87291,7 +87291,7 @@
 				(justify mirror)
 			)
 		)
-		(property "PARTNO" "GRM32ER61C476KE15L"
+		(property "PARTNO" "1210X5R476M250NT"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87304,7 +87304,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM32ER61C476KE15L"
+		(property "MPN" "1210X5R476M250NT"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87317,7 +87317,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "AIDE CAPACITOR"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -87330,7 +87330,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C77101"
+		(property "LCSC" "C49326807"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
